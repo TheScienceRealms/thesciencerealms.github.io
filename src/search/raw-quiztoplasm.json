@@ -1,0 +1,3062 @@
+[
+ {
+  "h": "cellular-frontier",
+  "pt": "The Cellular Frontier",
+  "labels": [
+   "Enter World 1 →",
+   "← World 1"
+  ],
+  "ctx": [
+   "The Cellular Frontier"
+  ],
+  "sum": [
+   "From molecules and enzymes to cells, division and tissues."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "living-frontier",
+  "pt": "The Natural Frontier",
+  "labels": [
+   "Enter World 2 →",
+   "← World 2"
+  ],
+  "ctx": [
+   "The Natural Frontier"
+  ],
+  "sum": [
+   "Exchange and transport, adaptation, biodiversity and human impact."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essays",
+  "pt": "",
+  "labels": [
+   "Open the Essay Hall →",
+   "Open the Essay Hall: every essay and CCEA past paper in one place →",
+   "All essays: Essay Hall →",
+   "← Essay Hall"
+  ],
+  "ctx": [
+   "Essay Hall",
+   "15/15 essay plans",
+   "Section B questions on this topic"
+  ],
+  "sum": [
+   "Every 15/15 essay plan plus the CCEA Section B questions from 2022–2026 and the specimen papers, with true or false, drag the key words, and an examiner game that marks your answer.",
+   "Open the Essay Hall: every essay and CCEA past paper in one place →"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "run-w1",
+  "pt": "",
+  "labels": [
+   "Play world quiz"
+  ],
+  "ctx": [],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "notes-m",
+  "pt": "",
+  "labels": [
+   "Slide Notes | Key points and exam tips",
+   "Slide Notes →",
+   "1.1 Molecules Slide Notes →"
+  ],
+  "ctx": [
+   "Molecules"
+  ],
+  "sum": [
+   "Water and inorganic ions, carbohydrates, lipids, proteins, nucleic acids, DNA replication, food tests and chromatography."
+  ],
+  "txt": "WORLD 1 · SLIDE NOTES 1.1 Molecules ← World 1 O OH H C1 O OH H C1 α-glucose: OH below β-glucose: OH above ABBA: Alpha Below, Beta Above Key points Water is an important solvent. Inorganic ions build key molecules: Mg in chlorophyll, Fe in haemoglobin, Ca in calcium pectate, phosphate in ATP, nucleic acids and phospholipids. α- and β-glucose differ only at carbon 1. ABBA: Alpha Below, Beta Above (the OH group). Condensation joins monomers and releases water: glycosidic bonds (sugars), ester bonds (lipids), peptide bonds (proteins). Hydrolysis breaks them using water. Starch and glycogen are storage polymers of α-glucose (glycogen is more branched). Cellulose is a structural polymer of β-glucose, with straight chains held by hydrogen bonds. Protein structure: primary (amino acid sequence, peptide bonds), secondary (α-helix/β-pleated sheet, H-bonds), tertiary (H, ionic and disulfide bonds, hydrophobic interactions), quaternary (more than one polypeptide). DNA is two antiparallel chains: A–T (2 H-bonds) and G–C (3 H-bonds). Replication is semi-conservative: DNA helicase opens the helix and DNA polymerase joins the new nucleotides. Food tests: iodine (starch), Benedict’s (reducing sugar; non-reducing sugar after acid hydrolysis and neutralising), Biuret (protein). Rf = distance moved by the amino acid ÷ distance moved by the solvent front. Exam tips Water count: one water per bond. Condensation releases it and hydrolysis uses it, so 3 monomers → 2 bonds → 2 H₂O. Triglyceride = glycerol + 3 fatty acids, joined by 3 ester bonds (not glycosidic). Cellulose: every other β-glucose is flipped 180°. That's what makes the chains straight. Meselson–Stahl: generation 1 (one hybrid band) rules out conservative; generation 2 (hybrid and light bands) rules out dispersive. Only semi-conservative fits both. Hybrid DNA halves each generation in ¹⁴N: 100%, 50%, 25%, 12.5%. Light = 100 − hybrid. Heavier ¹⁵N DNA is denser, so its band sits lower in the centrifuge tube. Name the exact bond, e.g. α-1,4 glycosidic bond. Link structure to function, e.g. many branches give many ends for rapid hydrolysis. Meselson–Stahl: describe the band positions (heavy, intermediate, light) for each generation. Prions have an altered secondary structure, rich in β-sheets. The examiner says no to… Mixing up condensation and hydrolysis Saying glycogen is found in plants An Rf value bigger than 1 ALSO IN 1.1.5 PROTEINS Prions Disease-causing proteins with a change in secondary structure, rich in β-plea"
+ },
+ {
+  "h": "run-m",
+  "pt": "",
+  "labels": [
+   "Slide Run quiz | 17 questions · 20 s each",
+   "Slide Run quiz"
+  ],
+  "ctx": [
+   "Molecules",
+   "Practise this topic"
+  ],
+  "sum": [
+   "Water and inorganic ions, carbohydrates, lipids, proteins, nucleic acids, DNA replication, food tests and chromatography."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sim-food",
+  "pt": "",
+  "labels": [
+   "Food Test Detective | Lab · hands-on"
+  ],
+  "ctx": [
+   "Molecules"
+  ],
+  "sum": [
+   "Water and inorganic ions, carbohydrates, lipids, proteins, nucleic acids, DNA replication, food tests and chromatography."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sim-chroma",
+  "pt": "",
+  "labels": [
+   "Chromatography Lab | Lab · hands-on"
+  ],
+  "ctx": [
+   "Molecules"
+  ],
+  "sum": [
+   "Water and inorganic ions, carbohydrates, lipids, proteins, nucleic acids, DNA replication, food tests and chromatography."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sim-prion",
+  "pt": "",
+  "labels": [
+   "Prion Files | Lab · hands-on",
+   "Open Prion Files: notes, flashcards and quiz →"
+  ],
+  "ctx": [
+   "Molecules",
+   "Prions"
+  ],
+  "sum": [
+   "Water and inorganic ions, carbohydrates, lipids, proteins, nucleic acids, DNA replication, food tests and chromatography.",
+   "Disease-causing proteins with a change in secondary structure, rich in β-pleated sheets. Linked to scrapie, BSE (“mad cow disease”) and CJD."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sim-molarch",
+  "pt": "",
+  "labels": [
+   "Molecular Architect | Lab · hands-on"
+  ],
+  "ctx": [
+   "Molecules"
+  ],
+  "sum": [
+   "Water and inorganic ions, carbohydrates, lipids, proteins, nucleic acids, DNA replication, food tests and chromatography."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "game-molecules",
+  "pt": "",
+  "labels": [
+   "Molecule Match-Up | Game · 8 rounds",
+   "Molecule Match-Up"
+  ],
+  "ctx": [
+   "Molecules",
+   "Practise this topic"
+  ],
+  "sum": [
+   "Water and inorganic ions, carbohydrates, lipids, proteins, nucleic acids, DNA replication, food tests and chromatography."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "game-dna",
+  "pt": "",
+  "labels": [
+   "DNA Detective | Game · 8 rounds",
+   "DNA Detective"
+  ],
+  "ctx": [
+   "Molecules",
+   "Practise this topic"
+  ],
+  "sum": [
+   "Water and inorganic ions, carbohydrates, lipids, proteins, nucleic acids, DNA replication, food tests and chromatography."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "game-dnalab",
+  "pt": "",
+  "labels": [
+   "DNA Evidence Lab | Game · 8 rounds",
+   "DNA Evidence Lab"
+  ],
+  "ctx": [
+   "Molecules",
+   "Practise this topic"
+  ],
+  "sum": [
+   "Water and inorganic ions, carbohydrates, lipids, proteins, nucleic acids, DNA replication, food tests and chromatography."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "notes-e",
+  "pt": "",
+  "labels": [
+   "Slide Notes | Key points and exam tips",
+   "Slide Notes →",
+   "1.2 Enzymes Slide Notes →"
+  ],
+  "ctx": [
+   "Enzymes"
+  ],
+  "sum": [
+   "Active sites, activation energy, inhibitors, biomarkers and immobilised enzymes."
+  ],
+  "txt": "WORLD 1 · SLIDE NOTES 1.2 Enzymes ← World 1 0 2 4 6 8 10 0 20 40 60 80 100 Substrate concentration / arbitrary units Rate of reaction / arbitrary units R P Q Key points Enzymes are globular proteins with an active site. They are specific to one substrate. They lower the activation energy by forming enzyme–substrate complexes. Lock and key: the active site is a rigid, exact fit. Induced fit: the active site changes shape slightly around the substrate. Factors: temperature, pH, and substrate and enzyme concentration. Above the optimum, the enzyme is denatured. Competitive inhibitors compete for the active site, and extra substrate overcomes them. Non-competitive inhibitors bind elsewhere and change the active site’s shape. Enzymes as biomarkers (e.g. elastase in sputum) and inhibitors as drugs. Immobilised enzymes are stable, allow continuous flow and give enzyme-free products, but have reduced activity. Biosensors include glucose strips and pregnancy tests. Exam tips Graphs: describe with values and units first, then explain. Denaturation: the bonds holding the tertiary structure break, the active site changes shape, and the substrate is no longer complementary, so fewer enzyme–substrate complexes form. Immobilised enzymes are less active because some active sites are inaccessible. The examiner says no to… “The enzyme is killed” Saying extra substrate overcomes non-competitive inhibition No values when describing a graph SECTION B PRACTICE 15/15 essay plans 15 marks · ~20 min Open the Essay Hall: every essay and CCEA past paper in one place → Section B is one 15-mark essay in continuous prose. To reach the top band (11–15 marks) you need at least 11 correct points, the right specialist terms, and good spelling, punctuation and grammar. Learn these points, then write them as full sentences in a logical order. Describe how enzymes catalyse reactions and explain how temperature, pH and inhibitors affect enzyme activity. Enzymes are globular proteins with an active site of a specific shape They are biological catalysts that lower the activation energy of a reaction The substrate binds to the active site to form an enzyme–substrate complex Lock and key: the substrate is complementary in shape to the active site, giving specificity Induced fit: the active site changes shape slightly as the substrate binds, putting strain on bonds Products are released and the enzyme is unchanged, so it can be reused Some enzymes need cofactors (e.g. metal ions) or coenzymes to wo"
+ },
+ {
+  "h": "run-e",
+  "pt": "",
+  "labels": [
+   "Slide Run quiz | 11 questions · 20 s each",
+   "Slide Run quiz"
+  ],
+  "ctx": [
+   "Enzymes",
+   "Practise this topic"
+  ],
+  "sum": [
+   "Active sites, activation energy, inhibitors, biomarkers and immobilised enzymes."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "lab-enzyme",
+  "pt": "",
+  "labels": [
+   "Enzyme inhibition | Slide Lab · Graph",
+   "Enzyme inhibition"
+  ],
+  "ctx": [
+   "Enzymes",
+   "Practise this topic"
+  ],
+  "sum": [
+   "Active sites, activation energy, inhibitors, biomarkers and immobilised enzymes."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sim-enzyme",
+  "pt": "",
+  "labels": [
+   "Enzyme Invasion | Lab · hands-on"
+  ],
+  "ctx": [
+   "Enzymes"
+  ],
+  "sum": [
+   "Active sites, activation energy, inhibitors, biomarkers and immobilised enzymes."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "notes-v",
+  "pt": "",
+  "labels": [
+   "Slide Notes | Key points and exam tips",
+   "Slide Notes →",
+   "1.3 Viruses Slide Notes →"
+  ],
+  "ctx": [
+   "Viruses"
+  ],
+  "sum": [
+   "Bacteriophages, HIV and reverse transcriptase."
+  ],
+  "txt": "WORLD 1 · SLIDE NOTES 1.3 Viruses ← World 1 bacteriophage DNA protein coat HIV RNA + reverse transcriptase Key points Bacteriophages: DNA bounded by a protein coat. They invade bacteria, replicate and destroy the cell. HIV: RNA and reverse transcriptase in a protein coat, surrounded by a lipid bilayer containing glycoprotein. HIV is a retrovirus. Reverse transcriptase uses RNA to synthesise viral DNA. HIV invades helper T-cells (a type of lymphocyte), weakening the immune system. Viruses only replicate inside host cells. They have no cytoplasm or ribosomes, so they are not cells. Exam tips The details of the phage life cycle and of the immune system are NOT needed at AS. Learn the HIV labels: RNA, reverse transcriptase, protein coat, lipid bilayer, glycoprotein. The examiner says no to… Saying HIV contains DNA Calling viruses bacteria Adding A2 immune system detail SECTION B PRACTICE 15/15 essay plans 15 marks · ~20 min Open the Essay Hall: every essay and CCEA past paper in one place → Section B is one 15-mark essay in continuous prose. To reach the top band (11–15 marks) you need at least 11 correct points, the right specialist terms, and good spelling, punctuation and grammar. Learn these points, then write them as full sentences in a logical order. Describe the structure of bacteriophages and HIV, and explain how viruses affect their host cells. Viruses are non-cellular particles that can only replicate inside a host cell A phage consists of DNA surrounded by a protein coat (capsid) Phages have a head containing the nucleic acid and a tail with tail fibres for attachment to bacteria HIV contains RNA surrounded by a protein coat HIV has an outer lipid bilayer (envelope) containing glycoproteins The glycoproteins allow HIV to attach to its host cell HIV is a retrovirus: it contains the enzyme reverse transcriptase Reverse transcriptase uses viral RNA to make viral DNA Phages invade bacteria and replicate inside them The bacterial cells are destroyed (lysed) as new phages are released HIV invades a type of lymphocyte, the helper T-cell New viruses are made and the helper T-cells are destroyed This weakens the immune system, so the person is more vulnerable to other infections Viruses use the host cell’s ribosomes, enzymes and ATP to make new viral particles 14 points · you need 11+ for the top band 📋 Plan ✔✘ True or false 🧩 Drag the key words Practise this topic Slide Run quiz"
+ },
+ {
+  "h": "run-v",
+  "pt": "",
+  "labels": [
+   "Slide Run quiz | 6 questions · 20 s each",
+   "Slide Run quiz"
+  ],
+  "ctx": [
+   "Viruses",
+   "Practise this topic"
+  ],
+  "sum": [
+   "Bacteriophages, HIV and reverse transcriptase."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "notes-c",
+  "pt": "",
+  "labels": [
+   "Slide Notes | Key points and exam tips",
+   "Slide Notes →",
+   "1.4 Cells Slide Notes →"
+  ],
+  "ctx": [
+   "Cells"
+  ],
+  "sum": [
+   "Prokaryotic and eukaryotic ultrastructure, the fluid mosaic model and microscopy."
+  ],
+  "txt": "WORLD 1 · SLIDE NOTES 1.4 Cells ← World 1 Key points Prokaryotes have no nucleus, mitochondria or ER. They have naked, circular DNA, small ribosomes, possibly plasmids, and a cell wall. Eukaryotes have a membrane-bound nucleus, mitochondria, ER, ribosomes, Golgi apparatus, vesicles, lysosomes and microtubules. Plant cells have a cellulose wall, chloroplasts and a large permanent vacuole with a tonoplast. The middle lamella is calcium pectate. Fungal walls are chitin. Animal cells have centrioles. Fluid mosaic model: phospholipid bilayer, intrinsic and extrinsic proteins, glycoproteins, glycolipids, and cholesterol for stability. Magnification = image size ÷ actual size. Resolution is the ability to distinguish two points close together. The EM has a higher resolution because electrons have a shorter wavelength. Calibrate an eyepiece graticule against a stage micrometer for each objective lens. Homogenise, then centrifuge to separate organelles. Exam tips Secretion route: nucleus → ribosomes on RER → transport vesicle → Golgi → secretory vesicle → exocytosis. Lysosomes are made by the Golgi apparatus. Prokaryotes: naked circular DNA, small (70S) ribosomes, possibly plasmids, a cell wall. No nucleus, mitochondria or ER. Convert units: 1 mm = 1000 μm. Give magnification with ×. Show the formula and the working in microscope calculations. Name the parts of the nucleus: nuclear envelope (double membrane with pores), nucleolus, chromatin. The examiner says no to… Confusing magnification and resolution Unit slips (mm ↔ μm) Saying prokaryotes have a nucleus SECTION B PRACTICE 15/15 essay plans 15 marks · ~20 min Open the Essay Hall: every essay and CCEA past paper in one place → Section B is one 15-mark essay in continuous prose. To reach the top band (11–15 marks) you need at least 11 correct points, the right specialist terms, and good spelling, punctuation and grammar. Learn these points, then write them as full sentences in a logical order. State the function of the nucleus, mitochondria, chloroplasts, rough endoplasmic reticulum and Golgi apparatus, and explain how their structure relates to their function. Past-paper style Nucleus: contains DNA, which codes for the synthesis of proteins It has a double membrane (nuclear envelope) with pores that let mRNA leave DNA is associated with histones, forming chromatin; the nucleolus contains the DNA that codes for ribosomes Mitochondria: the site of aerobic respiration, producing ATP They have a double membrane (env"
+ },
+ {
+  "h": "run-c",
+  "pt": "",
+  "labels": [
+   "Slide Run quiz | 11 questions · 20 s each",
+   "Slide Run quiz"
+  ],
+  "ctx": [
+   "Cells",
+   "Practise this topic"
+  ],
+  "sum": [
+   "Prokaryotic and eukaryotic ultrastructure, the fluid mosaic model and microscopy."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "lab-cell-label",
+  "pt": "",
+  "labels": [
+   "Plant cell ultrastructure | Slide Lab · Label",
+   "Plant cell ultrastructure"
+  ],
+  "ctx": [
+   "Cells",
+   "Practise this topic"
+  ],
+  "sum": [
+   "Prokaryotic and eukaryotic ultrastructure, the fluid mosaic model and microscopy."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "lab-measure",
+  "pt": "",
+  "labels": [
+   "Measure and magnify | Slide Lab · Measure",
+   "Measure and magnify"
+  ],
+  "ctx": [
+   "Cells",
+   "Practise this topic"
+  ],
+  "sum": [
+   "Prokaryotic and eukaryotic ultrastructure, the fluid mosaic model and microscopy."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sim-cell3d",
+  "pt": "",
+  "labels": [
+   "3D Cell Explorer | Lab · hands-on"
+  ],
+  "ctx": [
+   "Cells"
+  ],
+  "sum": [
+   "Prokaryotic and eukaryotic ultrastructure, the fluid mosaic model and microscopy."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sim-vesicle",
+  "pt": "",
+  "labels": [
+   "Vesicle Voyage | Lab · hands-on"
+  ],
+  "ctx": [
+   "Cells"
+  ],
+  "sum": [
+   "Prokaryotic and eukaryotic ultrastructure, the fluid mosaic model and microscopy."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "game-surgery",
+  "pt": "",
+  "labels": [
+   "Cell Surgery | Game · 8 rounds",
+   "Cell Surgery"
+  ],
+  "ctx": [
+   "Cells",
+   "Practise this topic"
+  ],
+  "sum": [
+   "Prokaryotic and eukaryotic ultrastructure, the fluid mosaic model and microscopy."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "notes-p",
+  "pt": "",
+  "labels": [
+   "Slide Notes | Key points and exam tips",
+   "Slide Notes →",
+   "1.5 Cell physiology Slide Notes →"
+  ],
+  "ctx": [
+   "Cell physiology"
+  ],
+  "sum": [
+   "Diffusion, osmosis and water potential, active transport, endocytosis and exocytosis."
+  ],
+  "txt": "WORLD 1 · SLIDE NOTES 1.5 Cell physiology ← World 1 Cell A ψ = −300 kPa Cell B ψ = −700 kPa water higher (less negative) → lower (more negative) ψ Key points Diffusion, osmosis, facilitated diffusion (channel or carrier proteins), active transport (carriers + ATP), endocytosis (phagocytosis, pinocytosis) and exocytosis. Fat-soluble substances (and water) cross the phospholipid bilayer. Water-soluble substances use hydrophilic protein channels. ψcell = ψs + ψp. Water moves from a higher (less negative) to a lower (more negative) water potential. Plant cells: turgid, then incipient plasmolysis (ψp = 0), then plasmolysis. Animal cells: lysis in water, crenation in concentrated solutions. Potato practical: plot % change in mass against the ψs of the solution. Where the line crosses 0%, the solution ψ equals the tissue ψ. Onion epidermis: at 50% plasmolysis the average ψp = 0, so ψs = ψ of the solution. Exam tips Route check: small or fat-soluble → bilayer; ions → channel; large polar down the gradient → carrier; against the gradient → carrier + ATP. Glycoproteins act as receptors, antigens and recognition features. Cholesterol gives stability. ψcell = ψs + ψp. Keep the minus sign, and water moves to the more negative ψ. Use the phrase “down a water potential gradient”. Keep the minus signs, and give units (kPa). % change in mass = (final − initial) ÷ initial × 100. The examiner says no to… Talking about “water concentration” Dropping minus signs Saying plant cells burst SECTION B PRACTICE 15/15 essay plans 15 marks · ~20 min Open the Essay Hall: every essay and CCEA past paper in one place → Section B is one 15-mark essay in continuous prose. To reach the top band (11–15 marks) you need at least 11 correct points, the right specialist terms, and good spelling, punctuation and grammar. Learn these points, then write them as full sentences in a logical order. Outline the structure of the plasma membrane and describe the roles of membranes within cells. Past-paper style The fluid mosaic model: a phospholipid bilayer with proteins scattered through it Hydrophilic phosphate heads face the aqueous cytoplasm and tissue fluid; hydrophobic fatty acid tails face inwards Intrinsic proteins span the bilayer; extrinsic proteins are on the surface Glycoproteins and glycolipids form the glycocalyx and act as receptors, antigens and recognition sites Cholesterol (in animal cells) gives the membrane stability Carrier proteins and channel proteins allow transport of polar subst"
+ },
+ {
+  "h": "run-p",
+  "pt": "",
+  "labels": [
+   "Slide Run quiz | 8 questions · 20 s each",
+   "Slide Run quiz"
+  ],
+  "ctx": [
+   "Cell physiology",
+   "Practise this topic"
+  ],
+  "sum": [
+   "Diffusion, osmosis and water potential, active transport, endocytosis and exocytosis."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sim-membrane",
+  "pt": "",
+  "labels": [
+   "Membrane Crossing | Lab · hands-on"
+  ],
+  "ctx": [
+   "Cell physiology"
+  ],
+  "sum": [
+   "Diffusion, osmosis and water potential, active transport, endocytosis and exocytosis."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "game-osmosis",
+  "pt": "",
+  "labels": [
+   "Osmosis Challenge | Game · 9 rounds",
+   "Osmosis Challenge"
+  ],
+  "ctx": [
+   "Cell physiology",
+   "Practise this topic"
+  ],
+  "sum": [
+   "Diffusion, osmosis and water potential, active transport, endocytosis and exocytosis."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "notes-d",
+  "pt": "",
+  "labels": [
+   "Slide Notes | Key points and exam tips",
+   "Slide Notes →",
+   "1.6 Continuity of cells Slide Notes →"
+  ],
+  "ctx": [
+   "Continuity of cells"
+  ],
+  "sum": [
+   "The cell cycle, mitosis, meiosis and anticancer drugs."
+  ],
+  "txt": "WORLD 1 · SLIDE NOTES 1.6 Continuity of cells ← World 1 Key points Cell cycle: G1, S (DNA replication), G2, then mitosis and cytokinesis. Cells can enter G0. Losing control points can lead to cancer. Mitosis: prophase, metaphase, anaphase, telophase. It keeps daughter cells genetically identical (genetic constancy). Anticancer drugs: vincristine is a mitotic poison (stops microtubule formation). 5-fluorouracil is an antimetabolite that blocks the S phase. Diploid = two sets of homologous chromosomes. Haploid = one set. Chromosomes are DNA + histones. Meiosis I and II produce haploid cells. Crossing over (chiasmata, prophase I) and independent assortment (metaphase I) create variation. Root tip squash practical: stain the cells and identify the stages of mitosis. Exam tips Meiosis I separates homologous chromosomes; meiosis II separates sister chromatids. Variation: crossing over at chiasmata (prophase I) AND independent assortment (metaphase I). 2ⁿ combinations. Vincristine = mitotic poison (no spindle, so M phase is blocked). 5′-fluorouracil = antimetabolite (no DNA synthesis, so S phase is blocked). Anaphase: the centromeres divide and the sister chromatids are pulled to opposite poles. Spindle fibres attach at the centromere. Name BOTH sources of variation in meiosis. The examiner says no to… Mixing up chromatids and chromosomes Giving mitosis as a source of variation Wrong chromosome numbers after meiosis SECTION B PRACTICE 15/15 essay plans 15 marks · ~20 min Open the Essay Hall: every essay and CCEA past paper in one place → Section B is one 15-mark essay in continuous prose. To reach the top band (11–15 marks) you need at least 11 correct points, the right specialist terms, and good spelling, punctuation and grammar. Learn these points, then write them as full sentences in a logical order. Describe the processes involved in a mitotic cell cycle, and explain how meiosis differs from mitosis and contributes to genetic variation. Past-paper style G1: the cell grows and makes proteins and organelles; checks conditions before S phase S phase: DNA replicates, so each chromosome becomes two sister chromatids G2: more growth and a check that DNA has replicated correctly Cells may leave the cycle and enter G0, a resting state Prophase: chromosomes condense, the nuclear envelope breaks down and the spindle forms Metaphase: chromosomes line up on the equator, attached to spindle fibres at the centromere Anaphase: centromeres divide and sister chromatids are pu"
+ },
+ {
+  "h": "run-d",
+  "pt": "",
+  "labels": [
+   "Slide Run quiz | 8 questions · 20 s each",
+   "Slide Run quiz"
+  ],
+  "ctx": [
+   "Continuity of cells",
+   "Practise this topic"
+  ],
+  "sum": [
+   "The cell cycle, mitosis, meiosis and anticancer drugs."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "lab-mitosis",
+  "pt": "",
+  "labels": [
+   "Stages of mitosis | Slide Lab · Order",
+   "Stages of mitosis"
+  ],
+  "ctx": [
+   "Continuity of cells",
+   "Practise this topic"
+  ],
+  "sum": [
+   "The cell cycle, mitosis, meiosis and anticancer drugs."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sim-meiosis",
+  "pt": "",
+  "labels": [
+   "Meiosis Mission | Lab · hands-on"
+  ],
+  "ctx": [
+   "Continuity of cells"
+  ],
+  "sum": [
+   "The cell cycle, mitosis, meiosis and anticancer drugs."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sim-cancer",
+  "pt": "",
+  "labels": [
+   "Cancer Cell Crisis | Lab · hands-on"
+  ],
+  "ctx": [
+   "Continuity of cells"
+  ],
+  "sum": [
+   "The cell cycle, mitosis, meiosis and anticancer drugs."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "notes-t",
+  "pt": "",
+  "labels": [
+   "Slide Notes | Key points and exam tips",
+   "Slide Notes →",
+   "1.7 Tissues and organs Slide Notes →"
+  ],
+  "ctx": [
+   "Tissues and organs"
+  ],
+  "sum": [
+   "The ileum and the mesophytic leaf."
+  ],
+  "txt": "WORLD 1 · SLIDE NOTES 1.7 Tissues and organs ← World 1 Key points A tissue is a group of cells that all perform the same function. An organ is several tissues working together. Ileum layers from the lumen: mucosa, muscularis mucosa, submucosa, muscularis externa, serosa. Mucosa: columnar epithelium with microvilli and goblet cells, villi, crypts of Lieberkühn with Paneth cells, capillaries and lacteals. Absorption by diffusion, active transport and pinocytosis. Amino acids and monosaccharides go into capillaries, fats into lacteals. Muscularis externa: pendular movements and peristalsis. Muscularis mucosa: moves the villi. Leaf: upper epidermis with waxy cuticle, palisade mesophyll, spongy mesophyll, xylem, phloem, lower epidermis, stomata with guard cells. Exam tips Leaf from top to bottom: cuticle, upper epidermis, palisade, spongy mesophyll (vascular bundle: xylem above phloem), lower epidermis with stomata and guard cells, cuticle. Leaf drawings are block diagrams: tissue layers only, no individual cells, and label lines must not cross. Learn the ileum layers in order. They are often labelled on a diagram. Villi are folds of tissue; microvilli are folds of the cell surface membrane. The leaf is an organ adapted to maximise photosynthesis while minimising water loss. The examiner says no to… Mixing up villi and microvilli Saying stomata close in the day Missing the role of Paneth cells SECTION B PRACTICE 15/15 essay plans 15 marks · ~20 min Open the Essay Hall: every essay and CCEA past paper in one place → Section B is one 15-mark essay in continuous prose. To reach the top band (11–15 marks) you need at least 11 correct points, the right specialist terms, and good spelling, punctuation and grammar. Learn these points, then write them as full sentences in a logical order. Describe the structure of the wall of the ileum and explain how it is adapted for digestion and absorption. The wall has layers: mucosa, submucosa, muscularis externa and serosa The mucosa is folded into villi, which give a large surface area for absorption The columnar epithelium cells have microvilli, increasing the surface area further The epithelium is one cell thick, giving a short diffusion distance Each villus has a network of blood capillaries that absorb glucose and amino acids Blood flow maintains a steep concentration gradient Each villus has a lacteal that absorbs the products of fat digestion Goblet cells secrete mucus, which lubricates and protects the lining Crypts of L"
+ },
+ {
+  "h": "run-t",
+  "pt": "",
+  "labels": [
+   "Slide Run quiz | 9 questions · 20 s each",
+   "Slide Run quiz"
+  ],
+  "ctx": [
+   "Tissues and organs",
+   "Practise this topic"
+  ],
+  "sum": [
+   "The ileum and the mesophytic leaf."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "lab-leaf-label",
+  "pt": "",
+  "labels": [
+   "Leaf cross-section | Slide Lab · Label",
+   "Leaf cross-section"
+  ],
+  "ctx": [
+   "Tissues and organs",
+   "Exchange and gas exchange",
+   "Practise this topic"
+  ],
+  "sum": [
+   "The ileum and the mesophytic leaf.",
+   "Surface area to volume ratio, Fick’s law, gas exchange in leaves and lungs, respirometers."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sim-leaf",
+  "pt": "",
+  "labels": [
+   "Leaf Anatomy Explorer | Lab · hands-on"
+  ],
+  "ctx": [
+   "Tissues and organs"
+  ],
+  "sum": [
+   "The ileum and the mesophytic leaf."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "game-ileum",
+  "pt": "",
+  "labels": [
+   "Inside the Ileum | Game · 15 rounds",
+   "Inside the Ileum"
+  ],
+  "ctx": [
+   "Tissues and organs",
+   "Practise this topic"
+  ],
+  "sum": [
+   "The ileum and the mesophytic leaf."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "run-w2",
+  "pt": "",
+  "labels": [
+   "Play world quiz"
+  ],
+  "ctx": [],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "notes-x",
+  "pt": "",
+  "labels": [
+   "Slide Notes | Key points and exam tips",
+   "Slide Notes →",
+   "2.1 Exchange and gas exchange Slide Notes →"
+  ],
+  "ctx": [
+   "Exchange and gas exchange"
+  ],
+  "sum": [
+   "Surface area to volume ratio, Fick’s law, gas exchange in leaves and lungs, respirometers."
+  ],
+  "txt": "WORLD 2 · SLIDE NOTES 2.1 Exchange and gas exchange ← World 2 1 cm cube SA:V = 6 : 1 2 cm cube SA:V = 3 : 1 Key points As size increases, surface area increases less than volume, so large organisms have a small SA:V and need exchange surfaces and mass transport. Good exchange surfaces have a large surface area, a thin barrier, a moist surface and a steep concentration gradient. Fick’s law: rate ∝ surface area × difference in concentration ÷ length of diffusion path. Leaves: net gas exchange is mostly photosynthetic at midday and only respirational at night. At the compensation point there is no net exchange. Alveoli: squamous epithelium, squamous capillary endothelium, surfactant, moist surface, rich blood supply. Ventilation maintains the gradients. Respirometer: KOH absorbs CO₂, so fluid movement shows O₂ uptake. Without KOH it shows the net difference between CO₂ produced and O₂ used. Exam tips Respirometer: with KOH, movement = O₂ used. Without KOH, movement = O₂ used − CO₂ produced. Volume = πr²h. Inspiration: the external intercostal muscles and the diaphragm contract, volume increases, pressure decreases and air moves in. Smoking: cilia damage, bronchitis, emphysema (alveolar walls break down) and lung cancer. SA:V answers need a ratio, e.g. 3 : 1. The examiner says no to… “The diaphragm relaxes during inspiration” “Large organisms have a large SA:V” Fish gills and insects (not on the CCEA AS spec) SECTION B PRACTICE 15/15 essay plans 15 marks · ~20 min Open the Essay Hall: every essay and CCEA past paper in one place → Section B is one 15-mark essay in continuous prose. To reach the top band (11–15 marks) you need at least 11 correct points, the right specialist terms, and good spelling, punctuation and grammar. Learn these points, then write them as full sentences in a logical order. Describe the structure of the mammalian gas exchange system and explain how it is adapted for efficient gas exchange. Air passes through the trachea, bronchi, bronchioles and alveolar ducts to the alveoli Millions of alveoli give a very large surface area for exchange Alveolar walls are made of simple squamous epithelium, one cell thick Capillary walls are simple squamous endothelium, so the diffusion path is short The alveolar surface is moist, so gases dissolve before diffusing Surfactant in the moisture layer reduces surface tension, stopping alveoli collapsing A rich blood supply carries O₂ away and brings CO₂, maintaining steep diffusion gradients Ventilation (ma"
+ },
+ {
+  "h": "run-x",
+  "pt": "",
+  "labels": [
+   "Slide Run quiz | 10 questions · 20 s each",
+   "Slide Run quiz"
+  ],
+  "ctx": [
+   "Exchange and gas exchange",
+   "Practise this topic"
+  ],
+  "sum": [
+   "Surface area to volume ratio, Fick’s law, gas exchange in leaves and lungs, respirometers."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sim-fick",
+  "pt": "",
+  "labels": [
+   "Diffusion Dimension | Lab · hands-on"
+  ],
+  "ctx": [
+   "Exchange and gas exchange"
+  ],
+  "sum": [
+   "Surface area to volume ratio, Fick’s law, gas exchange in leaves and lungs, respirometers."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sim-resp",
+  "pt": "",
+  "labels": [
+   "Respirometer Simulator | Lab · hands-on"
+  ],
+  "ctx": [
+   "Exchange and gas exchange"
+  ],
+  "sum": [
+   "Surface area to volume ratio, Fick’s law, gas exchange in leaves and lungs, respirometers."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "notes-tp",
+  "pt": "",
+  "labels": [
+   "Slide Notes | Key points and exam tips",
+   "Slide Notes →",
+   "2.1 Transport in plants Slide Notes →"
+  ],
+  "ctx": [
+   "Transport in plants"
+  ],
+  "sum": [
+   "Root uptake, apoplast and symplast, transpiration, cohesion-tension, translocation, xerophytes and hydrophytes."
+  ],
+  "txt": "WORLD 2 · SLIDE NOTES 2.1 Transport in plants ← World 2 root hair cell cortex endodermis xylem (stele) apoplast: cell walls symplast: plasmodesmata Water: osmosis into root hair · ions: active transport Endodermis ensures the symplast pathway into the stele Key points Tissues: epidermis, endodermis, xylem (protoxylem and metaxylem, lignified) and phloem (sieve-tube elements and companion cells). Root hairs take up water by osmosis and mineral ions by active transport. Apoplast pathway: through the cellulose cell walls. Symplast pathway: through the protoplasts via plasmodesmata. The endodermis forces water into the symplast to enter the stele. Transpiration happens mainly through the stomata (the cuticle is a minor route). Factors include light, air currents, temperature, humidity and soil water. Cohesion-tension: transpiration creates tension in the xylem. Cohesion between water molecules and adhesion to the vessel walls maintain the column. Root pressure also helps. Translocation in the phloem uses energy and flows both ways. Xerophytes conserve water (rolled leaves, sunken stomata, hairs, thick cuticle). Hydrophytes have stomata on the upper surface and aerenchyma. Exam tips Casparian strip (suberin) blocks the apoplast at the endodermis, so water must enter the symplast. Cohesion = water to water (hydrogen bonds). Adhesion = water to the xylem walls. Translocation: learn the EVIDENCE (ringing, ¹⁴C tracers, metabolic inhibitors, aphid stylets). Theories of translocation are not required. Explain each factor through its effect on the water potential (diffusion) gradient at the stomata. A potometer measures water UPTAKE, which is only an estimate of transpiration. Theories of translocation are not needed at AS. The examiner says no to… Saying xylem carries sugar Saying translocation is passive Mixing up apoplast and symplast SECTION B PRACTICE 15/15 essay plans 15 marks · ~20 min Open the Essay Hall: every essay and CCEA past paper in one place → Section B is one 15-mark essay in continuous prose. To reach the top band (11–15 marks) you need at least 11 correct points, the right specialist terms, and good spelling, punctuation and grammar. Learn these points, then write them as full sentences in a logical order. Write an account of the pathway and mechanisms of the movement of water into, through and out of a terrestrial plant. Past-paper style Water enters root hair cells by osmosis, down a water potential gradient Root hairs give a large surface area fo"
+ },
+ {
+  "h": "run-tp",
+  "pt": "",
+  "labels": [
+   "Slide Run quiz | 10 questions · 20 s each",
+   "Slide Run quiz"
+  ],
+  "ctx": [
+   "Transport in plants",
+   "Practise this topic"
+  ],
+  "sum": [
+   "Root uptake, apoplast and symplast, transpiration, cohesion-tension, translocation, xerophytes and hydrophytes."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sim-root",
+  "pt": "",
+  "labels": [
+   "Root Journey | Lab · hands-on"
+  ],
+  "ctx": [
+   "Transport in plants"
+  ],
+  "sum": [
+   "Root uptake, apoplast and symplast, transpiration, cohesion-tension, translocation, xerophytes and hydrophytes."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sim-transp",
+  "pt": "",
+  "labels": [
+   "Transpiration Tower | Lab · hands-on"
+  ],
+  "ctx": [
+   "Transport in plants"
+  ],
+  "sum": [
+   "Root uptake, apoplast and symplast, transpiration, cohesion-tension, translocation, xerophytes and hydrophytes."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sim-phloem",
+  "pt": "",
+  "labels": [
+   "Phloem Express | Lab · hands-on"
+  ],
+  "ctx": [
+   "Transport in plants"
+  ],
+  "sum": [
+   "Root uptake, apoplast and symplast, transpiration, cohesion-tension, translocation, xerophytes and hydrophytes."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "notes-h",
+  "pt": "",
+  "labels": [
+   "Slide Notes | Key points and exam tips",
+   "Slide Notes →",
+   "2.1 Circulatory system Slide Notes →"
+  ],
+  "ctx": [
+   "Circulatory system"
+  ],
+  "sum": [
+   "The heart and cardiac cycle, blood vessels, blood, clotting, haemoglobin and myoglobin."
+  ],
+  "txt": "WORLD 2 · SLIDE NOTES 2.1 Circulatory system ← World 2 Key points Double circulation: blood passes through the heart twice per circuit (pulmonary and systemic). Arteries: elastic fibres (pulse wave) and smooth muscle. Veins: fibrous tissue, valves, large lumen. Capillaries: squamous endothelium. Heart: atria, ventricles, septum, AV valves (tricuspid, bicuspid), chordae tendinae, papillary muscles and semilunar valves. Cardiac cycle: diastole, atrial systole, ventricular systole. Valves open and close because of pressure differences. Myogenic: the SA-node starts the wave, the AV-node delays it, then it passes down the bundle of His and the Purkinje fibres. Haemoglobin: 4 haem groups (Fe²⁺), cooperative binding and an S-shaped curve. The Bohr effect (more CO₂, lower pH, higher temperature) shifts it right. Myoglobin’s curve is to the left. At altitude, more red blood cells are made. Exam tips Clotting: thromboplastin + Ca²⁺, vitamin K and factors (VIII, Xa) turn prothrombin into thrombin; thrombin turns soluble fibrinogen into insoluble fibrin. Valve rule: a valve opens when the pressure behind it is higher, and closes when the pressure in front is higher. Valves never pump blood. Cardiac cycle graph: AV valve closes when ventricle > atrium; semilunar valve opens when ventricle > aorta; semilunar closes when aorta > ventricle; AV opens when atrium > ventricle. Route through the heart: body → vena cava → right atrium → tricuspid → right ventricle → semilunar → pulmonary artery → lungs → pulmonary vein → left atrium → bicuspid → left ventricle → semilunar → aorta. Blood film ID: polymorph = lobed nucleus and granular cytoplasm; lymphocyte = round nucleus filling the cell; monocyte = biggest, kidney-shaped nucleus; platelets = tiny fragments, no nucleus. B-cells make antibodies; T-cells are involved in cell-mediated immunity. Polymorphs and monocytes are phagocytes. Valves: “pressure in the ventricle is higher than in the atrium, so the AV valve closes”. Bohr effect: lower affinity means more O₂ is unloaded to respiring tissues. Blood films: red blood cells, polymorphs, monocytes, lymphocytes, platelets. Clotting: prothrombin → thrombin, fibrinogen → fibrin. The examiner says no to… “Valves pump blood” Fetal haemoglobin (not on the CCEA AS spec) Mixing up arteries and veins SECTION B PRACTICE 15/15 essay plans 15 marks · ~20 min Open the Essay Hall: every essay and CCEA past paper in one place → Section B is one 15-mark essay in continuous prose. To reach the t"
+ },
+ {
+  "h": "run-h",
+  "pt": "",
+  "labels": [
+   "Slide Run quiz | 12 questions · 20 s each",
+   "Slide Run quiz"
+  ],
+  "ctx": [
+   "Circulatory system",
+   "Practise this topic"
+  ],
+  "sum": [
+   "The heart and cardiac cycle, blood vessels, blood, clotting, haemoglobin and myoglobin."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "lab-heart-label",
+  "pt": "",
+  "labels": [
+   "Heart in section | Slide Lab · Label",
+   "Heart in section"
+  ],
+  "ctx": [
+   "Circulatory system",
+   "Practise this topic"
+  ],
+  "sum": [
+   "The heart and cardiac cycle, blood vessels, blood, clotting, haemoglobin and myoglobin."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "lab-heart-trace",
+  "pt": "",
+  "labels": [
+   "Route through the heart | Slide Lab · Trace",
+   "Route through the heart"
+  ],
+  "ctx": [
+   "Circulatory system",
+   "Practise this topic"
+  ],
+  "sum": [
+   "The heart and cardiac cycle, blood vessels, blood, clotting, haemoglobin and myoglobin."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "lab-oxygen",
+  "pt": "",
+  "labels": [
+   "Oxygen dissociation curves | Slide Lab · Graph",
+   "Oxygen dissociation curves"
+  ],
+  "ctx": [
+   "Circulatory system",
+   "Practise this topic"
+  ],
+  "sum": [
+   "The heart and cardiac cycle, blood vessels, blood, clotting, haemoglobin and myoglobin."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sim-oxygen",
+  "pt": "",
+  "labels": [
+   "Oxygen Delivery Simulator | Lab · hands-on"
+  ],
+  "ctx": [
+   "Circulatory system"
+  ],
+  "sum": [
+   "The heart and cardiac cycle, blood vessels, blood, clotting, haemoglobin and myoglobin."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sim-clot",
+  "pt": "",
+  "labels": [
+   "Clotting Crisis | Lab · hands-on"
+  ],
+  "ctx": [
+   "Circulatory system"
+  ],
+  "sum": [
+   "The heart and cardiac cycle, blood vessels, blood, clotting, haemoglobin and myoglobin."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "game-heart",
+  "pt": "",
+  "labels": [
+   "Blood Through the Heart | Game · 20 rounds",
+   "Blood Through the Heart"
+  ],
+  "ctx": [
+   "Circulatory system",
+   "Practise this topic"
+  ],
+  "sum": [
+   "The heart and cardiac cycle, blood vessels, blood, clotting, haemoglobin and myoglobin."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "game-bloodfilm",
+  "pt": "",
+  "labels": [
+   "Blood Film ID | Game · 10 rounds",
+   "Blood Film ID"
+  ],
+  "ctx": [
+   "Circulatory system",
+   "Practise this topic"
+  ],
+  "sum": [
+   "The heart and cardiac cycle, blood vessels, blood, clotting, haemoglobin and myoglobin."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "notes-a",
+  "pt": "",
+  "labels": [
+   "Slide Notes | Key points and exam tips",
+   "Slide Notes →",
+   "2.2 Adaptation of organisms Slide Notes →"
+  ],
+  "ctx": [
+   "Adaptation of organisms"
+  ],
+  "sum": [
+   "Climatic, edaphic and biotic factors, niches and sampling techniques."
+  ],
+  "txt": "WORLD 2 · SLIDE NOTES 2.2 Adaptation of organisms ← World 2 random quadrats (random coordinates) belt transect Key points Adaptations are behavioural, physiological or morphological. Ecological factors: climatic (temperature, water, light, day length), edaphic (soil pH, nutrients, aeration) and biotic (competitors, predators, waste). An ecological niche is the role of a species in its habitat. Sampling: random sampling, and line and belt transects across environmental gradients. Devices: quadrats, pin frames, pitfall traps, sweep nets and pooters. Measure abundance, density, frequency and percentage cover. Measure the abiotic factors too. Exam tips Density = mean per quadrat ÷ quadrat area. Frequency = % of quadrats the species occurs in. Climatic = weather and light; edaphic = soil; biotic = other organisms. Random: use a random number generator to pick coordinates. Use a transect when conditions change across the habitat (e.g. hedge to field). Use % cover for plants because individuals are hard to count. Take repeats and find the mean. The examiner says no to… Placing quadrats where it “looks interesting” Mixing up density and frequency Saying “edaphic” means weather SECTION B PRACTICE 15/15 essay plans 15 marks · ~20 min Open the Essay Hall: every essay and CCEA past paper in one place → Section B is one 15-mark essay in continuous prose. To reach the top band (11–15 marks) you need at least 11 correct points, the right specialist terms, and good spelling, punctuation and grammar. Learn these points, then write them as full sentences in a logical order. Describe how ecological factors influence the distribution of organisms, and how the distribution and abundance of plants in a habitat can be investigated. Climatic factors include temperature range, availability of water, light intensity, light quality and day length Edaphic (soil) factors include pH, availability of macro- and micronutrients, and soil aeration Biotic factors include competitors, predators and the accumulation of waste An ecological niche is the role of a species in its habitat, including its use of resources and interactions Random sampling is used when there is no obvious environmental gradient Quadrats are placed at random coordinates, e.g. using a random number generator, to avoid bias A line transect records species touching a line where conditions change, e.g. from a hedge into a field A belt transect places quadrats along the line, recording abundance as well as presence Plant ab"
+ },
+ {
+  "h": "run-a",
+  "pt": "",
+  "labels": [
+   "Slide Run quiz | 7 questions · 20 s each",
+   "Slide Run quiz"
+  ],
+  "ctx": [
+   "Adaptation of organisms",
+   "Practise this topic"
+  ],
+  "sum": [
+   "Climatic, edaphic and biotic factors, niches and sampling techniques."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sim-field",
+  "pt": "",
+  "labels": [
+   "Fieldwork Explorer | Lab · hands-on"
+  ],
+  "ctx": [
+   "Adaptation of organisms"
+  ],
+  "sum": [
+   "Climatic, edaphic and biotic factors, niches and sampling techniques."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sim-niche",
+  "pt": "",
+  "labels": [
+   "Niche Wars | Lab · hands-on"
+  ],
+  "ctx": [
+   "Adaptation of organisms"
+  ],
+  "sum": [
+   "Climatic, edaphic and biotic factors, niches and sampling techniques."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "notes-b",
+  "pt": "",
+  "labels": [
+   "Slide Notes | Key points and exam tips",
+   "Slide Notes →",
+   "2.3 Biodiversity Slide Notes →"
+  ],
+  "ctx": [
+   "Biodiversity"
+  ],
+  "sum": [
+   "Simpson’s index, taxonomy and the five kingdom system."
+  ],
+  "txt": "WORLD 2 · SLIDE NOTES 2.3 Biodiversity ← World 2 D = Σn(n − 1) ÷ N(N − 1) n = number (or % cover) of one species · N = total 4, 3 and 3 plants: 24 ÷ 90 = 0.27 LOWER D = GREATER diversity (CCEA formula) Key points All organisms share the same biochemicals: carbohydrates, lipids, nucleic acids and proteins. Biodiversity has three levels: genetic (genes within a species), species, and ecosystem. CCEA’s Simpson’s index: D = Σn(n−1) ÷ N(N−1). A LOWER D means GREATER diversity. Taxonomy: nomenclature (the binomial system) and systematics (grouping). Kingdom, phylum, class, order, family, genus, species. Species: common ancestry, closely resemble each other, and interbreed to produce fertile offspring. Five kingdoms: prokaryotae, protoctista, fungi (hyphae, chitin, extracellular digestion), plantae, animalia. Be aware of the three domains, including archaea. Exam tips Simpson’s: show Σn(n−1) and N(N−1), then give D to 2 d.p. Lower D = more diverse. Always state which way D goes for the CCEA formula. Binomial names: the genus has a capital letter and the species a lower-case letter, in italics (or underlined when written by hand). Phylogenetic evidence: closely related species have similar DNA and amino acid sequences. The examiner says no to… Saying a higher D is more diverse Mixing up genus and species Giving the domain as the largest taxon in a CCEA answer SECTION B PRACTICE 15/15 essay plans 15 marks · ~20 min Open the Essay Hall: every essay and CCEA past paper in one place → Section B is one 15-mark essay in continuous prose. To reach the top band (11–15 marks) you need at least 11 correct points, the right specialist terms, and good spelling, punctuation and grammar. Learn these points, then write them as full sentences in a logical order. Explain what is meant by biodiversity and describe how species diversity can be measured, and the principles of taxonomy. Biodiversity is the variety of living organisms at all levels of biological organisation Genetic diversity is the diversity of genes (alleles) within a species Species diversity is the diversity among species in an ecosystem Ecosystem diversity is the variety of ecosystems in the biosphere Species diversity is measured using Simpson’s index: D = Σn(n − 1) ÷ N(N − 1) n is the number (or % cover) of one species; N is the total for all species For plants, percentage cover or frequency is usually used; for animals, the number of organisms With this formula, a lower value of D means greater diversity Taxono"
+ },
+ {
+  "h": "run-b",
+  "pt": "",
+  "labels": [
+   "Slide Run quiz | 8 questions · 20 s each",
+   "Slide Run quiz"
+  ],
+  "ctx": [
+   "Biodiversity",
+   "Practise this topic"
+  ],
+  "sum": [
+   "Simpson’s index, taxonomy and the five kingdom system."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sim-simpson",
+  "pt": "",
+  "labels": [
+   "Biodiversity Detective | Lab · hands-on"
+  ],
+  "ctx": [
+   "Biodiversity"
+  ],
+  "sum": [
+   "Simpson’s index, taxonomy and the five kingdom system."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "notes-hi",
+  "pt": "",
+  "labels": [
+   "Slide Notes | Key points and exam tips",
+   "Slide Notes →",
+   "2.4 Human impact on biodiversity Slide Notes →"
+  ],
+  "ctx": [
+   "Human impact on biodiversity"
+  ],
+  "sum": [
+   "Agricultural practices, eutrophication and BOD, conservation and climate change."
+  ],
+  "txt": "WORLD 2 · SLIDE NOTES 2.4 Human impact on biodiversity ← World 2 fertiliser run-off (nitrate, phosphate) algal bloom light blocked: plants die aerobic bacteria decompose dead matter BOD rises, oxygen falls fish and invertebrates die Key points Farming practices that promote biodiversity: polyculture, crop rotation, hedgerows, predator strips, and integrated pest management or biological control. Intensive farming produces more food but has biodiversity costs. Organic pollution: slurry and silage effluent. Mineral enrichment (eutrophication): fertiliser run-off. Eutrophication: algal bloom, light blocked, plants die, aerobic bacteria decompose them, BOD rises, oxygen falls, fish die. BOD: the amount of oxygen used by microorganisms in a water sample over a set time. Conservation in NI: ASSIs, Special Areas of Conservation, Biodiversity Action Plans, DARD agri-environment schemes and NI priority lists. Climate change causes range shifts and local extinctions. Exam tips BOD = oxygen used by microorganisms in a water sample over 5 days at 20 °C. Organic pollution raises it. Indicator species: stonefly and mayfly nymphs = clean water; sludge worms and bloodworms = low oxygen. Write eutrophication as a step-by-step chain. Each link can earn a mark. Name specific Northern Ireland initiatives. Give an advantage AND a disadvantage when asked to evaluate a farming practice. The examiner says no to… “Fertiliser kills the fish directly” “Algae use up the oxygen by photosynthesis” Vague answers like “it is bad for the environment” SECTION B PRACTICE 15/15 essay plans 15 marks · ~20 min Open the Essay Hall: every essay and CCEA past paper in one place → Section B is one 15-mark essay in continuous prose. To reach the top band (11–15 marks) you need at least 11 correct points, the right specialist terms, and good spelling, punctuation and grammar. Learn these points, then write them as full sentences in a logical order. Describe how agricultural practices and pollution of waterways can affect biodiversity, and the strategies used to reduce these effects. Intensive agriculture increases food production and economic benefits but has biodiversity costs Monoculture reduces the variety of habitats and food sources; polyculture increases them Crop rotation maintains soil fertility and breaks pest life cycles Hedgerows provide habitats, food and corridors for wildlife, and act as windbreaks Predator strips at field margins provide habitats for natural predators of pests Pestici"
+ },
+ {
+  "h": "run-hi",
+  "pt": "",
+  "labels": [
+   "Slide Run quiz | 8 questions · 20 s each",
+   "Slide Run quiz"
+  ],
+  "ctx": [
+   "Human impact on biodiversity",
+   "Practise this topic"
+  ],
+  "sum": [
+   "Agricultural practices, eutrophication and BOD, conservation and climate change."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sim-eutro",
+  "pt": "",
+  "labels": [
+   "Eutrophication Emergency | Lab · hands-on"
+  ],
+  "ctx": [
+   "Human impact on biodiversity"
+  ],
+  "sum": [
+   "Agricultural practices, eutrophication and BOD, conservation and climate change."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sim-bod",
+  "pt": "",
+  "labels": [
+   "Pollution Investigation | Lab · hands-on"
+  ],
+  "ctx": [
+   "Human impact on biodiversity"
+  ],
+  "sum": [
+   "Agricultural practices, eutrophication and BOD, conservation and climate change."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sim-consv",
+  "pt": "",
+  "labels": [
+   "Conservation Command | Lab · hands-on"
+  ],
+  "ctx": [
+   "Human impact on biodiversity"
+  ],
+  "sum": [
+   "Agricultural practices, eutrophication and BOD, conservation and climate change."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-as1-2026",
+  "pt": "",
+  "labels": [
+   "📋 Plan"
+  ],
+  "ctx": [
+   "(a) The ileum wall has several tissue layers, each with a role. The innermost layer is the mucosa. Describe and explain how the mucosa is adapted for its function. [9](b) Name the other tissue layers of the ileum wall and explain the function of each. [6]"
+  ],
+  "sum": [
+   "(a) The ileum wall has several tissue layers, each with a role. The innermost layer is the mucosa. Describe and explain how the mucosa is adapted for its function. [9](b) Name the other tissue layers of the ileum wall an"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-as1-2026/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "(a) The ileum wall has several tissue layers, each with a role. The innermost layer is the mucosa. Describe and explain how the mucosa is adapted for its function. [9](b) Name the other tissue layers of the ileum wall and explain the function of each. [6]",
+   "Part (a) · 9 marks"
+  ],
+  "sum": [
+   "(a) The ileum wall has several tissue layers, each with a role. The innermost layer is the mucosa. Describe and explain how the mucosa is adapted for its function. [9](b) Name the other tissue layers of the ileum wall an",
+   "Top band [7–9] needs 7+ points · middle band [4–6] needs 4+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-as1-2026/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "(a) The ileum wall has several tissue layers, each with a role. The innermost layer is the mucosa. Describe and explain how the mucosa is adapted for its function. [9](b) Name the other tissue layers of the ileum wall and explain the function of each. [6]",
+   "Part (a) · 9 marks"
+  ],
+  "sum": [
+   "(a) The ileum wall has several tissue layers, each with a role. The innermost layer is the mucosa. Describe and explain how the mucosa is adapted for its function. [9](b) Name the other tissue layers of the ileum wall an",
+   "Top band [7–9] needs 7+ points · middle band [4–6] needs 4+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-as1-2026/mark",
+  "pt": "",
+  "labels": [
+   "🖊 Mark it",
+   "🖊 Mark it →"
+  ],
+  "ctx": [
+   "(a) The ileum wall has several tissue layers, each with a role. The innermost layer is the mucosa. Describe and explain how the mucosa is adapted for its function. [9](b) Name the other tissue layers of the ileum wall and explain the function of each. [6]",
+   "Part (a) · 9 marks"
+  ],
+  "sum": [
+   "(a) The ileum wall has several tissue layers, each with a role. The innermost layer is the mucosa. Describe and explain how the mucosa is adapted for its function. [9](b) Name the other tissue layers of the ileum wall an",
+   "Top band [7–9] needs 7+ points · middle band [4–6] needs 4+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-as1-2025",
+  "pt": "",
+  "labels": [
+   "📋 Plan"
+  ],
+  "ctx": [
+   "(a) Give an account of protein structure, including conjugated proteins. Include the type of bond involved at each level. [9](b) Proteins can be globular or fibrous. Distinguish between them in terms of structure and function. [6]"
+  ],
+  "sum": [
+   "(a) Give an account of protein structure, including conjugated proteins. Include the type of bond involved at each level. [9](b) Proteins can be globular or fibrous. Distinguish between them in terms of structure and fun"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-as1-2025/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "(a) Give an account of protein structure, including conjugated proteins. Include the type of bond involved at each level. [9](b) Proteins can be globular or fibrous. Distinguish between them in terms of structure and function. [6]",
+   "Part (a) · 9 marks"
+  ],
+  "sum": [
+   "(a) Give an account of protein structure, including conjugated proteins. Include the type of bond involved at each level. [9](b) Proteins can be globular or fibrous. Distinguish between them in terms of structure and fun",
+   "Top band [7–9] needs 7+ points · middle band [4–6] needs 4+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-as1-2025/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "(a) Give an account of protein structure, including conjugated proteins. Include the type of bond involved at each level. [9](b) Proteins can be globular or fibrous. Distinguish between them in terms of structure and function. [6]",
+   "Part (a) · 9 marks"
+  ],
+  "sum": [
+   "(a) Give an account of protein structure, including conjugated proteins. Include the type of bond involved at each level. [9](b) Proteins can be globular or fibrous. Distinguish between them in terms of structure and fun",
+   "Top band [7–9] needs 7+ points · middle band [4–6] needs 4+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-as1-2025/mark",
+  "pt": "",
+  "labels": [
+   "🖊 Mark it",
+   "🖊 Mark it →"
+  ],
+  "ctx": [
+   "(a) Give an account of protein structure, including conjugated proteins. Include the type of bond involved at each level. [9](b) Proteins can be globular or fibrous. Distinguish between them in terms of structure and function. [6]",
+   "Part (a) · 9 marks"
+  ],
+  "sum": [
+   "(a) Give an account of protein structure, including conjugated proteins. Include the type of bond involved at each level. [9](b) Proteins can be globular or fibrous. Distinguish between them in terms of structure and fun",
+   "Top band [7–9] needs 7+ points · middle band [4–6] needs 4+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-as1-2024",
+  "pt": "",
+  "labels": [
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Eukaryotic cells contain membrane-bound organelles. For each organelle (mitochondria, chloroplasts, rough endoplasmic reticulum, Golgi apparatus and nucleus), state its function and explain how its structure is related to that function. [15]"
+  ],
+  "sum": [
+   "Eukaryotic cells contain membrane-bound organelles. For each organelle (mitochondria, chloroplasts, rough endoplasmic reticulum, Golgi apparatus and nucleus), state its function and explain how its structure is related t"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-as1-2024/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "Eukaryotic cells contain membrane-bound organelles. For each organelle (mitochondria, chloroplasts, rough endoplasmic reticulum, Golgi apparatus and nucleus), state its function and explain how its structure is related to that function. [15]",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "Eukaryotic cells contain membrane-bound organelles. For each organelle (mitochondria, chloroplasts, rough endoplasmic reticulum, Golgi apparatus and nucleus), state its function and explain how its structure is related t",
+   "Top band [11–15] needs 11+ points · middle band [6–10] needs 6+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-as1-2024/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "Eukaryotic cells contain membrane-bound organelles. For each organelle (mitochondria, chloroplasts, rough endoplasmic reticulum, Golgi apparatus and nucleus), state its function and explain how its structure is related to that function. [15]",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "Eukaryotic cells contain membrane-bound organelles. For each organelle (mitochondria, chloroplasts, rough endoplasmic reticulum, Golgi apparatus and nucleus), state its function and explain how its structure is related t",
+   "Top band [11–15] needs 11+ points · middle band [6–10] needs 6+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-as1-2024/mark",
+  "pt": "",
+  "labels": [
+   "🖊 Mark it",
+   "🖊 Mark it →"
+  ],
+  "ctx": [
+   "Eukaryotic cells contain membrane-bound organelles. For each organelle (mitochondria, chloroplasts, rough endoplasmic reticulum, Golgi apparatus and nucleus), state its function and explain how its structure is related to that function. [15]",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "Eukaryotic cells contain membrane-bound organelles. For each organelle (mitochondria, chloroplasts, rough endoplasmic reticulum, Golgi apparatus and nucleus), state its function and explain how its structure is related t",
+   "Top band [11–15] needs 11+ points · middle band [6–10] needs 6+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-as1-2023",
+  "pt": "",
+  "labels": [
+   "📋 Plan"
+  ],
+  "ctx": [
+   "(a) DNA and RNA are nucleic acids. Describe the structure of nucleic acids and the functions of DNA and RNA. [9](b) Describe how DNA replicates semi-conservatively. [6]"
+  ],
+  "sum": [
+   "(a) DNA and RNA are nucleic acids. Describe the structure of nucleic acids and the functions of DNA and RNA. [9](b) Describe how DNA replicates semi-conservatively. [6]"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-as1-2023/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "(a) DNA and RNA are nucleic acids. Describe the structure of nucleic acids and the functions of DNA and RNA. [9](b) Describe how DNA replicates semi-conservatively. [6]",
+   "Part (a) · 9 marks"
+  ],
+  "sum": [
+   "(a) DNA and RNA are nucleic acids. Describe the structure of nucleic acids and the functions of DNA and RNA. [9](b) Describe how DNA replicates semi-conservatively. [6]",
+   "Top band [7–9] needs 8+ points · middle band [4–6] needs 5+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-as1-2023/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "(a) DNA and RNA are nucleic acids. Describe the structure of nucleic acids and the functions of DNA and RNA. [9](b) Describe how DNA replicates semi-conservatively. [6]",
+   "Part (a) · 9 marks"
+  ],
+  "sum": [
+   "(a) DNA and RNA are nucleic acids. Describe the structure of nucleic acids and the functions of DNA and RNA. [9](b) Describe how DNA replicates semi-conservatively. [6]",
+   "Top band [7–9] needs 8+ points · middle band [4–6] needs 5+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-as1-2023/mark",
+  "pt": "",
+  "labels": [
+   "🖊 Mark it",
+   "🖊 Mark it →"
+  ],
+  "ctx": [
+   "(a) DNA and RNA are nucleic acids. Describe the structure of nucleic acids and the functions of DNA and RNA. [9](b) Describe how DNA replicates semi-conservatively. [6]",
+   "Part (a) · 9 marks"
+  ],
+  "sum": [
+   "(a) DNA and RNA are nucleic acids. Describe the structure of nucleic acids and the functions of DNA and RNA. [9](b) Describe how DNA replicates semi-conservatively. [6]",
+   "Top band [7–9] needs 8+ points · middle band [4–6] needs 5+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-as1-2022",
+  "pt": "",
+  "labels": [
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Plant and animal cells have a plasma membrane, and many membranes are also found inside cells as membrane systems or organelles. Outline the structure of the plasma membrane and briefly describe the range of roles carried out by membranes within cells. [15]"
+  ],
+  "sum": [
+   "Plant and animal cells have a plasma membrane, and many membranes are also found inside cells as membrane systems or organelles. Outline the structure of the plasma membrane and briefly describe the range of roles carrie"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-as1-2022/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "Plant and animal cells have a plasma membrane, and many membranes are also found inside cells as membrane systems or organelles. Outline the structure of the plasma membrane and briefly describe the range of roles carried out by membranes within cells. [15]",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "Plant and animal cells have a plasma membrane, and many membranes are also found inside cells as membrane systems or organelles. Outline the structure of the plasma membrane and briefly describe the range of roles carrie",
+   "Top band [11–15] needs 11+ points · middle band [6–10] needs 6+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-as1-2022/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "Plant and animal cells have a plasma membrane, and many membranes are also found inside cells as membrane systems or organelles. Outline the structure of the plasma membrane and briefly describe the range of roles carried out by membranes within cells. [15]",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "Plant and animal cells have a plasma membrane, and many membranes are also found inside cells as membrane systems or organelles. Outline the structure of the plasma membrane and briefly describe the range of roles carrie",
+   "Top band [11–15] needs 11+ points · middle band [6–10] needs 6+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-as1-2022/mark",
+  "pt": "",
+  "labels": [
+   "🖊 Mark it",
+   "🖊 Mark it →"
+  ],
+  "ctx": [
+   "Plant and animal cells have a plasma membrane, and many membranes are also found inside cells as membrane systems or organelles. Outline the structure of the plasma membrane and briefly describe the range of roles carried out by membranes within cells. [15]",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "Plant and animal cells have a plasma membrane, and many membranes are also found inside cells as membrane systems or organelles. Outline the structure of the plasma membrane and briefly describe the range of roles carrie",
+   "Top band [11–15] needs 11+ points · middle band [6–10] needs 6+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-as1-spec",
+  "pt": "",
+  "labels": [
+   "📋 Plan"
+  ],
+  "ctx": [
+   "(a) Describe the processes that take place during a mitotic cell cycle. [9](b) Give three differences between mitosis and meiosis and explain how meiosis leads to genetic variation. [6]"
+  ],
+  "sum": [
+   "(a) Describe the processes that take place during a mitotic cell cycle. [9](b) Give three differences between mitosis and meiosis and explain how meiosis leads to genetic variation. [6]"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-as1-spec/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "(a) Describe the processes that take place during a mitotic cell cycle. [9](b) Give three differences between mitosis and meiosis and explain how meiosis leads to genetic variation. [6]",
+   "Part (a) · 9 marks"
+  ],
+  "sum": [
+   "(a) Describe the processes that take place during a mitotic cell cycle. [9](b) Give three differences between mitosis and meiosis and explain how meiosis leads to genetic variation. [6]",
+   "Marked from a points table: 9+ points = 9 marks."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-as1-spec/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "(a) Describe the processes that take place during a mitotic cell cycle. [9](b) Give three differences between mitosis and meiosis and explain how meiosis leads to genetic variation. [6]",
+   "Part (a) · 9 marks"
+  ],
+  "sum": [
+   "(a) Describe the processes that take place during a mitotic cell cycle. [9](b) Give three differences between mitosis and meiosis and explain how meiosis leads to genetic variation. [6]",
+   "Marked from a points table: 9+ points = 9 marks."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-as1-spec/mark",
+  "pt": "",
+  "labels": [
+   "🖊 Mark it",
+   "🖊 Mark it →"
+  ],
+  "ctx": [
+   "(a) Describe the processes that take place during a mitotic cell cycle. [9](b) Give three differences between mitosis and meiosis and explain how meiosis leads to genetic variation. [6]",
+   "Part (a) · 9 marks"
+  ],
+  "sum": [
+   "(a) Describe the processes that take place during a mitotic cell cycle. [9](b) Give three differences between mitosis and meiosis and explain how meiosis leads to genetic variation. [6]",
+   "Marked from a points table: 9+ points = 9 marks."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-as2-2026",
+  "pt": "",
+  "labels": [
+   "📋 Plan"
+  ],
+  "ctx": [
+   "The five-kingdom system is made up of the prokaryotae, protoctista, fungi, plantae and animalia. Describe the main features of each kingdom. [15]"
+  ],
+  "sum": [
+   "The five-kingdom system is made up of the prokaryotae, protoctista, fungi, plantae and animalia. Describe the main features of each kingdom. [15]"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-as2-2026/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "The five-kingdom system is made up of the prokaryotae, protoctista, fungi, plantae and animalia. Describe the main features of each kingdom. [15]",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "The five-kingdom system is made up of the prokaryotae, protoctista, fungi, plantae and animalia. Describe the main features of each kingdom. [15]",
+   "Top band [11–15] needs 11+ points · middle band [6–10] needs 6+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-as2-2026/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "The five-kingdom system is made up of the prokaryotae, protoctista, fungi, plantae and animalia. Describe the main features of each kingdom. [15]",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "The five-kingdom system is made up of the prokaryotae, protoctista, fungi, plantae and animalia. Describe the main features of each kingdom. [15]",
+   "Top band [11–15] needs 11+ points · middle band [6–10] needs 6+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-as2-2026/mark",
+  "pt": "",
+  "labels": [
+   "🖊 Mark it",
+   "🖊 Mark it →"
+  ],
+  "ctx": [
+   "The five-kingdom system is made up of the prokaryotae, protoctista, fungi, plantae and animalia. Describe the main features of each kingdom. [15]",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "The five-kingdom system is made up of the prokaryotae, protoctista, fungi, plantae and animalia. Describe the main features of each kingdom. [15]",
+   "Top band [11–15] needs 11+ points · middle band [6–10] needs 6+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-as2-2025",
+  "pt": "",
+  "labels": [
+   "📋 Plan"
+  ],
+  "ctx": [
+   "(a) Haemoglobin supplies oxygen to respiring tissue; myoglobin has a similar role but a different location. Describe the structure and location of haemoglobin and the conditions that make it unload oxygen. Also outline the role of myoglobin, referring to where it is found. [9](b) Alveoli have a large surface area and rich blood supply. Describe and explain three OTHER features of the mammalian lung that make gas exchange efficient. [6]"
+  ],
+  "sum": [
+   "(a) Haemoglobin supplies oxygen to respiring tissue; myoglobin has a similar role but a different location. Describe the structure and location of haemoglobin and the conditions that make it unload oxygen. Also outline t"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-as2-2025/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "(a) Haemoglobin supplies oxygen to respiring tissue; myoglobin has a similar role but a different location. Describe the structure and location of haemoglobin and the conditions that make it unload oxygen. Also outline the role of myoglobin, referring to where it is found. [9](b) Alveoli have a large surface area and rich blood supply. Describe and explain three OTHER features of the mammalian lung that make gas exchange efficient. [6]",
+   "Part (a) · 9 marks"
+  ],
+  "sum": [
+   "(a) Haemoglobin supplies oxygen to respiring tissue; myoglobin has a similar role but a different location. Describe the structure and location of haemoglobin and the conditions that make it unload oxygen. Also outline t",
+   "Top band [7–9] needs 7+ points · middle band [4–6] needs 4+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-as2-2025/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "(a) Haemoglobin supplies oxygen to respiring tissue; myoglobin has a similar role but a different location. Describe the structure and location of haemoglobin and the conditions that make it unload oxygen. Also outline the role of myoglobin, referring to where it is found. [9](b) Alveoli have a large surface area and rich blood supply. Describe and explain three OTHER features of the mammalian lung that make gas exchange efficient. [6]",
+   "Part (a) · 9 marks"
+  ],
+  "sum": [
+   "(a) Haemoglobin supplies oxygen to respiring tissue; myoglobin has a similar role but a different location. Describe the structure and location of haemoglobin and the conditions that make it unload oxygen. Also outline t",
+   "Top band [7–9] needs 7+ points · middle band [4–6] needs 4+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-as2-2025/mark",
+  "pt": "",
+  "labels": [
+   "🖊 Mark it",
+   "🖊 Mark it →"
+  ],
+  "ctx": [
+   "(a) Haemoglobin supplies oxygen to respiring tissue; myoglobin has a similar role but a different location. Describe the structure and location of haemoglobin and the conditions that make it unload oxygen. Also outline the role of myoglobin, referring to where it is found. [9](b) Alveoli have a large surface area and rich blood supply. Describe and explain three OTHER features of the mammalian lung that make gas exchange efficient. [6]",
+   "Part (a) · 9 marks"
+  ],
+  "sum": [
+   "(a) Haemoglobin supplies oxygen to respiring tissue; myoglobin has a similar role but a different location. Describe the structure and location of haemoglobin and the conditions that make it unload oxygen. Also outline t",
+   "Top band [7–9] needs 7+ points · middle band [4–6] needs 4+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-as2-2024",
+  "pt": "",
+  "labels": [
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Describe, in order, the route taken by blood on one complete circuit of the body, starting and finishing in the capillaries of the ileum. Include each blood vessel, the cardiac cycle and how one-way flow is maintained. [15]"
+  ],
+  "sum": [
+   "Describe, in order, the route taken by blood on one complete circuit of the body, starting and finishing in the capillaries of the ileum. Include each blood vessel, the cardiac cycle and how one-way flow is maintained. ["
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-as2-2024/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "Describe, in order, the route taken by blood on one complete circuit of the body, starting and finishing in the capillaries of the ileum. Include each blood vessel, the cardiac cycle and how one-way flow is maintained. [15]",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "Describe, in order, the route taken by blood on one complete circuit of the body, starting and finishing in the capillaries of the ileum. Include each blood vessel, the cardiac cycle and how one-way flow is maintained. [",
+   "Top band [11–15] needs 11+ points · middle band [6–10] needs 6+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-as2-2024/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "Describe, in order, the route taken by blood on one complete circuit of the body, starting and finishing in the capillaries of the ileum. Include each blood vessel, the cardiac cycle and how one-way flow is maintained. [15]",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "Describe, in order, the route taken by blood on one complete circuit of the body, starting and finishing in the capillaries of the ileum. Include each blood vessel, the cardiac cycle and how one-way flow is maintained. [",
+   "Top band [11–15] needs 11+ points · middle band [6–10] needs 6+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-as2-2024/mark",
+  "pt": "",
+  "labels": [
+   "🖊 Mark it",
+   "🖊 Mark it →"
+  ],
+  "ctx": [
+   "Describe, in order, the route taken by blood on one complete circuit of the body, starting and finishing in the capillaries of the ileum. Include each blood vessel, the cardiac cycle and how one-way flow is maintained. [15]",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "Describe, in order, the route taken by blood on one complete circuit of the body, starting and finishing in the capillaries of the ileum. Include each blood vessel, the cardiac cycle and how one-way flow is maintained. [",
+   "Top band [11–15] needs 11+ points · middle band [6–10] needs 6+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-as2-2023",
+  "pt": "",
+  "labels": [
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Write an account of the pathway taken by water, and the mechanisms that move it, into, through and out of a land plant. [15]"
+  ],
+  "sum": [
+   "Write an account of the pathway taken by water, and the mechanisms that move it, into, through and out of a land plant. [15]"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-as2-2023/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "Write an account of the pathway taken by water, and the mechanisms that move it, into, through and out of a land plant. [15]",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "Write an account of the pathway taken by water, and the mechanisms that move it, into, through and out of a land plant. [15]",
+   "Top band [11–15] needs 11+ points · middle band [6–10] needs 6+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-as2-2023/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "Write an account of the pathway taken by water, and the mechanisms that move it, into, through and out of a land plant. [15]",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "Write an account of the pathway taken by water, and the mechanisms that move it, into, through and out of a land plant. [15]",
+   "Top band [11–15] needs 11+ points · middle band [6–10] needs 6+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-as2-2023/mark",
+  "pt": "",
+  "labels": [
+   "🖊 Mark it",
+   "🖊 Mark it →"
+  ],
+  "ctx": [
+   "Write an account of the pathway taken by water, and the mechanisms that move it, into, through and out of a land plant. [15]",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "Write an account of the pathway taken by water, and the mechanisms that move it, into, through and out of a land plant. [15]",
+   "Top band [11–15] needs 11+ points · middle band [6–10] needs 6+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-as2-2022",
+  "pt": "",
+  "labels": [
+   "📋 Plan"
+  ],
+  "ctx": [
+   "(a) Oxygen is carried by haemoglobin in red blood cells. Describe and explain how haemoglobin’s structure and the partial pressure of oxygen affect how oxygen is taken up, carried and released to the tissues. [9](b) Higher carbon dioxide levels and altitude both affect oxygen carriage. Describe how, and the adaptations of organisms that live at high altitude. [6]"
+  ],
+  "sum": [
+   "(a) Oxygen is carried by haemoglobin in red blood cells. Describe and explain how haemoglobin’s structure and the partial pressure of oxygen affect how oxygen is taken up, carried and released to the tissues. [9](b) High"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-as2-2022/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "(a) Oxygen is carried by haemoglobin in red blood cells. Describe and explain how haemoglobin’s structure and the partial pressure of oxygen affect how oxygen is taken up, carried and released to the tissues. [9](b) Higher carbon dioxide levels and altitude both affect oxygen carriage. Describe how, and the adaptations of organisms that live at high altitude. [6]",
+   "Part (a) · 9 marks"
+  ],
+  "sum": [
+   "(a) Oxygen is carried by haemoglobin in red blood cells. Describe and explain how haemoglobin’s structure and the partial pressure of oxygen affect how oxygen is taken up, carried and released to the tissues. [9](b) High",
+   "Top band [7–9] needs 7+ points · middle band [4–6] needs 4+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-as2-2022/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "(a) Oxygen is carried by haemoglobin in red blood cells. Describe and explain how haemoglobin’s structure and the partial pressure of oxygen affect how oxygen is taken up, carried and released to the tissues. [9](b) Higher carbon dioxide levels and altitude both affect oxygen carriage. Describe how, and the adaptations of organisms that live at high altitude. [6]",
+   "Part (a) · 9 marks"
+  ],
+  "sum": [
+   "(a) Oxygen is carried by haemoglobin in red blood cells. Describe and explain how haemoglobin’s structure and the partial pressure of oxygen affect how oxygen is taken up, carried and released to the tissues. [9](b) High",
+   "Top band [7–9] needs 7+ points · middle band [4–6] needs 4+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-as2-2022/mark",
+  "pt": "",
+  "labels": [
+   "🖊 Mark it",
+   "🖊 Mark it →"
+  ],
+  "ctx": [
+   "(a) Oxygen is carried by haemoglobin in red blood cells. Describe and explain how haemoglobin’s structure and the partial pressure of oxygen affect how oxygen is taken up, carried and released to the tissues. [9](b) Higher carbon dioxide levels and altitude both affect oxygen carriage. Describe how, and the adaptations of organisms that live at high altitude. [6]",
+   "Part (a) · 9 marks"
+  ],
+  "sum": [
+   "(a) Oxygen is carried by haemoglobin in red blood cells. Describe and explain how haemoglobin’s structure and the partial pressure of oxygen affect how oxygen is taken up, carried and released to the tissues. [9](b) High",
+   "Top band [7–9] needs 7+ points · middle band [4–6] needs 4+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-as2-spec",
+  "pt": "",
+  "labels": [
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Describe the adaptations of xerophytes and hydrophytes and explain how these adaptations help them survive in their habitats. (At least three points must be about hydrophytes for full marks.) [15]"
+  ],
+  "sum": [
+   "Describe the adaptations of xerophytes and hydrophytes and explain how these adaptations help them survive in their habitats. (At least three points must be about hydrophytes for full marks.) [15]"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-as2-spec/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "Describe the adaptations of xerophytes and hydrophytes and explain how these adaptations help them survive in their habitats. (At least three points must be about hydrophytes for full marks.) [15]",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "Describe the adaptations of xerophytes and hydrophytes and explain how these adaptations help them survive in their habitats. (At least three points must be about hydrophytes for full marks.) [15]",
+   "Marked from a points table: 18+ points = 15 marks."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-as2-spec/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "Describe the adaptations of xerophytes and hydrophytes and explain how these adaptations help them survive in their habitats. (At least three points must be about hydrophytes for full marks.) [15]",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "Describe the adaptations of xerophytes and hydrophytes and explain how these adaptations help them survive in their habitats. (At least three points must be about hydrophytes for full marks.) [15]",
+   "Marked from a points table: 18+ points = 15 marks."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-as2-spec/mark",
+  "pt": "",
+  "labels": [
+   "🖊 Mark it",
+   "🖊 Mark it →"
+  ],
+  "ctx": [
+   "Describe the adaptations of xerophytes and hydrophytes and explain how these adaptations help them survive in their habitats. (At least three points must be about hydrophytes for full marks.) [15]",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "Describe the adaptations of xerophytes and hydrophytes and explain how these adaptations help them survive in their habitats. (At least three points must be about hydrophytes for full marks.) [15]",
+   "Marked from a points table: 18+ points = 15 marks."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-m1",
+  "pt": "",
+  "labels": [
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Describe the structure of carbohydrates and explain how the structures of starch, glycogen and cellulose relate to their functions."
+  ],
+  "sum": [
+   "Describe the structure of carbohydrates and explain how the structures of starch, glycogen and cellulose relate to their functions.",
+   "14 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-m1/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "Describe the structure of carbohydrates and explain how the structures of starch, glycogen and cellulose relate to their functions.",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe the structure of carbohydrates and explain how the structures of starch, glycogen and cellulose relate to their functions.",
+   "14 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-m1/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "Describe the structure of carbohydrates and explain how the structures of starch, glycogen and cellulose relate to their functions.",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe the structure of carbohydrates and explain how the structures of starch, glycogen and cellulose relate to their functions.",
+   "14 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-m2",
+  "pt": "",
+  "labels": [
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Describe the structure of proteins, from the primary to the quaternary level, and relate the overall shape of fibrous and globular proteins to their functions."
+  ],
+  "sum": [
+   "Describe the structure of proteins, from the primary to the quaternary level, and relate the overall shape of fibrous and globular proteins to their functions.",
+   "14 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-m2/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "Describe the structure of proteins, from the primary to the quaternary level, and relate the overall shape of fibrous and globular proteins to their functions.",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe the structure of proteins, from the primary to the quaternary level, and relate the overall shape of fibrous and globular proteins to their functions.",
+   "14 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-m2/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "Describe the structure of proteins, from the primary to the quaternary level, and relate the overall shape of fibrous and globular proteins to their functions.",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe the structure of proteins, from the primary to the quaternary level, and relate the overall shape of fibrous and globular proteins to their functions.",
+   "14 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-e1",
+  "pt": "",
+  "labels": [
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Describe how enzymes catalyse reactions and explain how temperature, pH and inhibitors affect enzyme activity."
+  ],
+  "sum": [
+   "Describe how enzymes catalyse reactions and explain how temperature, pH and inhibitors affect enzyme activity.",
+   "15 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-e1/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "Describe how enzymes catalyse reactions and explain how temperature, pH and inhibitors affect enzyme activity.",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe how enzymes catalyse reactions and explain how temperature, pH and inhibitors affect enzyme activity.",
+   "15 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-e1/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "Describe how enzymes catalyse reactions and explain how temperature, pH and inhibitors affect enzyme activity.",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe how enzymes catalyse reactions and explain how temperature, pH and inhibitors affect enzyme activity.",
+   "15 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-e2",
+  "pt": "",
+  "labels": [
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Describe how enzymes can be immobilised and used in biotechnology and medicine."
+  ],
+  "sum": [
+   "Describe how enzymes can be immobilised and used in biotechnology and medicine.",
+   "14 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-e2/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "Describe how enzymes can be immobilised and used in biotechnology and medicine.",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe how enzymes can be immobilised and used in biotechnology and medicine.",
+   "14 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-e2/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "Describe how enzymes can be immobilised and used in biotechnology and medicine.",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe how enzymes can be immobilised and used in biotechnology and medicine.",
+   "14 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-v1",
+  "pt": "",
+  "labels": [
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Describe the structure of bacteriophages and HIV, and explain how viruses affect their host cells."
+  ],
+  "sum": [
+   "Describe the structure of bacteriophages and HIV, and explain how viruses affect their host cells.",
+   "14 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-v1/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "Describe the structure of bacteriophages and HIV, and explain how viruses affect their host cells.",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe the structure of bacteriophages and HIV, and explain how viruses affect their host cells.",
+   "14 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-v1/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "Describe the structure of bacteriophages and HIV, and explain how viruses affect their host cells.",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe the structure of bacteriophages and HIV, and explain how viruses affect their host cells.",
+   "14 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-c1",
+  "pt": "",
+  "labels": [
+   "📋 Plan"
+  ],
+  "ctx": [
+   "State the function of the nucleus, mitochondria, chloroplasts, rough endoplasmic reticulum and Golgi apparatus, and explain how their structure relates to their function.",
+   "State the function of the nucleus, mitochondria, chloroplasts, rough endoplasmic reticulum and Golgi apparatus, and explain how their structure relates to their function.Past-paper style"
+  ],
+  "sum": [
+   "State the function of the nucleus, mitochondria, chloroplasts, rough endoplasmic reticulum and Golgi apparatus, and explain how their structure relates to their function.",
+   "14 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-c1/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "State the function of the nucleus, mitochondria, chloroplasts, rough endoplasmic reticulum and Golgi apparatus, and explain how their structure relates to their function.",
+   "State the function of the nucleus, mitochondria, chloroplasts, rough endoplasmic reticulum and Golgi apparatus, and explain how their structure relates to their function.Past-paper style",
+   "Points to include"
+  ],
+  "sum": [
+   "State the function of the nucleus, mitochondria, chloroplasts, rough endoplasmic reticulum and Golgi apparatus, and explain how their structure relates to their function.",
+   "14 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-c1/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "State the function of the nucleus, mitochondria, chloroplasts, rough endoplasmic reticulum and Golgi apparatus, and explain how their structure relates to their function.",
+   "State the function of the nucleus, mitochondria, chloroplasts, rough endoplasmic reticulum and Golgi apparatus, and explain how their structure relates to their function.Past-paper style",
+   "Points to include"
+  ],
+  "sum": [
+   "State the function of the nucleus, mitochondria, chloroplasts, rough endoplasmic reticulum and Golgi apparatus, and explain how their structure relates to their function.",
+   "14 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-c2",
+  "pt": "",
+  "labels": [
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Compare the structure of prokaryotic and eukaryotic cells."
+  ],
+  "sum": [
+   "Compare the structure of prokaryotic and eukaryotic cells.",
+   "14 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-c2/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "Compare the structure of prokaryotic and eukaryotic cells.",
+   "Points to include"
+  ],
+  "sum": [
+   "Compare the structure of prokaryotic and eukaryotic cells.",
+   "14 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-c2/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "Compare the structure of prokaryotic and eukaryotic cells.",
+   "Points to include"
+  ],
+  "sum": [
+   "Compare the structure of prokaryotic and eukaryotic cells.",
+   "14 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-p1",
+  "pt": "",
+  "labels": [
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Outline the structure of the plasma membrane and describe the roles of membranes within cells.",
+   "Outline the structure of the plasma membrane and describe the roles of membranes within cells.Past-paper style"
+  ],
+  "sum": [
+   "Outline the structure of the plasma membrane and describe the roles of membranes within cells.",
+   "15 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-p1/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "Outline the structure of the plasma membrane and describe the roles of membranes within cells.",
+   "Outline the structure of the plasma membrane and describe the roles of membranes within cells.Past-paper style",
+   "Points to include"
+  ],
+  "sum": [
+   "Outline the structure of the plasma membrane and describe the roles of membranes within cells.",
+   "15 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-p1/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "Outline the structure of the plasma membrane and describe the roles of membranes within cells.",
+   "Outline the structure of the plasma membrane and describe the roles of membranes within cells.Past-paper style",
+   "Points to include"
+  ],
+  "sum": [
+   "Outline the structure of the plasma membrane and describe the roles of membranes within cells.",
+   "15 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-p2",
+  "pt": "",
+  "labels": [
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Describe the ways in which substances move across cell membranes."
+  ],
+  "sum": [
+   "Describe the ways in which substances move across cell membranes.",
+   "13 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-p2/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "Describe the ways in which substances move across cell membranes.",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe the ways in which substances move across cell membranes.",
+   "13 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-p2/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "Describe the ways in which substances move across cell membranes.",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe the ways in which substances move across cell membranes.",
+   "13 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-d1",
+  "pt": "",
+  "labels": [
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Describe the processes involved in a mitotic cell cycle, and explain how meiosis differs from mitosis and contributes to genetic variation.",
+   "Describe the processes involved in a mitotic cell cycle, and explain how meiosis differs from mitosis and contributes to genetic variation.Past-paper style"
+  ],
+  "sum": [
+   "Describe the processes involved in a mitotic cell cycle, and explain how meiosis differs from mitosis and contributes to genetic variation.",
+   "14 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-d1/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "Describe the processes involved in a mitotic cell cycle, and explain how meiosis differs from mitosis and contributes to genetic variation.",
+   "Describe the processes involved in a mitotic cell cycle, and explain how meiosis differs from mitosis and contributes to genetic variation.Past-paper style",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe the processes involved in a mitotic cell cycle, and explain how meiosis differs from mitosis and contributes to genetic variation.",
+   "14 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-d1/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "Describe the processes involved in a mitotic cell cycle, and explain how meiosis differs from mitosis and contributes to genetic variation.",
+   "Describe the processes involved in a mitotic cell cycle, and explain how meiosis differs from mitosis and contributes to genetic variation.Past-paper style",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe the processes involved in a mitotic cell cycle, and explain how meiosis differs from mitosis and contributes to genetic variation.",
+   "14 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-d2",
+  "pt": "",
+  "labels": [
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Explain the link between loss of control of the cell cycle and cancer, and describe how anticancer drugs act on the cell cycle."
+  ],
+  "sum": [
+   "Explain the link between loss of control of the cell cycle and cancer, and describe how anticancer drugs act on the cell cycle.",
+   "13 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-d2/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "Explain the link between loss of control of the cell cycle and cancer, and describe how anticancer drugs act on the cell cycle.",
+   "Points to include"
+  ],
+  "sum": [
+   "Explain the link between loss of control of the cell cycle and cancer, and describe how anticancer drugs act on the cell cycle.",
+   "13 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-d2/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "Explain the link between loss of control of the cell cycle and cancer, and describe how anticancer drugs act on the cell cycle.",
+   "Points to include"
+  ],
+  "sum": [
+   "Explain the link between loss of control of the cell cycle and cancer, and describe how anticancer drugs act on the cell cycle.",
+   "13 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-t1",
+  "pt": "",
+  "labels": [
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Describe the structure of the wall of the ileum and explain how it is adapted for digestion and absorption."
+  ],
+  "sum": [
+   "Describe the structure of the wall of the ileum and explain how it is adapted for digestion and absorption.",
+   "14 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-t1/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "Describe the structure of the wall of the ileum and explain how it is adapted for digestion and absorption.",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe the structure of the wall of the ileum and explain how it is adapted for digestion and absorption.",
+   "14 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-t1/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "Describe the structure of the wall of the ileum and explain how it is adapted for digestion and absorption.",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe the structure of the wall of the ileum and explain how it is adapted for digestion and absorption.",
+   "14 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-t2",
+  "pt": "",
+  "labels": [
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Describe the structure of a mesophytic leaf and explain how it is adapted for photosynthesis while reducing water loss."
+  ],
+  "sum": [
+   "Describe the structure of a mesophytic leaf and explain how it is adapted for photosynthesis while reducing water loss.",
+   "13 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-t2/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "Describe the structure of a mesophytic leaf and explain how it is adapted for photosynthesis while reducing water loss.",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe the structure of a mesophytic leaf and explain how it is adapted for photosynthesis while reducing water loss.",
+   "13 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-t2/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "Describe the structure of a mesophytic leaf and explain how it is adapted for photosynthesis while reducing water loss.",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe the structure of a mesophytic leaf and explain how it is adapted for photosynthesis while reducing water loss.",
+   "13 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-x1",
+  "pt": "",
+  "labels": [
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Describe the structure of the mammalian gas exchange system and explain how it is adapted for efficient gas exchange."
+  ],
+  "sum": [
+   "Describe the structure of the mammalian gas exchange system and explain how it is adapted for efficient gas exchange.",
+   "14 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-x1/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "Describe the structure of the mammalian gas exchange system and explain how it is adapted for efficient gas exchange.",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe the structure of the mammalian gas exchange system and explain how it is adapted for efficient gas exchange.",
+   "14 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-x1/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "Describe the structure of the mammalian gas exchange system and explain how it is adapted for efficient gas exchange.",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe the structure of the mammalian gas exchange system and explain how it is adapted for efficient gas exchange.",
+   "14 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-x2",
+  "pt": "",
+  "labels": [
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Describe gas exchange in a leaf and explain how net gas exchange changes over 24 hours."
+  ],
+  "sum": [
+   "Describe gas exchange in a leaf and explain how net gas exchange changes over 24 hours.",
+   "12 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-x2/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "Describe gas exchange in a leaf and explain how net gas exchange changes over 24 hours.",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe gas exchange in a leaf and explain how net gas exchange changes over 24 hours.",
+   "12 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-x2/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "Describe gas exchange in a leaf and explain how net gas exchange changes over 24 hours.",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe gas exchange in a leaf and explain how net gas exchange changes over 24 hours.",
+   "12 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-tp1",
+  "pt": "",
+  "labels": [
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Write an account of the pathway and mechanisms of the movement of water into, through and out of a terrestrial plant.",
+   "Write an account of the pathway and mechanisms of the movement of water into, through and out of a terrestrial plant.Past-paper style"
+  ],
+  "sum": [
+   "Write an account of the pathway and mechanisms of the movement of water into, through and out of a terrestrial plant.",
+   "15 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-tp1/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "Write an account of the pathway and mechanisms of the movement of water into, through and out of a terrestrial plant.",
+   "Write an account of the pathway and mechanisms of the movement of water into, through and out of a terrestrial plant.Past-paper style",
+   "Points to include"
+  ],
+  "sum": [
+   "Write an account of the pathway and mechanisms of the movement of water into, through and out of a terrestrial plant.",
+   "15 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-tp1/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "Write an account of the pathway and mechanisms of the movement of water into, through and out of a terrestrial plant.",
+   "Write an account of the pathway and mechanisms of the movement of water into, through and out of a terrestrial plant.Past-paper style",
+   "Points to include"
+  ],
+  "sum": [
+   "Write an account of the pathway and mechanisms of the movement of water into, through and out of a terrestrial plant.",
+   "15 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-tp2",
+  "pt": "",
+  "labels": [
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Describe the adaptations of xerophytes and hydrophytes and explain how these adaptations allow them to survive in their habitats.",
+   "Describe the adaptations of xerophytes and hydrophytes and explain how these adaptations allow them to survive in their habitats.Past-paper style"
+  ],
+  "sum": [
+   "Describe the adaptations of xerophytes and hydrophytes and explain how these adaptations allow them to survive in their habitats.",
+   "13 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-tp2/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "Describe the adaptations of xerophytes and hydrophytes and explain how these adaptations allow them to survive in their habitats.",
+   "Describe the adaptations of xerophytes and hydrophytes and explain how these adaptations allow them to survive in their habitats.Past-paper style",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe the adaptations of xerophytes and hydrophytes and explain how these adaptations allow them to survive in their habitats.",
+   "13 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-tp2/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "Describe the adaptations of xerophytes and hydrophytes and explain how these adaptations allow them to survive in their habitats.",
+   "Describe the adaptations of xerophytes and hydrophytes and explain how these adaptations allow them to survive in their habitats.Past-paper style",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe the adaptations of xerophytes and hydrophytes and explain how these adaptations allow them to survive in their habitats.",
+   "13 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-tp3",
+  "pt": "",
+  "labels": [
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Describe translocation in the phloem and the evidence that it involves energy and two-way flow."
+  ],
+  "sum": [
+   "Describe translocation in the phloem and the evidence that it involves energy and two-way flow.",
+   "12 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-tp3/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "Describe translocation in the phloem and the evidence that it involves energy and two-way flow.",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe translocation in the phloem and the evidence that it involves energy and two-way flow.",
+   "12 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-tp3/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "Describe translocation in the phloem and the evidence that it involves energy and two-way flow.",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe translocation in the phloem and the evidence that it involves energy and two-way flow.",
+   "12 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-h1",
+  "pt": "",
+  "labels": [
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Describe the pathway of blood around the body, the cardiac cycle and how one-way flow is maintained.",
+   "Describe the pathway of blood around the body, the cardiac cycle and how one-way flow is maintained.Past-paper style"
+  ],
+  "sum": [
+   "Describe the pathway of blood around the body, the cardiac cycle and how one-way flow is maintained.",
+   "14 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-h1/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "Describe the pathway of blood around the body, the cardiac cycle and how one-way flow is maintained.",
+   "Describe the pathway of blood around the body, the cardiac cycle and how one-way flow is maintained.Past-paper style",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe the pathway of blood around the body, the cardiac cycle and how one-way flow is maintained.",
+   "14 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-h1/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "Describe the pathway of blood around the body, the cardiac cycle and how one-way flow is maintained.",
+   "Describe the pathway of blood around the body, the cardiac cycle and how one-way flow is maintained.Past-paper style",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe the pathway of blood around the body, the cardiac cycle and how one-way flow is maintained.",
+   "14 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-h2",
+  "pt": "",
+  "labels": [
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Describe how the structure of haemoglobin and the partial pressure of oxygen affect oxygen transport, and explain the Bohr effect.",
+   "Describe how the structure of haemoglobin and the partial pressure of oxygen affect oxygen transport, and explain the Bohr effect.Past-paper style"
+  ],
+  "sum": [
+   "Describe how the structure of haemoglobin and the partial pressure of oxygen affect oxygen transport, and explain the Bohr effect.",
+   "14 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-h2/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "Describe how the structure of haemoglobin and the partial pressure of oxygen affect oxygen transport, and explain the Bohr effect.",
+   "Describe how the structure of haemoglobin and the partial pressure of oxygen affect oxygen transport, and explain the Bohr effect.Past-paper style",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe how the structure of haemoglobin and the partial pressure of oxygen affect oxygen transport, and explain the Bohr effect.",
+   "14 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-h2/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "Describe how the structure of haemoglobin and the partial pressure of oxygen affect oxygen transport, and explain the Bohr effect.",
+   "Describe how the structure of haemoglobin and the partial pressure of oxygen affect oxygen transport, and explain the Bohr effect.Past-paper style",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe how the structure of haemoglobin and the partial pressure of oxygen affect oxygen transport, and explain the Bohr effect.",
+   "14 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-h3",
+  "pt": "",
+  "labels": [
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Describe the process of blood clotting."
+  ],
+  "sum": [
+   "Describe the process of blood clotting.",
+   "13 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-h3/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "Describe the process of blood clotting.",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe the process of blood clotting.",
+   "13 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-h3/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "Describe the process of blood clotting.",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe the process of blood clotting.",
+   "13 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-a1",
+  "pt": "",
+  "labels": [
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Describe how ecological factors influence the distribution of organisms, and how the distribution and abundance of plants in a habitat can be investigated."
+  ],
+  "sum": [
+   "Describe how ecological factors influence the distribution of organisms, and how the distribution and abundance of plants in a habitat can be investigated.",
+   "14 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-a1/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "Describe how ecological factors influence the distribution of organisms, and how the distribution and abundance of plants in a habitat can be investigated.",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe how ecological factors influence the distribution of organisms, and how the distribution and abundance of plants in a habitat can be investigated.",
+   "14 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-a1/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "Describe how ecological factors influence the distribution of organisms, and how the distribution and abundance of plants in a habitat can be investigated.",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe how ecological factors influence the distribution of organisms, and how the distribution and abundance of plants in a habitat can be investigated.",
+   "14 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-b1",
+  "pt": "",
+  "labels": [
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Explain what is meant by biodiversity and describe how species diversity can be measured, and the principles of taxonomy."
+  ],
+  "sum": [
+   "Explain what is meant by biodiversity and describe how species diversity can be measured, and the principles of taxonomy.",
+   "14 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-b1/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "Explain what is meant by biodiversity and describe how species diversity can be measured, and the principles of taxonomy.",
+   "Points to include"
+  ],
+  "sum": [
+   "Explain what is meant by biodiversity and describe how species diversity can be measured, and the principles of taxonomy.",
+   "14 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-b1/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "Explain what is meant by biodiversity and describe how species diversity can be measured, and the principles of taxonomy.",
+   "Points to include"
+  ],
+  "sum": [
+   "Explain what is meant by biodiversity and describe how species diversity can be measured, and the principles of taxonomy.",
+   "14 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-hi1",
+  "pt": "",
+  "labels": [
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Describe how agricultural practices and pollution of waterways can affect biodiversity, and the strategies used to reduce these effects."
+  ],
+  "sum": [
+   "Describe how agricultural practices and pollution of waterways can affect biodiversity, and the strategies used to reduce these effects.",
+   "15 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-hi1/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "Describe how agricultural practices and pollution of waterways can affect biodiversity, and the strategies used to reduce these effects.",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe how agricultural practices and pollution of waterways can affect biodiversity, and the strategies used to reduce these effects.",
+   "15 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-hi1/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "Describe how agricultural practices and pollution of waterways can affect biodiversity, and the strategies used to reduce these effects.",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe how agricultural practices and pollution of waterways can affect biodiversity, and the strategies used to reduce these effects.",
+   "15 points · you need 11+ for the top band"
+  ],
+  "txt": ""
+ }
+]

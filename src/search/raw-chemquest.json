@@ -1,0 +1,2245 @@
+[
+ {
+  "h": "elemental-frontier",
+  "pt": "",
+  "labels": [
+   "Enter AS1 →",
+   "← AS1"
+  ],
+  "ctx": [
+   "The Elemental Frontier",
+   "Section A Bank",
+   "Definition Dash",
+   "Definition Builder"
+  ],
+  "sum": [
+   "Explore atoms, bonding, formulae, redox and inorganic chemistry.",
+   "Tap a sample to hold it in a blue Bunsen flame. Learn the colour exactly as CCEA words it."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "molecular-realm",
+  "pt": "",
+  "labels": [
+   "Enter AS2 →",
+   "← AS2"
+  ],
+  "ctx": [
+   "The Molecular Frontier",
+   "Section A Bank",
+   "Definition Dash",
+   "Definition Builder"
+  ],
+  "sum": [
+   "Discover organic chemistry, energetics, equilibria and reaction mechanisms.",
+   "Ethene gas is bubbled through hydrogen bromide at room temperature."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "quiz-as1",
+  "pt": "",
+  "labels": [
+   "Section A Bank | 10 random multiple-choice questions"
+  ],
+  "ctx": [
+   "Mixed practice"
+  ],
+  "sum": [
+   "Questions from every AS1 topic."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "dash-as1-all",
+  "pt": "",
+  "labels": [
+   "Test all"
+  ],
+  "ctx": [
+   "Mixed practice"
+  ],
+  "sum": [
+   "Questions from every AS1 topic."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "dash-as1-random",
+  "pt": "",
+  "labels": [
+   "Random"
+  ],
+  "ctx": [
+   "Mixed practice"
+  ],
+  "sum": [
+   "Questions from every AS1 topic."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "fill-as1-all",
+  "pt": "",
+  "labels": [
+   "Test all"
+  ],
+  "ctx": [
+   "Mixed practice"
+  ],
+  "sum": [
+   "Questions from every AS1 topic."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "fill-as1-random",
+  "pt": "",
+  "labels": [
+   "Random"
+  ],
+  "ctx": [
+   "Mixed practice"
+  ],
+  "sum": [
+   "Questions from every AS1 topic."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "colour-as1",
+  "pt": "",
+  "labels": [
+   "Colour Lab: mixed | 29 observations"
+  ],
+  "ctx": [
+   "Practicals"
+  ],
+  "sum": [
+   "Colour changes, tests and 6-mark methods."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "flame",
+  "pt": "",
+  "labels": [
+   "Flame Test Lab | 1.10 Qualitative tests",
+   "Flame Test Lab | Learn the six flame colours",
+   "Flame Test Lab",
+   "← Explore"
+  ],
+  "ctx": [
+   "Practicals",
+   "Qualitative tests",
+   "Practise this topic"
+  ],
+  "sum": [
+   "Colour changes, tests and 6-mark methods."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "notes-1-1",
+  "pt": "",
+  "labels": [
+   "Lab Book | Key points and exam tips"
+  ],
+  "ctx": [
+   "Formulae, equations and amounts of substance"
+  ],
+  "sum": [],
+  "txt": "C H E M Q U E S T CHEMISTRY AS1 · Lab Book 1.1 Formulae, equations and amounts of substance ← AS1 mass (g) moles M (g mol⁻¹) n = m ÷ M · c = n ÷ V(dm³) · gas: V = n × 24 dm³ Key points Moles: n = m ÷ M. Solutions: c = n ÷ V, with V in dm³ (cm³ ÷ 1000). Gases: one mole occupies 24 dm³ at 293 K and 1 atm (data leaflet value). Use the mole ratio from the balanced equation, e.g. Na₂CO₃ + 2HCl uses a 1 : 2 ratio. Hydrated salts: find the moles of anhydrous salt and of water, then x = moles of water ÷ moles of salt. Ionic equations: split only soluble ionic compounds and strong acids/alkalis (aq). Keep solids, liquids, gases and covalent molecules together. Name ions using oxidation states, e.g. sulfate(VI), chlorate(I) ClO⁻, chlorate(V) ClO₃⁻, manganate(VII) MnO₄⁻. Exam tips Label every step of a calculation, e.g. “moles of HCl = …”. Error carried forward marks need visible working. Scale up properly: 25.0 cm³ taken from 250 cm³ means × 10. Give the final answer to the precision the question asks for. Don’t round in the middle of a calculation. A molecular ion is two or more atoms covalently bonded with an overall charge. A charged single atom is not enough. The examiner says no to… Forgetting to convert cm³ to dm³ Ignoring the mole ratio Writing charges as +2 instead of 2+ CCEA definitions (7) Molecular ion 1.1.1 Two or more atoms covalently bonded with an overall charge. Avogadro constant 1.1.4 Number of atoms in 12.000 g of carbon-12. Mole 1.1.4 The amount of substance which contains the Avogadro constant of atoms, molecules or groups of ions. Molar mass 1.1.4 The mass of one mole of a substance. Anhydrous (salt) 1.1.7 A salt which contains no water of crystallisation. Hydrated (salt) 1.1.7 A salt which contains water of crystallisation. Water of crystallisation 1.1.7 Water chemically bonded within a crystal structure. Practise this topic Topic Quiz Definition Dash Definition Builder Ionic Equation Builder Finding water of crystallisation"
+ },
+ {
+  "h": "quiz-1-1",
+  "pt": "",
+  "labels": [
+   "Topic Quiz | 8 CCEA-style questions",
+   "Topic Quiz"
+  ],
+  "ctx": [
+   "Formulae, equations and amounts of substance",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "dash-1-1-all",
+  "pt": "",
+  "labels": [
+   "Test all"
+  ],
+  "ctx": [
+   "Formulae, equations and amounts of substance"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "dash-1-1-random",
+  "pt": "",
+  "labels": [
+   "Random",
+   "Definition Dash"
+  ],
+  "ctx": [
+   "Formulae, equations and amounts of substance",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "fill-1-1-all",
+  "pt": "",
+  "labels": [
+   "Test all"
+  ],
+  "ctx": [
+   "Formulae, equations and amounts of substance"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "fill-1-1-random",
+  "pt": "",
+  "labels": [
+   "Random",
+   "Definition Builder"
+  ],
+  "ctx": [
+   "Formulae, equations and amounts of substance",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "ionic",
+  "pt": "",
+  "labels": [
+   "Ionic Equation Builder | Split · cross out · write",
+   "Ionic Equation Builder"
+  ],
+  "ctx": [
+   "Formulae, equations and amounts of substance",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "ionforge",
+  "pt": "",
+  "labels": [
+   "Ion Forge | 16 molecular ions · charges · build formulae"
+  ],
+  "ctx": [
+   "Formulae, equations and amounts of substance"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "prac-cryst",
+  "pt": "",
+  "labels": [
+   "Finding water of crystallisation | Practical Builder · 6 marks",
+   "Finding water of crystallisation"
+  ],
+  "ctx": [
+   "Formulae, equations and amounts of substance",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "notes-1-2",
+  "pt": "",
+  "labels": [
+   "Lab Book | Key points and exam tips"
+  ],
+  "ctx": [
+   "Atomic structure"
+  ],
+  "sum": [],
+  "txt": "C H E M Q U E S T CHEMISTRY AS1 · Lab Book 1.2 Atomic structure ← AS1 Na Mg Al Si P S Cl Ar 1st IE / kJ mol⁻¹ dips: Al (3p) and S (paired 3p) Key points Proton: relative mass 1, charge +1. Neutron: mass 1, charge 0. Electron: mass 1/1840, charge −1. Relative atomic mass: weighted mean mass of an atom relative to 1/12 of a carbon-12 atom. Calculate it from isotope abundances. Mass spectrum of Cl₂: peaks at m/z 35, 37 (³⁵Cl⁺, ³⁷Cl⁺) and 70, 72, 74 (Cl₂⁺ molecular ions). Electron configurations: written in principal quantum number order. Cr = [Ar] 3d⁵ 4s¹ and Cu = [Ar] 3d¹⁰ 4s¹. Ions lose 4s electrons before 3d. First IE generally increases across a period (more protons, same shielding). Dips at Group III (3p electron is higher in energy) and Group VI (pairing repulsion). IE decreases down a group: the outer electron is further from the nucleus and more shielded. Exam tips IE equations need state symbols: Na(g) → Na⁺(g) + e⁻. Write 3d before 4s and use lower-case s, p, d. For trend explanations, mention distance from the nucleus, shielding and nuclear charge, and explain for the element the question names. For a QWC mass spectrum answer, give the number of peaks, the m/z values and the species WITH charges. The examiner says no to… Writing configurations in filling order Giving species without their + charge Only explaining the other element in a comparison CCEA definitions (10) Atomic number 1.2.2 The number of protons in (the nucleus of) an atom. Mass number 1.2.2 The total number of protons and neutrons in (the nucleus of) an atom. Relative atomic mass 1.2.3 The average (weighted mean) mass of an atom of an element relative to one-twelfth of the mass of an atom of carbon-12. Relative isotopic mass 1.2.3 The mass of an atom of an isotope of an element relative to one-twelfth of the mass of an atom of carbon-12. Isotopes 1.2.4 Atoms which have the same atomic number but a different mass number (contain the same number of protons but a different number of neutrons). Relative formula mass 1.2.5 The average (weighted mean) mass of a formula unit relative to one-twelfth of the mass of an atom of carbon-12. Relative molecular mass 1.2.5 The average (weighted mean) mass of a molecule relative to one-twelfth of the mass of an atom of carbon-12. First ionisation energy 1.2.11 The energy required to convert one mole of gaseous atoms into gaseous ions with a single positive charge. Second ionisation energy 1.2.11 The energy required to convert one mole of gaseous ions"
+ },
+ {
+  "h": "quiz-1-2",
+  "pt": "",
+  "labels": [
+   "Topic Quiz | 9 CCEA-style questions",
+   "Topic Quiz"
+  ],
+  "ctx": [
+   "Atomic structure",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "dash-1-2-all",
+  "pt": "",
+  "labels": [
+   "Test all"
+  ],
+  "ctx": [
+   "Atomic structure"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "dash-1-2-random",
+  "pt": "",
+  "labels": [
+   "Random",
+   "Definition Dash"
+  ],
+  "ctx": [
+   "Atomic structure",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "fill-1-2-all",
+  "pt": "",
+  "labels": [
+   "Test all"
+  ],
+  "ctx": [
+   "Atomic structure"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "fill-1-2-random",
+  "pt": "",
+  "labels": [
+   "Random",
+   "Definition Builder"
+  ],
+  "ctx": [
+   "Atomic structure",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "atom",
+  "pt": "",
+  "labels": [
+   "Inside the Atom | Build atoms, ions and configurations"
+  ],
+  "ctx": [
+   "Atomic structure"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "isotope",
+  "pt": "",
+  "labels": [
+   "Isotope Investigator | Mass spectra · calculate Ar"
+  ],
+  "ctx": [
+   "Atomic structure"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "notes-1-3",
+  "pt": "",
+  "labels": [
+   "Lab Book | Key points and exam tips"
+  ],
+  "ctx": [
+   "Bonding"
+  ],
+  "sum": [],
+  "txt": "C H E M Q U E S T CHEMISTRY AS1 · Lab Book 1.3 Bonding ← AS1 [Na]⁺ Cl × − Outer shells only · charges in brackets · × = electron from Na Key points Ionic bonding: electrostatic attraction between oppositely charged ions. Covalent bond: electrostatic attraction between a shared pair of electrons and the nuclei of the bonded atoms. Co-ordinate (dative covalent) bond: one atom provides both electrons, e.g. in NH₄⁺ and H₃O⁺. Metallic bonding: attraction between positive ions and delocalised electrons. Electronegativity: the extent to which an atom attracts the bonding electrons in a covalent bond. Unequal sharing gives a polar bond (δ+/δ−). Octet rule: atoms gain, lose or share electrons to get eight in the outer shell. Learn the exceptions. Exam tips Dot and cross: outer electrons only, with ion charges outside square brackets. Say “co-ordinate” or “dative covalent”. “Dative” on its own was not accepted. For peroxide (O₂²⁻), show the O–O covalent bond, the correct outer electrons and the 2− charge. In metallic bonding, say the electrons are delocalised. “Free” alone does not mean delocalised. The examiner says no to… Including inner-shell electrons Missing charges on ions Writing “dative” alone CCEA definitions (6) Covalent bond 1.3.3 The electrostatic attraction between a shared pair of electrons and the nuclei of bonded atoms. Co-ordinate (dative) bond 1.3.5 A shared pair of electrons between two atoms. One atom provides both electrons. Octet rule 1.3.7 When reacting, an atom tends to gain, lose or share electrons to achieve eight in its outer shell. Electronegativity 1.3.8 The extent to which an atom attracts the bonding electrons in a covalent bond. Polar bond 1.3.9 A covalent bond in which there is unequal sharing of the bonding electrons. Delocalised electrons 1.3.10 Outer electrons do not have fixed positions but move freely. Practise this topic Topic Quiz Definition Dash Definition Builder"
+ },
+ {
+  "h": "quiz-1-3",
+  "pt": "",
+  "labels": [
+   "Topic Quiz | 7 CCEA-style questions",
+   "Topic Quiz"
+  ],
+  "ctx": [
+   "Bonding",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "dash-1-3-all",
+  "pt": "",
+  "labels": [
+   "Test all"
+  ],
+  "ctx": [
+   "Bonding"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "dash-1-3-random",
+  "pt": "",
+  "labels": [
+   "Random",
+   "Definition Dash"
+  ],
+  "ctx": [
+   "Bonding",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "fill-1-3-all",
+  "pt": "",
+  "labels": [
+   "Test all"
+  ],
+  "ctx": [
+   "Bonding"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "fill-1-3-random",
+  "pt": "",
+  "labels": [
+   "Random",
+   "Definition Builder"
+  ],
+  "ctx": [
+   "Bonding",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "bondbuilder",
+  "pt": "",
+  "labels": [
+   "The Bonding Workshop | Build · inspect in 3D · repair · exam challenge"
+  ],
+  "ctx": [
+   "Bonding"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "notes-1-4",
+  "pt": "",
+  "labels": [
+   "Lab Book | Key points and exam tips"
+  ],
+  "ctx": [
+   "Intermolecular forces"
+  ],
+  "sum": [],
+  "txt": "C H E M Q U E S T CHEMISTRY AS1 · Lab Book 1.4 Intermolecular forces ← AS1 H O H δ− δ+ hydrogen bond O H H δ− Key points van der Waals’ forces: attraction between instantaneous and induced dipoles on neighbouring molecules. They are present between all molecules. They get stronger as the number of electrons increases. Permanent dipole–dipole attraction: between polar molecules (δ+ end of one, δ− end of the next). Hydrogen bond: a lone pair on N, O or F in one molecule attracts an H covalently bonded to N, O or F in a neighbouring molecule. Strength: hydrogen bonds > permanent dipole–dipole > van der Waals’. More energy is needed to break stronger forces, so the boiling point is higher. HF, H₂O and NH₃ have unusually high boiling points because of hydrogen bonding. Exam tips Always write “between molecules”. Around half of candidates lost marks for missing this. Explain trends by the NUMBER OF ELECTRONS. “Increasing mass” was not accepted. Compare both substances: name the forces in each one. Hydrogen bond diagram: show δ+ and δ−, the lone pair, and label the hydrogen bond. The examiner says no to… Missing “between molecules” Using mass instead of electrons Calling a hydrogen bond just an “intermolecular force” CCEA definitions (4) Intermolecular 1.4.1 Between neighbouring molecules (as opposed to intramolecular). van der Waals’ forces 1.4.1 The attraction between instantaneous and induced dipoles on neighbouring molecules. Permanent dipole-dipole attraction 1.4.1 Attraction between the positive end, δ+, of the permanent dipole on a molecule with the negative end, δ−, of the permanent dipole of a neighbouring molecule. Hydrogen bond 1.4.1 The attraction between a lone pair of electrons on a very electronegative atom (i.e. N, O, F) in one molecule and a hydrogen atom in a neighbouring molecule, in which the hydrogen atom is covalently bonded to a very electronegative atom (N, O, F). Practise this topic Topic Quiz Definition Dash Definition Builder"
+ },
+ {
+  "h": "quiz-1-4",
+  "pt": "",
+  "labels": [
+   "Topic Quiz | 6 CCEA-style questions",
+   "Topic Quiz"
+  ],
+  "ctx": [
+   "Intermolecular forces",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "dash-1-4-all",
+  "pt": "",
+  "labels": [
+   "Test all"
+  ],
+  "ctx": [
+   "Intermolecular forces"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "dash-1-4-random",
+  "pt": "",
+  "labels": [
+   "Random",
+   "Definition Dash"
+  ],
+  "ctx": [
+   "Intermolecular forces",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "fill-1-4-all",
+  "pt": "",
+  "labels": [
+   "Test all"
+  ],
+  "ctx": [
+   "Intermolecular forces"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "fill-1-4-random",
+  "pt": "",
+  "labels": [
+   "Random",
+   "Definition Builder"
+  ],
+  "ctx": [
+   "Intermolecular forces",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "forcefield",
+  "pt": "",
+  "labels": [
+   "The Force Field | Find · magnet · battle · melt · experiment"
+  ],
+  "ctx": [
+   "Intermolecular forces"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "notes-1-5",
+  "pt": "",
+  "labels": [
+   "Lab Book | Key points and exam tips"
+  ],
+  "ctx": [
+   "Structure"
+  ],
+  "sum": [],
+  "txt": "C H E M Q U E S T CHEMISTRY AS1 · Lab Book 1.5 Structure ← AS1 Graphite: layers of hexagons, weak van der Waals’ forces between layers Key points Giant ionic lattice (e.g. NaCl): high melting point, conducts when molten or in solution. Giant metallic lattice: conducts as a solid because delocalised electrons can move. Giant covalent (macromolecular): diamond (each C bonded to 4, tetrahedral) and graphite (each C bonded to 3, in layers). Graphite conducts: delocalised electrons are free to move and carry charge. Its layers slide because of weak van der Waals’ forces between them. Molecular covalent (e.g. I₂, S₈): weak van der Waals’ forces between molecules, so a low melting point. Iodine is insoluble in water because iodine is non-polar and water is polar. Exam tips Use “molecular covalent”. “Simple molecular” is NOT accepted. High melting point of an ionic solid: strong electrostatic attractions between oppositely charged ions in a giant lattice, so lots of energy is needed to break them. Never mention molecules or van der Waals’ forces for an ionic compound. Graphite diagram: at least three hexagons that tessellate, in at least two layers, labelled carbon atoms. The examiner says no to… “Simple molecular” Saying ionic compounds contain molecules Writing “electricity” or “current” instead of “carry charge” Practise this topic Topic Quiz"
+ },
+ {
+  "h": "quiz-1-5",
+  "pt": "",
+  "labels": [
+   "Topic Quiz | 7 CCEA-style questions",
+   "Topic Quiz"
+  ],
+  "ctx": [
+   "Structure",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "lattice",
+  "pt": "",
+  "labels": [
+   "Lattice Builder | Build in 3D · test properties · Structure Detective"
+  ],
+  "ctx": [
+   "Structure"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "notes-1-6",
+  "pt": "",
+  "labels": [
+   "Lab Book | Key points and exam tips"
+  ],
+  "ctx": [
+   "Shapes of molecules"
+  ],
+  "sum": [],
+  "txt": "C H E M Q U E S T CHEMISTRY AS1 · Lab Book 1.6 Shapes of molecules ← AS1 C tetrahedral 109.5° N pyramidal 107° O bent 104.5° Key points Electron pairs repel and get as far apart as possible. Lone pairs repel more than bonding pairs. 2 bonding pairs: linear, 180° (BeCl₂, CO₂). 3: trigonal planar, 120° (BF₃). 4 bonding pairs: tetrahedral, 109.5° (CH₄, NH₄⁺). 3 bonding + 1 lone pair: pyramidal, 107° (NH₃, H₃O⁺). 2 bonding + 2 lone pairs: bent (V-shaped), 104.5° (H₂O). 5 pairs: trigonal bipyramidal (PCl₅). 6 pairs: octahedral, 90° (SF₆). A molecule with polar bonds can be non-polar if it is symmetrical, e.g. CO₂ and CCl₄. Exam tips Always include the degree sign. H₃O⁺ is pyramidal at 107°; 104° and 109.5° are wrong. Explain a shape by stating the number of bonding pairs and lone pairs, then the repulsion idea. 3D drawings: wedges come out of the page, dashed lines go behind it, solid lines are in the plane. The examiner says no to… Missing the ° sign Forgetting lone pairs Using wedges and dashes the wrong way round Practise this topic Topic Quiz Shape Shifter Electron Pair Escape Bond Angle Blitz Dipole Detective Methane vs water Ammonia vs boron trifluoride Polar or non-polar?"
+ },
+ {
+  "h": "quiz-1-6",
+  "pt": "",
+  "labels": [
+   "Topic Quiz | 8 CCEA-style questions",
+   "Topic Quiz"
+  ],
+  "ctx": [
+   "Shapes of molecules",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "shifter",
+  "pt": "",
+  "labels": [
+   "Shape Shifter | Build molecules in 3D",
+   "Shape Shifter"
+  ],
+  "ctx": [
+   "Shapes of molecules",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "escape",
+  "pt": "",
+  "labels": [
+   "Electron Pair Escape | Work out shapes room by room",
+   "Electron Pair Escape"
+  ],
+  "ctx": [
+   "Shapes of molecules",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "blitz",
+  "pt": "",
+  "labels": [
+   "Bond Angle Blitz | Timed bond angles",
+   "Bond Angle Blitz"
+  ],
+  "ctx": [
+   "Shapes of molecules",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "dipole",
+  "pt": "",
+  "labels": [
+   "Dipole Detective | Polar or non-polar, and why",
+   "Dipole Detective"
+  ],
+  "ctx": [
+   "Shapes of molecules",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "prac-msm-ch4",
+  "pt": "",
+  "labels": [
+   "Methane vs water | Mark Scheme Mechanic · 6 marks",
+   "Methane vs water"
+  ],
+  "ctx": [
+   "Shapes of molecules",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "prac-msm-nh3",
+  "pt": "",
+  "labels": [
+   "Ammonia vs boron trifluoride | Mark Scheme Mechanic · 6 marks",
+   "Ammonia vs boron trifluoride"
+  ],
+  "ctx": [
+   "Shapes of molecules",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "prac-msm-pol",
+  "pt": "",
+  "labels": [
+   "Polar or non-polar? | Mark Scheme Mechanic · 6 marks",
+   "Polar or non-polar?"
+  ],
+  "ctx": [
+   "Shapes of molecules",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "notes-1-7",
+  "pt": "",
+  "labels": [
+   "Lab Book | Key points and exam tips"
+  ],
+  "ctx": [
+   "Redox"
+  ],
+  "sum": [],
+  "txt": "C H E M Q U E S T CHEMISTRY AS1 · Lab Book 1.7 Redox ← AS1 -1 Cl⁻ 0 Cl₂ +1 ClO⁻ +5 ClO₃⁻ Disproportionation: Cl₂ (0) is reduced to Cl⁻ (−1) and oxidised to ClO⁻ (+1) Key points Oxidation is loss of electrons or an increase in oxidation state. Reduction is gain of electrons or a decrease in oxidation state. An oxidising agent is an electron acceptor. A reducing agent is an electron donor. Oxidation state rules: an element is 0, O is −2 (−1 in peroxides), H is +1 (−1 in metal hydrides), and the states add up to the overall charge. Half-equations in acid: balance O with H₂O, H with H⁺, then charge with e⁻. Example: MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O. Disproportionation: oxidation and reduction of the same element in the same reaction, e.g. Cl₂ + 2NaOH → NaCl + NaClO + H₂O. With hot, concentrated NaOH: 3Cl₂ + 6NaOH → 5NaCl + NaClO₃ + 3H₂O. Exam tips If asked about oxidation “in terms of oxidation states”, don’t define it by electrons. Write oxidation states as +2 and charges as 2+. Use systematic names: manganate(VII), manganese(II), chlorate(I). “Permanganate” lost marks. In a disproportionation definition or explanation, name the element, e.g. chlorine. The examiner says no to… Missing H⁺ or H₂O in half-equations Unbalanced charges “Permanganate” CCEA definitions (6) Redox 1.7.2 Oxidation and reduction occur in the same reaction. Oxidation 1.7.2 Loss of electrons / increase in oxidation state. Reduction 1.7.2 Gain of electrons / decrease in oxidation state. Oxidising agent 1.7.3 Electron acceptor. Reducing agent 1.7.3 Electron donor. Disproportionation 1.7.4 Oxidation and reduction of the same element in the same reaction. Practise this topic Topic Quiz Definition Dash Definition Builder"
+ },
+ {
+  "h": "quiz-1-7",
+  "pt": "",
+  "labels": [
+   "Topic Quiz | 7 CCEA-style questions",
+   "Topic Quiz"
+  ],
+  "ctx": [
+   "Redox",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "dash-1-7-all",
+  "pt": "",
+  "labels": [
+   "Test all"
+  ],
+  "ctx": [
+   "Redox"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "dash-1-7-random",
+  "pt": "",
+  "labels": [
+   "Random",
+   "Definition Dash"
+  ],
+  "ctx": [
+   "Redox",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "fill-1-7-all",
+  "pt": "",
+  "labels": [
+   "Test all"
+  ],
+  "ctx": [
+   "Redox"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "fill-1-7-random",
+  "pt": "",
+  "labels": [
+   "Random",
+   "Definition Builder"
+  ],
+  "ctx": [
+   "Redox",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "heist",
+  "pt": "",
+  "labels": [
+   "Electron Heist | Oxidation states · move electrons · half-equations"
+  ],
+  "ctx": [
+   "Redox"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "notes-1-8",
+  "pt": "",
+  "labels": [
+   "Lab Book | Key points and exam tips"
+  ],
+  "ctx": [
+   "The halogens"
+  ],
+  "sum": [],
+  "txt": "C H E M Q U E S T CHEMISTRY AS1 · Lab Book 1.8 The halogens ← AS1 F₂ yellow gas Cl₂ green/yellow-green gas Br₂ red-brown liquid I₂ grey-black solid Down the group: boiling point ↑ · oxidising power ↓ · halide reducing power ↑ Key points Appearance: F₂ yellow gas, Cl₂ green/yellow-green gas, Br₂ red-brown liquid, I₂ grey-black solid with violet/purple vapour. Boiling point increases down the group: more electrons, so stronger van der Waals’ forces between molecules. Oxidising power decreases down the group: Cl₂ displaces Br⁻ and I⁻, and Br₂ displaces I⁻. Halides with concentrated H₂SO₄: reducing power increases Cl⁻ < Br⁻ < I⁻, so the products get more varied. Silver nitrate test: AgCl white, AgBr cream, AgI yellow. Their solubility in ammonia decreases down the group. Chlorine in water: Cl₂ + H₂O ⇌ HCl + HClO, used to sterilise drinking water. Ozone is an alternative. Exam tips Learn colours exactly: red-brown, not red or brown alone. NaCl + H₂SO₄ gives NaHSO₄ + HCl, not Na₂SO₄. Give products with state symbols when asked. The HCl gas test needs a glass rod or stopper dipped in CONCENTRATED ammonia. It gives white fumes, not “misty”. The examiner says no to… Wrong colour wording Giving two tests when one is wrong (this loses all the marks) Missing state symbols Practise this topic Topic Quiz Colour Lab"
+ },
+ {
+  "h": "quiz-1-8",
+  "pt": "",
+  "labels": [
+   "Topic Quiz | 7 CCEA-style questions",
+   "Topic Quiz"
+  ],
+  "ctx": [
+   "The halogens",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "colour-1-8",
+  "pt": "",
+  "labels": [
+   "Colour Lab | 12 observations",
+   "Colour Lab"
+  ],
+  "ctx": [
+   "The halogens",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "halolab",
+  "pt": "",
+  "labels": [
+   "Halogen Lab | First-person practical · 10 stations"
+  ],
+  "ctx": [
+   "The halogens"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "notes-1-9",
+  "pt": "",
+  "labels": [
+   "Lab Book | Key points and exam tips"
+  ],
+  "ctx": [
+   "Acid–base titrations"
+  ],
+  "sum": [],
+  "txt": "C H E M Q U E S T CHEMISTRY AS1 · Lab Book 1.9 Acid–base titrations ← AS1 white tile read at the bottom of the meniscus Methyl orange: acid red · alkali yellow Phenolphthalein: acid colourless · alkali pink Key points Apparatus: pipette and pipette filler, burette, conical flask, white tile, filter funnel, volumetric flask. Rinse the pipette and burette with the solution they will contain. Rinse the conical flask with deionised water only. Read the burette at the bottom of the meniscus, to 2 d.p. ending in 0 or 5. Concordant titres are within 0.20 cm³. Methyl orange: acid red, alkali yellow. Phenolphthalein: acid colourless, alkali pink. Alphabet tip: acid before alkali. Red before yellow, colourless before pink. The end point goes FROM the flask’s colour TO the colour of what you add. Standard solution: weigh, dissolve in a small volume of deionised water, transfer with washings to a volumetric flask, make up so the bottom of the meniscus is on the mark, stopper and invert. Exam tips Rinse it with what goes in it: burette with the acid, pipette with the alkali, conical flask with deionised water only. Remove the funnel before titrating and make sure the jet below the tap is full (no air bubble). Never blow out the last drop from a pipette: it is calibrated to leave it behind. Only a few (3–5) drops of indicator, and use a white tile to see the colour change. Rough first, then add drop by drop near the end point, swirling. Repeat until two titres are within 0.20 cm³, and average only the concordant ones. Strong acid with a weak base (e.g. a carbonate): use methyl orange. Weak acid with a strong base: use phenolphthalein. Add dropwise near the end point and swirl. Rinse the sides of the flask with deionised water during the titration. “Burette not refilled” tables: the next initial reading is the last final reading. Weak acid or base: partially dissociates in solution. Don’t mention pH. The examiner says no to… Rinsing the conical flask with the alkali Reading the top of the meniscus Writing “clear” instead of colourless CCEA definitions (5) Strong acid/base 1.9.1 Fully dissociates in solution. Weak acid/base 1.9.1 Partially dissociates in solution. Molarity 1.9.7 Concentration in mol dm⁻³ expressed using M. Concentration 1.9.7 Number of moles or mass present in a stated volume. Standard solution 1.9.8 A solution for which the concentration is known. Practise this topic Topic Quiz Definition Dash Definition Builder Colour Lab Preparing a standard solution C"
+ },
+ {
+  "h": "quiz-1-9",
+  "pt": "",
+  "labels": [
+   "Topic Quiz | 6 CCEA-style questions",
+   "Topic Quiz"
+  ],
+  "ctx": [
+   "Acid–base titrations",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "dash-1-9-all",
+  "pt": "",
+  "labels": [
+   "Test all"
+  ],
+  "ctx": [
+   "Acid–base titrations"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "dash-1-9-random",
+  "pt": "",
+  "labels": [
+   "Random",
+   "Definition Dash"
+  ],
+  "ctx": [
+   "Acid–base titrations",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "fill-1-9-all",
+  "pt": "",
+  "labels": [
+   "Test all"
+  ],
+  "ctx": [
+   "Acid–base titrations"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "fill-1-9-random",
+  "pt": "",
+  "labels": [
+   "Random",
+   "Definition Builder"
+  ],
+  "ctx": [
+   "Acid–base titrations",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "colour-1-9",
+  "pt": "",
+  "labels": [
+   "Colour Lab | 4 observations",
+   "Colour Lab"
+  ],
+  "ctx": [
+   "Acid–base titrations",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "titration",
+  "pt": "",
+  "labels": [
+   "Titration Lab | First-person practical · 3 stages"
+  ],
+  "ctx": [
+   "Acid–base titrations"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "prac-std",
+  "pt": "",
+  "labels": [
+   "Preparing a standard solution | Practical Builder · 6 marks",
+   "Preparing a standard solution"
+  ],
+  "ctx": [
+   "Acid–base titrations",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "prac-titr",
+  "pt": "",
+  "labels": [
+   "Carrying out a titration | Practical Builder · 6 marks",
+   "Carrying out a titration"
+  ],
+  "ctx": [
+   "Acid–base titrations",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "notes-1-10",
+  "pt": "",
+  "labels": [
+   "Lab Book | Key points and exam tips"
+  ],
+  "ctx": [
+   "Qualitative tests"
+  ],
+  "sum": [],
+  "txt": "C H E M Q U E S T CHEMISTRY AS1 · Lab Book 1.10 Qualitative tests ← AS1 Li⁺ Na⁺ K⁺ Ca²⁺ Ba²⁺ Cu²⁺ Key points H₂: ‘pop’ with a burning splint. O₂: relights a glowing splint. CO₂: limewater turns milky. Cl₂: bleaches damp litmus/UI paper. HCl or NH₃: white fumes with concentrated NH₃ or concentrated HCl on a glass rod. Flame tests (nichrome wire, concentrated HCl, blue Bunsen flame): Li⁺ crimson, Na⁺ yellow/orange, K⁺ lilac, Ca²⁺ brick red/red, Ba²⁺ green/apple green, Cu²⁺ green-blue/blue-green. NH₄⁺: warm with sodium hydroxide solution, then test the gas for NH₃. SO₄²⁻: make a solution and add barium chloride solution, giving a white precipitate. Halides: dissolve in dilute nitric acid, add silver nitrate solution, then dilute and concentrated ammonia solution. Iodine: starch turns blue-black. Exam tips Use “precipitate” or “ppt”. “Solid” is not accepted. “Clear” ≠ colourless and “cloudy” ≠ milky. Write “solution” after reagents, e.g. silver nitrate solution. Never give an extra wrong test. A second, incorrect test cancels the marks. The examiner says no to… “Misty fumes” for the HCl test Forgetting to warm in the NH₄⁺ test Writing “solid” for precipitate Practise this topic Topic Quiz Colour Lab Flame Test Lab"
+ },
+ {
+  "h": "quiz-1-10",
+  "pt": "",
+  "labels": [
+   "Topic Quiz | 6 CCEA-style questions",
+   "Topic Quiz"
+  ],
+  "ctx": [
+   "Qualitative tests",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "colour-1-10",
+  "pt": "",
+  "labels": [
+   "Colour Lab | 13 observations",
+   "Colour Lab"
+  ],
+  "ctx": [
+   "Qualitative tests",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "quiz-as2",
+  "pt": "",
+  "labels": [
+   "Section A Bank | 10 random multiple-choice questions"
+  ],
+  "ctx": [
+   "Mixed practice"
+  ],
+  "sum": [
+   "Questions from every AS2 topic."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "dash-as2-all",
+  "pt": "",
+  "labels": [
+   "Test all"
+  ],
+  "ctx": [
+   "Mixed practice"
+  ],
+  "sum": [
+   "Questions from every AS2 topic."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "dash-as2-random",
+  "pt": "",
+  "labels": [
+   "Random"
+  ],
+  "ctx": [
+   "Mixed practice"
+  ],
+  "sum": [
+   "Questions from every AS2 topic."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "fill-as2-all",
+  "pt": "",
+  "labels": [
+   "Test all"
+  ],
+  "ctx": [
+   "Mixed practice"
+  ],
+  "sum": [
+   "Questions from every AS2 topic."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "fill-as2-random",
+  "pt": "",
+  "labels": [
+   "Random"
+  ],
+  "ctx": [
+   "Mixed practice"
+  ],
+  "sum": [
+   "Questions from every AS2 topic."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "colour-as2",
+  "pt": "",
+  "labels": [
+   "Colour Lab: mixed | 11 observations"
+  ],
+  "ctx": [
+   "Practicals"
+  ],
+  "sum": [
+   "Colour changes, tests and 6-mark methods."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "notes-2-1",
+  "pt": "",
+  "labels": [
+   "Lab Book | Key points and exam tips"
+  ],
+  "ctx": [
+   "Formulae, percentage yield and atom economy"
+  ],
+  "sum": [],
+  "txt": "C H E M Q U E S T CHEMISTRY AS2 · Lab Book 2.1 Formulae, percentage yield and atom economy ← AS2 Example: 85.7% C, 14.3% H ÷ Ar: C 85.7 ÷ 12 = 7.14 H 14.3 ÷ 1 = 14.3 ÷ smallest: C 1 H 2.00 Empirical formula = CH₂ % yield = actual ÷ theoretical × 100 · atom economy = Mr(product) ÷ ΣMr(reactants) × 100 Key points Empirical formula: simplest whole-number ratio. Divide by Ar, then divide by the smallest value. Molecular formula: actual number of atoms. Use Mr ÷ empirical formula mass. Percentage yield = actual mass ÷ theoretical mass × 100. Atom economy = Mr of desired product ÷ sum of Mr of all reactants × 100 (use the equation’s coefficients). Gas volumes: 24 dm³ mol⁻¹ at 293 K and 1 atm. Yields are below 100% because of losses on transfer, side reactions and incomplete reactions. Exam tips Don’t round ratios too early. A ratio like 1 : 1.5 means multiply by 2. A high atom economy means less waste. State whether a reason for low yield is practical (e.g. loss on transfer) or theoretical (e.g. side reactions). The examiner says no to… Rounding 1.33 to 1 Ignoring coefficients in atom economy Mixing up mass and moles CCEA definitions (3) Empirical formula 2.1.1 A formula which shows the simplest whole number ratio of atoms of each element in a compound. Molecular formula 2.1.1 A formula which shows the actual number of atoms of each element in a molecule. Molar gas volume 2.1.3 The volume of one mole of gas under specified conditions of temperature and pressure, e.g. 24 dm³ at 20 °C (293 K) and one atmosphere pressure. Practise this topic Topic Quiz Definition Dash Definition Builder"
+ },
+ {
+  "h": "quiz-2-1",
+  "pt": "",
+  "labels": [
+   "Topic Quiz | 6 CCEA-style questions",
+   "Topic Quiz"
+  ],
+  "ctx": [
+   "Formulae, percentage yield and atom economy",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "dash-2-1-all",
+  "pt": "",
+  "labels": [
+   "Test all"
+  ],
+  "ctx": [
+   "Formulae, percentage yield and atom economy"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "dash-2-1-random",
+  "pt": "",
+  "labels": [
+   "Random",
+   "Definition Dash"
+  ],
+  "ctx": [
+   "Formulae, percentage yield and atom economy",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "fill-2-1-all",
+  "pt": "",
+  "labels": [
+   "Test all"
+  ],
+  "ctx": [
+   "Formulae, percentage yield and atom economy"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "fill-2-1-random",
+  "pt": "",
+  "labels": [
+   "Random",
+   "Definition Builder"
+  ],
+  "ctx": [
+   "Formulae, percentage yield and atom economy",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "notes-2-2",
+  "pt": "",
+  "labels": [
+   "Lab Book | Key points and exam tips"
+  ],
+  "ctx": [
+   "Nomenclature and isomerism"
+  ],
+  "sum": [],
+  "txt": "C H E M Q U E S T CHEMISTRY AS2 · Lab Book 2.2 Nomenclature and isomerism ← AS2 Z-but-2-ene H₃C CH₃ H H E-but-2-ene H₃C H H CH₃ Z: higher-priority groups on the same side · E: opposite sides Key points Homologous series: same general formula, similar chemical properties, a gradation in physical properties, and successive members differ by CH₂. IUPAC naming: longest chain, lowest locants, substituents in alphabetical order, commas between numbers and hyphens between numbers and letters. Structural isomers: same molecular formula, different structural formula (chain, position or functional group). E/Z isomers need restricted rotation about the C=C AND two different atoms or groups on each carbon of the C=C. Priority depends on the atomic number of the atom attached. Z = higher priorities on the same side, E = opposite sides. Condensed formulae: put middle substituents in brackets, e.g. CH₃CH(OH)CH₃. Exam tips For E/Z reasons, say “different atoms or groups”. The word “groups” alone often lost the mark. Compare priorities on BOTH carbons in a full answer. Read isomer questions fully, e.g. “branched” means not a straight chain. Connectivity: bonds go to the correct atom (HO–C, not O–H–C). The examiner says no to… Spelling errors in names Wrong alphabetical order Over-condensed formulae like C₃H₇ CCEA definitions (4) Homologous series 2.2.1 Compounds which have the same general formula, similar chemical properties, show a gradation in physical properties and successive members differ by a CH₂ unit. Functional group 2.2.1 Reactive group within a compound. Structural isomers 2.2.1 Molecules which have the same molecular formula but a different structural formula. Geometric isomers 2.2.1 Molecules with the same structural formula, but different arrangement of atoms due to the presence of one or more C=C bond. Practise this topic Topic Quiz Definition Dash Definition Builder"
+ },
+ {
+  "h": "quiz-2-2",
+  "pt": "",
+  "labels": [
+   "Topic Quiz | 6 CCEA-style questions",
+   "Topic Quiz"
+  ],
+  "ctx": [
+   "Nomenclature and isomerism",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "dash-2-2-all",
+  "pt": "",
+  "labels": [
+   "Test all"
+  ],
+  "ctx": [
+   "Nomenclature and isomerism"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "dash-2-2-random",
+  "pt": "",
+  "labels": [
+   "Random",
+   "Definition Dash"
+  ],
+  "ctx": [
+   "Nomenclature and isomerism",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "fill-2-2-all",
+  "pt": "",
+  "labels": [
+   "Test all"
+  ],
+  "ctx": [
+   "Nomenclature and isomerism"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "fill-2-2-random",
+  "pt": "",
+  "labels": [
+   "Random",
+   "Definition Builder"
+  ],
+  "ctx": [
+   "Nomenclature and isomerism",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "notes-2-3",
+  "pt": "",
+  "labels": [
+   "Lab Book | Key points and exam tips"
+  ],
+  "ctx": [
+   "Alkanes"
+  ],
+  "sum": [],
+  "txt": "C H E M Q U E S T CHEMISTRY AS2 · Lab Book 2.3 Alkanes ← AS2 Initiation (UV): Cl₂ → 2Cl• Propagation: CH₄ + Cl• → CH₃• + HCl Propagation: CH₃• + Cl₂ → CH₃Cl + Cl• Termination: CH₃• + Cl• → CH₃Cl Key points Alkanes are saturated hydrocarbons, CₙH₂ₙ₊₂, containing only C–C and C–H σ bonds. Boiling point increases with chain length (more electrons, stronger van der Waals’ forces). Branching lowers it. Complete combustion gives CO₂ + H₂O. Incomplete combustion gives toxic CO and soot (C). Radical substitution with Cl₂ in UV light: initiation, propagation and termination. Homolytic fission: one electron of the shared pair goes to each atom, forming radicals (particles with an unpaired electron). Catalytic converters remove pollutants, e.g. 2CO + 2NO → 2CO₂ + N₂. Exam tips Show the radical dot (Cl•) every time. Name the mechanism “radical substitution”. Termination: any two radicals combining. Know the products, e.g. 2CH₃• → C₂H₆. Further substitution gives di- and trichloro products. The examiner says no to… Missing radical dots Writing an ion instead of a radical Forgetting UV light CCEA definitions (6) Saturated hydrocarbon 2.3.1 Contains no C=C or C≡C bond. Hydrocarbon 2.3.1 Contains hydrogen and carbon only. Substitution 2.3.8 Replacing one atom or group with a different atom or group. Homolytic fission 2.3.9 Bond breaking in which one of the shared electrons goes to each atom. Heterolytic fission 2.3.9 Bond breaking in which both electrons in the shared pair go to a single atom. Radical 2.3.9 A particle with an unpaired electron. Practise this topic Topic Quiz Definition Dash Definition Builder Colour Lab"
+ },
+ {
+  "h": "quiz-2-3",
+  "pt": "",
+  "labels": [
+   "Topic Quiz | 6 CCEA-style questions",
+   "Topic Quiz"
+  ],
+  "ctx": [
+   "Alkanes",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "dash-2-3-all",
+  "pt": "",
+  "labels": [
+   "Test all"
+  ],
+  "ctx": [
+   "Alkanes"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "dash-2-3-random",
+  "pt": "",
+  "labels": [
+   "Random",
+   "Definition Dash"
+  ],
+  "ctx": [
+   "Alkanes",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "fill-2-3-all",
+  "pt": "",
+  "labels": [
+   "Test all"
+  ],
+  "ctx": [
+   "Alkanes"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "fill-2-3-random",
+  "pt": "",
+  "labels": [
+   "Random",
+   "Definition Builder"
+  ],
+  "ctx": [
+   "Alkanes",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "colour-2-3",
+  "pt": "",
+  "labels": [
+   "Colour Lab | 1 observations",
+   "Colour Lab"
+  ],
+  "ctx": [
+   "Alkanes",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "notes-2-4",
+  "pt": "",
+  "labels": [
+   "Lab Book | Key points and exam tips"
+  ],
+  "ctx": [
+   "Alkenes"
+  ],
+  "sum": [],
+  "txt": "C H E M Q U E S T CHEMISTRY AS2 · Lab Book 2.4 Alkenes ← AS2 π bond: sideways overlap of p orbitals σ bond: linear overlap Key points Alkenes: CₙH₂ₙ, unsaturated, with a C=C made of one σ bond and one π bond. σ bond: linear overlap of orbitals. π bond: sideways overlap of p orbitals. C=C is stronger and shorter than C–C, but more reactive because the π electrons are exposed. Electrophilic addition with Br₂, HBr and H₂ (Ni catalyst: hydrogenation). With HBr, the major product forms via the more stable carbocation (tertiary > secondary > primary). Test for unsaturation: shake with bromine water, and it decolourises. Exam tips Curly arrows start at a bond or a lone pair, never at an atom symbol or a charge, and point to where the electrons go. Electrophilic addition: arrow 1 from the C=C to the δ+ atom, arrow 2 from the H–Br (or Br–Br) bond to the δ− atom, arrow 3 from the bromide lone pair to the C⁺. With Br₂, say the C=C induces a dipole in Br–Br, so the nearer Br becomes δ+. Major product: H adds to the carbon that already has more H atoms, giving the more stable carbocation (tertiary > secondary > primary). Mechanism arrows: from the C=C to the δ+ atom, from the bond to the δ− atom, then from the lone pair on the anion to C⁺. Always draw the carbocation intermediate. Addition polymers: draw the repeat unit with extension bonds through the brackets. Electrophile: an ion or molecule that attacks regions of high electron density. The examiner says no to… Arrows that don’t start at a bond or lone pair Missing the carbocation Missing charges CCEA definitions (12) Unsaturated hydrocarbon 2.4.1 Contains at least one C=C or C≡C bond. Sigma bond 2.4.3 A covalent bond formed by the linear overlap of atomic orbitals. Pi bond 2.4.3 A covalent bond formed by the sideways overlap of p orbitals. Bond length 2.4.3 The distance between the nuclei of two covalently bonded atoms. Hydrogenation 2.4.5 Addition of a hydrogen molecule across a C=C. Electrophile 2.4.7 An ion or molecule that attacks regions of high electron density. Primary carbocation 2.4.9 A carbocation which has one carbon atom directly bonded to the positively charged carbon. Secondary carbocation 2.4.9 A carbocation which has two carbon atoms directly bonded to the positively charged carbon. Tertiary carbocation 2.4.9 A carbocation which has three carbon atoms directly bonded to the positively charged carbon. Polymerisation 2.4.10 Joining together of many small molecules (monomers) to form a large molecule."
+ },
+ {
+  "h": "quiz-2-4",
+  "pt": "",
+  "labels": [
+   "Topic Quiz | 6 CCEA-style questions",
+   "Topic Quiz"
+  ],
+  "ctx": [
+   "Alkenes",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "dash-2-4-all",
+  "pt": "",
+  "labels": [
+   "Test all"
+  ],
+  "ctx": [
+   "Alkenes"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "dash-2-4-random",
+  "pt": "",
+  "labels": [
+   "Random",
+   "Definition Dash"
+  ],
+  "ctx": [
+   "Alkenes",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "fill-2-4-all",
+  "pt": "",
+  "labels": [
+   "Test all"
+  ],
+  "ctx": [
+   "Alkenes"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "fill-2-4-random",
+  "pt": "",
+  "labels": [
+   "Random",
+   "Definition Builder"
+  ],
+  "ctx": [
+   "Alkenes",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "colour-2-4",
+  "pt": "",
+  "labels": [
+   "Colour Lab | 1 observations",
+   "Colour Lab"
+  ],
+  "ctx": [
+   "Alkenes",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "mech-ethene-hbr",
+  "pt": "",
+  "labels": [
+   "Mechanism Mission: Ethene + hydrogen bromide | Electrophilic addition · 4 stages"
+  ],
+  "ctx": [
+   "Alkenes"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "mech-ethene-br2",
+  "pt": "",
+  "labels": [
+   "Mechanism Mission: Ethene + bromine | Electrophilic addition · 4 stages"
+  ],
+  "ctx": [
+   "Alkenes"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "mech-propene-hbr",
+  "pt": "",
+  "labels": [
+   "Mechanism Mission: Propene + hydrogen bromide | Electrophilic addition · 4 stages"
+  ],
+  "ctx": [
+   "Alkenes"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "notes-2-5",
+  "pt": "",
+  "labels": [
+   "Lab Book | Key points and exam tips"
+  ],
+  "ctx": [
+   "Halogenoalkanes"
+  ],
+  "sum": [],
+  "txt": "C H E M Q U E S T CHEMISTRY AS2 · Lab Book 2.5 Halogenoalkanes ← AS2 HO ⁻ C δ+ Br δ− Arrows start at a lone pair or a bond · C–Br breaks heterolytically Key points Primary, secondary or tertiary depends on how many carbons are attached to the C–X carbon. The C–X bond is polar (Cδ+). Nucleophiles attack the δ+ carbon. Nucleophilic substitution: warm aqueous NaOH gives an alcohol, ethanolic KCN gives a nitrile (one extra carbon), and excess ethanolic NH₃ gives an amine. Elimination: hot ethanolic KOH gives an alkene and removes HX. Rate of hydrolysis: C–I > C–Br > C–Cl, because bond enthalpy matters more than polarity. CFCs: UV breaks C–Cl, releasing Cl• radicals that break down ozone. Exam tips Aqueous = alcohol (substitution). Alcoholic (ethanolic) KOH = alkene (elimination). Primary halogenoalkane + OH⁻: one step, two arrows (lone pair to Cδ+, C–X bond to X). Tertiary halogenoalkane + OH⁻: two steps. The C–X bond breaks first to give a carbocation, then OH⁻ attacks it. Show the lone pair and the negative charge on OH⁻ in mechanisms. No curly arrows for radical substitution at AS: write initiation, propagation and termination equations instead. Nucleophile: an ion or molecule with a lone pair of electrons that attacks regions of low electron density. Aqueous conditions give substitution. Ethanolic conditions give elimination. Mechanism: arrow from the lone pair on the nucleophile to Cδ+, arrow from C–X to X, and show the halide ion leaving. The examiner says no to… Missing the lone pair Forgetting the leaving halide ion Mixing up aqueous and ethanolic conditions CCEA definitions (7) Primary halogenoalkane 2.5.3 A halogenoalkane which has one carbon atom directly bonded to the carbon atom that is bonded to the halogen. (Exceptions are halomethanes.) Secondary halogenoalkane 2.5.3 A halogenoalkane which has two carbon atoms directly bonded to the carbon atom that is bonded to the halogen. Tertiary halogenoalkane 2.5.3 A halogenoalkane which has three carbon atoms directly bonded to the carbon atom that is bonded to the halogen. Reflux 2.5.4 Repeated boiling and condensing of a (reaction) mixture. Hydrolysis 2.5.5 Breaking up molecules by reaction with water. Nucleophile 2.5.6 An ion or molecule, with a lone pair of electrons, that attacks regions of low electron density. Elimination 2.5.8 A reaction in which a small molecule is removed from a larger molecule. Practise this topic Topic Quiz Definition Dash Definition Builder Preparing 1-bromobutane Comparing "
+ },
+ {
+  "h": "quiz-2-5",
+  "pt": "",
+  "labels": [
+   "Topic Quiz | 7 CCEA-style questions",
+   "Topic Quiz"
+  ],
+  "ctx": [
+   "Halogenoalkanes",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "dash-2-5-all",
+  "pt": "",
+  "labels": [
+   "Test all"
+  ],
+  "ctx": [
+   "Halogenoalkanes"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "dash-2-5-random",
+  "pt": "",
+  "labels": [
+   "Random",
+   "Definition Dash"
+  ],
+  "ctx": [
+   "Halogenoalkanes",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "fill-2-5-all",
+  "pt": "",
+  "labels": [
+   "Test all"
+  ],
+  "ctx": [
+   "Halogenoalkanes"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "fill-2-5-random",
+  "pt": "",
+  "labels": [
+   "Random",
+   "Definition Builder"
+  ],
+  "ctx": [
+   "Halogenoalkanes",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "mech-bromoethane-oh",
+  "pt": "",
+  "labels": [
+   "Mechanism Mission: Bromoethane + aqueous alkali | Nucleophilic substitution · 4 stages"
+  ],
+  "ctx": [
+   "Halogenoalkanes"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "mech-tert-oh",
+  "pt": "",
+  "labels": [
+   "Mechanism Mission: 2-bromo-2-methylpropane + aqueous alkali | Nucleophilic substitution · 4 stages"
+  ],
+  "ctx": [
+   "Halogenoalkanes"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "mechmatch",
+  "pt": "",
+  "labels": [
+   "Mechanism Match-Up | Reagents and conditions → mechanism"
+  ],
+  "ctx": [
+   "Halogenoalkanes"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "prac-halo",
+  "pt": "",
+  "labels": [
+   "Preparing 1-bromobutane | Practical Builder · 6 marks",
+   "Preparing 1-bromobutane"
+  ],
+  "ctx": [
+   "Halogenoalkanes",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "prac-hydro",
+  "pt": "",
+  "labels": [
+   "Comparing rates of hydrolysis | Practical Builder · 6 marks",
+   "Comparing rates of hydrolysis"
+  ],
+  "ctx": [
+   "Halogenoalkanes",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "notes-2-6",
+  "pt": "",
+  "labels": [
+   "Lab Book | Key points and exam tips"
+  ],
+  "ctx": [
+   "Alcohols"
+  ],
+  "sum": [],
+  "txt": "C H E M Q U E S T CHEMISTRY AS2 · Lab Book 2.6 Alcohols ← AS2 primary alcohol aldehyde carboxylic acid distil reflux secondary alcohol ketone tertiary: no oxidation Acidified K₂Cr₂O₇: orange → green Key points Primary, secondary or tertiary depends on how many carbons are attached to the C–OH carbon. Hydrogen bonding gives alcohols high boiling points and makes short-chain alcohols miscible with water. Reactions: Na gives H₂ (fizzing). PCl₅ gives HCl (steamy fumes). HBr (from NaBr + concentrated H₂SO₄) gives a bromoalkane. Oxidation with acidified K₂Cr₂O₇ turns it from orange to green. Primary alcohol → aldehyde (distil as it forms) → carboxylic acid (heat under reflux). Secondary alcohol → ketone. Tertiary alcohols are not oxidised. Exam tips Write oxidation with [O], e.g. CH₃CH₂OH + [O] → CH₃CHO + H₂O. The reagent must be ACIDIFIED potassium dichromate(VI). Reflux prevents the loss of volatile reactants and products while heating. Hydrogen bond diagrams with water: show the lone pairs and label the hydrogen bond. The examiner says no to… Writing C₄H₉OH in equations Bonds drawn to the wrong atom of OH Forgetting “acidified” CCEA definitions (4) Miscibility 2.6.1 Liquids which mix in all proportions, i.e. form a single layer. Primary alcohol 2.6.2 An alcohol which has one carbon atom directly bonded to the carbon atom that is bonded to the –OH group. (Exception is methanol.) Secondary alcohol 2.6.2 An alcohol which has two carbon atoms directly bonded to the carbon atom that is bonded to the –OH group. Tertiary alcohol 2.6.2 An alcohol which has three carbon atoms directly bonded to the carbon atom that is bonded to the –OH group. Practise this topic Topic Quiz Definition Dash Definition Builder Colour Lab Oxidising ethanol"
+ },
+ {
+  "h": "quiz-2-6",
+  "pt": "",
+  "labels": [
+   "Topic Quiz | 6 CCEA-style questions",
+   "Topic Quiz"
+  ],
+  "ctx": [
+   "Alcohols",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "dash-2-6-all",
+  "pt": "",
+  "labels": [
+   "Test all"
+  ],
+  "ctx": [
+   "Alcohols"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "dash-2-6-random",
+  "pt": "",
+  "labels": [
+   "Random",
+   "Definition Dash"
+  ],
+  "ctx": [
+   "Alcohols",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "fill-2-6-all",
+  "pt": "",
+  "labels": [
+   "Test all"
+  ],
+  "ctx": [
+   "Alcohols"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "fill-2-6-random",
+  "pt": "",
+  "labels": [
+   "Random",
+   "Definition Builder"
+  ],
+  "ctx": [
+   "Alcohols",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "colour-2-6",
+  "pt": "",
+  "labels": [
+   "Colour Lab | 4 observations",
+   "Colour Lab"
+  ],
+  "ctx": [
+   "Alcohols",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "roadmap",
+  "pt": "",
+  "labels": [
+   "Organic Reaction Roadmap | Navigate 2.3–2.6 reactions"
+  ],
+  "ctx": [
+   "Alcohols"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "prac-oxid",
+  "pt": "",
+  "labels": [
+   "Oxidising ethanol | Practical Builder · 6 marks",
+   "Oxidising ethanol"
+  ],
+  "ctx": [
+   "Alcohols",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "notes-2-7",
+  "pt": "",
+  "labels": [
+   "Lab Book | Key points and exam tips"
+  ],
+  "ctx": [
+   "Infrared spectroscopy"
+  ],
+  "sum": [],
+  "txt": "C H E M Q U E S T CHEMISTRY AS2 · Lab Book 2.7 Infrared spectroscopy ← AS2 4000 3000 2000 1000 wavenumber / cm⁻¹ broad O–H 2500–3200 C=O ~1700 Key points Bonds absorb infrared radiation at characteristic wavenumbers (cm⁻¹), which makes them vibrate. Use the data leaflet ranges: O–H (alcohol) 3200–3600, O–H (acid) 2500–3200, C=O 1650–1800, C–H 2850–3000. Alcohol: O–H, no C=O. Aldehyde: C=O, no O–H. Carboxylic acid: C=O and a broad O–H at 2500–3200. Wavenumber is the reciprocal of the wavelength, measured in cm⁻¹. Exam tips Quote the range with units, e.g. “C=O absorption at 1650–1800 cm⁻¹”. State what is ABSENT as well as present. Top QWC answers did this. Link the IR evidence to oxidation: alcohol → aldehyde → acid. The examiner says no to… Giving no range or units Not mentioning the absent peaks CCEA definitions (2) Ground state (IR) 2.7.1 A molecular vibration which is in the lowest possible energy state. Wavenumber 2.7.3 The reciprocal of the wavelength, measured in cm⁻¹. Practise this topic Topic Quiz Definition Dash Definition Builder"
+ },
+ {
+  "h": "quiz-2-7",
+  "pt": "",
+  "labels": [
+   "Topic Quiz | 5 CCEA-style questions",
+   "Topic Quiz"
+  ],
+  "ctx": [
+   "Infrared spectroscopy",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "dash-2-7-all",
+  "pt": "",
+  "labels": [
+   "Test all"
+  ],
+  "ctx": [
+   "Infrared spectroscopy"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "dash-2-7-random",
+  "pt": "",
+  "labels": [
+   "Random",
+   "Definition Dash"
+  ],
+  "ctx": [
+   "Infrared spectroscopy",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "fill-2-7-all",
+  "pt": "",
+  "labels": [
+   "Test all"
+  ],
+  "ctx": [
+   "Infrared spectroscopy"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "fill-2-7-random",
+  "pt": "",
+  "labels": [
+   "Random",
+   "Definition Builder"
+  ],
+  "ctx": [
+   "Infrared spectroscopy",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "notes-2-8",
+  "pt": "",
+  "labels": [
+   "Lab Book | Key points and exam tips"
+  ],
+  "ctx": [
+   "Energetics"
+  ],
+  "sum": [],
+  "txt": "C H E M Q U E S T CHEMISTRY AS2 · Lab Book 2.8 Energetics ← AS2 Ea ΔH reactants products enthalpy Exothermic: ΔH negative Key points Exothermic: products have less enthalpy than reactants (ΔH negative). Endothermic: ΔH positive. Standard conditions: 298 K and 100 kPa. Know the definitions of ΔH(combustion), ΔH(formation) and ΔH(neutralisation, per mole of water). q = mcΔT (m = mass of water or solution, c = 4.2 J g⁻¹ K⁻¹), then ΔH = −q ÷ moles, in kJ mol⁻¹. Hess’s Law: the enthalpy change is independent of the route taken. Bond enthalpies: ΔH = Σ(bonds broken) − Σ(bonds formed). Average values make it approximate. Exam tips Hess’s Law: CW = ACW. The total going clockwise round the cycle equals the total going anticlockwise. F up, C down: formation arrows point UP from the elements; combustion arrows point DOWN to CO₂ and H₂O. Travel WITH an arrow: keep its sign. Travel AGAINST an arrow: reverse its sign. Shortcuts: from formation data, ΔH = ΣΔfH(products) − ΣΔfH(reactants). From combustion data, ΔH = ΣΔcH(reactants) − ΣΔcH(products). Multiply each enthalpy by the number of moles in the equation, and remember ΔfH of an element in its standard state is zero (O₂, H₂, C). Carry on to moles and ΔH. Many candidates stopped at q. Include the sign: − for exothermic and + for endothermic. Experimental ΔHc is lower than the data book value because of heat loss and incomplete combustion. If the equation is for 2 mol, divide to get ΔH per mole. The examiner says no to… Using the mass of fuel in q = mcΔT Forgetting J → kJ Missing the sign CCEA definitions (10) Endothermic 2.8.1 A reaction in which the enthalpy of the products is greater than the enthalpy of the reactants. Exothermic 2.8.1 A reaction in which the enthalpy of the products is less than the enthalpy of the reactants. Standard conditions 2.8.2 298 K and 100 kPa. Standard enthalpy change 2.8.3 Change in heat energy at constant pressure, measured at standard conditions. Standard enthalpy of combustion 2.8.5 The enthalpy change when one mole of a substance is completely burnt in oxygen under standard conditions. Standard enthalpy of formation 2.8.5 The enthalpy change when one mole of a compound is formed from its elements under standard conditions. Standard enthalpy of neutralisation 2.8.5 The enthalpy change when one mole of water is produced in a neutralisation reaction under standard conditions. Conservation of energy 2.8.8 Energy cannot be created or destroyed but it can change from one form to another. H"
+ },
+ {
+  "h": "quiz-2-8",
+  "pt": "",
+  "labels": [
+   "Topic Quiz | 6 CCEA-style questions",
+   "Topic Quiz"
+  ],
+  "ctx": [
+   "Energetics",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "dash-2-8-all",
+  "pt": "",
+  "labels": [
+   "Test all"
+  ],
+  "ctx": [
+   "Energetics"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "dash-2-8-random",
+  "pt": "",
+  "labels": [
+   "Random",
+   "Definition Dash"
+  ],
+  "ctx": [
+   "Energetics",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "fill-2-8-all",
+  "pt": "",
+  "labels": [
+   "Test all"
+  ],
+  "ctx": [
+   "Energetics"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "fill-2-8-random",
+  "pt": "",
+  "labels": [
+   "Random",
+   "Definition Builder"
+  ],
+  "ctx": [
+   "Energetics",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "hess",
+  "pt": "",
+  "labels": [
+   "Hess’s Law Escape Room | Follow the arrows · 8 rooms"
+  ],
+  "ctx": [
+   "Energetics"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "hessarch",
+  "pt": "",
+  "labels": [
+   "Hess’s Law Architect | Random exam questions · mark scheme"
+  ],
+  "ctx": [
+   "Energetics"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "prac-neut",
+  "pt": "",
+  "labels": [
+   "Enthalpy of neutralisation | Practical Builder · 6 marks",
+   "Enthalpy of neutralisation"
+  ],
+  "ctx": [
+   "Energetics",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "prac-comb",
+  "pt": "",
+  "labels": [
+   "Enthalpy of combustion | Practical Builder · 6 marks",
+   "Enthalpy of combustion"
+  ],
+  "ctx": [
+   "Energetics",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "notes-2-9",
+  "pt": "",
+  "labels": [
+   "Lab Book | Key points and exam tips"
+  ],
+  "ctx": [
+   "Kinetics"
+  ],
+  "sum": [],
+  "txt": "C H E M Q U E S T CHEMISTRY AS2 · Lab Book 2.9 Kinetics ← AS2 Ea T₁ T₂ (higher) energy number of molecules Key points Rate: the change in concentration of a reactant or product with time. Activation energy: the minimum energy needed for a reaction to occur. Maxwell–Boltzmann: the y-axis is the number of molecules. The curve starts at the origin and never touches the x-axis. At higher temperature the peak moves lower and to the right, so many more molecules have energy ≥ Ea. A catalyst provides an alternative route with a lower activation energy, so more molecules have energy ≥ Ea. A heterogeneous catalyst is in a different phase from the reactants. Exam tips A catalyst answer needs “alternative route/pathway”. “Lowers activation energy” alone missed the first mark. The area under the curve stays the same at a new temperature (same number of molecules). Link it to more successful collisions per second. The examiner says no to… The curve touching the x-axis Missing “alternative route” Moving the peak the wrong way CCEA definitions (3) Reaction rate 2.9.1 The change of the concentration (amount) of a reactant or product with respect to time. Catalyst 2.9.1 A substance which increases the rate of a chemical reaction but does not get used up. Activation energy 2.9.2 The minimum amount of energy required for a reaction to occur. Practise this topic Topic Quiz Definition Dash Definition Builder"
+ },
+ {
+  "h": "quiz-2-9",
+  "pt": "",
+  "labels": [
+   "Topic Quiz | 5 CCEA-style questions",
+   "Topic Quiz"
+  ],
+  "ctx": [
+   "Kinetics",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "dash-2-9-all",
+  "pt": "",
+  "labels": [
+   "Test all"
+  ],
+  "ctx": [
+   "Kinetics"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "dash-2-9-random",
+  "pt": "",
+  "labels": [
+   "Random",
+   "Definition Dash"
+  ],
+  "ctx": [
+   "Kinetics",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "fill-2-9-all",
+  "pt": "",
+  "labels": [
+   "Test all"
+  ],
+  "ctx": [
+   "Kinetics"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "fill-2-9-random",
+  "pt": "",
+  "labels": [
+   "Random",
+   "Definition Builder"
+  ],
+  "ctx": [
+   "Kinetics",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "collision",
+  "pt": "",
+  "labels": [
+   "Collision Course | Particle simulator · Boltzmann curve"
+  ],
+  "ctx": [
+   "Kinetics"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "notes-2-10",
+  "pt": "",
+  "labels": [
+   "Lab Book | Key points and exam tips"
+  ],
+  "ctx": [
+   "Equilibrium"
+  ],
+  "sum": [],
+  "txt": "C H E M Q U E S T CHEMISTRY AS2 · Lab Book 2.10 Equilibrium ← AS2 equilibrium reached reactants products time concentration Key points Dynamic equilibrium: the forward and backward rates are equal, and the amounts stay constant (closed system). Le Chatelier: the position moves to oppose a change. Pressure up: the position moves to the side with fewer moles of gas. Temperature up: the position moves in the endothermic direction. A catalyst does not change the position. Equilibrium is just reached faster. Kc = [products]^coefficients ÷ [reactants]^coefficients. Only temperature changes Kc. Exam tips Start with “Kc =” and use square brackets. Round brackets were penalised. Explain it fully: “the position moves to the left/right to reduce the pressure, because there are fewer moles of gas”. Deduce the sign of ΔH from what happens to the yield when temperature changes. The examiner says no to… Writing a Kc expression without “Kc =” Round brackets Saying a catalyst increases the yield CCEA definitions (7) Reversible 2.10.1 A reaction which goes in both the forward and backward directions. Dynamic (equilibrium) 2.10.1 Rate of forward reaction is equal to the rate of the backward reaction. Equilibrium 2.10.1 A reversible reaction in which the amount of each reactant / product remains constant. Homogeneous 2.10.1 A reaction in which all the reactants and products are in the same physical state. Heterogeneous (equilibria) 2.10.2 A reaction in which all the reactants and products are not in the same physical state. Kc 2.10.4 Kc = [C]^c[D]^d / [A]^a[B]^b for a reaction aA + bB ⇌ cC + dD. Heterogeneous (catalyst) 2.10.5 The catalyst is in a different phase from the reactants. Practise this topic Topic Quiz Definition Dash Definition Builder"
+ },
+ {
+  "h": "quiz-2-10",
+  "pt": "",
+  "labels": [
+   "Topic Quiz | 6 CCEA-style questions",
+   "Topic Quiz"
+  ],
+  "ctx": [
+   "Equilibrium",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "dash-2-10-all",
+  "pt": "",
+  "labels": [
+   "Test all"
+  ],
+  "ctx": [
+   "Equilibrium"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "dash-2-10-random",
+  "pt": "",
+  "labels": [
+   "Random",
+   "Definition Dash"
+  ],
+  "ctx": [
+   "Equilibrium",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "fill-2-10-all",
+  "pt": "",
+  "labels": [
+   "Test all"
+  ],
+  "ctx": [
+   "Equilibrium"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "fill-2-10-random",
+  "pt": "",
+  "labels": [
+   "Random",
+   "Definition Builder"
+  ],
+  "ctx": [
+   "Equilibrium",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "equilibrium",
+  "pt": "",
+  "labels": [
+   "Equilibrium Engine | NO₂/N₂O₄ syringe · predict and watch"
+  ],
+  "ctx": [
+   "Equilibrium"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "notes-2-11",
+  "pt": "",
+  "labels": [
+   "Lab Book | Key points and exam tips"
+  ],
+  "ctx": [
+   "Group II elements and compounds"
+  ],
+  "sum": [],
+  "txt": "C H E M Q U E S T CHEMISTRY AS2 · Lab Book 2.11 Group II elements and compounds ← AS2 Be Mg Ca Sr Ba ↑ atomic radius ↓ 1st IE ↑ reactivity ↑ solubility of M(OH)₂ ↓ solubility of MSO₄ ↑ thermal stability of MCO₃ (↑ = increases down the group) Key points s-block elements: the highest-energy electrons are in an s-subshell. Down the group: atomic radius increases, first IE decreases and reactivity increases. With water: Mg reacts slowly (few bubbles), Ca fizzes, and they form M(OH)₂ + H₂. Mg + steam gives MgO + H₂. Hydroxide solubility increases down the group. Sulfate solubility decreases (BaSO₄ is insoluble, which is the basis of the sulfate test). The thermal stability of the carbonates increases down the group. Oxides are basic, e.g. MgO + H₂O → Mg(OH)₂. HAM SALad Memory trick HAM SALad: Hydroxides Are More Soluble, Sulfates Are Less, going DOWN Group II. So Mg(OH)₂ is the least soluble hydroxide and BaSO₄ is the least soluble sulfate. That is why barium chloride solution is used to test for sulfate ions. Exam tips Reactivity: the outer electrons are further from the nucleus and more shielded, so they are lost more readily. Write “electrons”, plural. Write configurations in principal quantum number order, e.g. Sr: …4s² 4p⁶ 5s². Oxidation half-equation: Sr → Sr²⁺ + 2e⁻. Don’t include water. No precipitate means that Group II hydroxide is soluble. Name the compound. The examiner says no to… Writing “outer electron”, singular “Solid disappears” when the observation is fizzing Vague solubility answers CCEA definitions (2) s-block element 2.11.1 An element which has an atom with highest energy/outer electron in an s-subshell (orbital). Solubility 2.11.8 The maximum mass of solute that will dissolve in 100 g of solvent at a stated temperature. Practise this topic Topic Quiz Definition Dash Definition Builder Colour Lab"
+ },
+ {
+  "h": "quiz-2-11",
+  "pt": "",
+  "labels": [
+   "Topic Quiz | 8 CCEA-style questions",
+   "Topic Quiz"
+  ],
+  "ctx": [
+   "Group II elements and compounds",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "dash-2-11-all",
+  "pt": "",
+  "labels": [
+   "Test all"
+  ],
+  "ctx": [
+   "Group II elements and compounds"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "dash-2-11-random",
+  "pt": "",
+  "labels": [
+   "Random",
+   "Definition Dash"
+  ],
+  "ctx": [
+   "Group II elements and compounds",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "fill-2-11-all",
+  "pt": "",
+  "labels": [
+   "Test all"
+  ],
+  "ctx": [
+   "Group II elements and compounds"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "fill-2-11-random",
+  "pt": "",
+  "labels": [
+   "Random",
+   "Definition Builder"
+  ],
+  "ctx": [
+   "Group II elements and compounds",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "colour-2-11",
+  "pt": "",
+  "labels": [
+   "Colour Lab | 5 observations",
+   "Colour Lab"
+  ],
+  "ctx": [
+   "Group II elements and compounds",
+   "Practise this topic"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "group2",
+  "pt": "",
+  "labels": [
+   "Group II Expedition | First-person practical · 6 stations"
+  ],
+  "ctx": [
+   "Group II elements and compounds"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "flame-test",
+  "pt": "",
+  "labels": [
+   "Test yourself →"
+  ],
+  "ctx": [
+   "exactly as CCEA words it"
+  ],
+  "sum": [
+   "Tap a sample to hold it in a blue Bunsen flame. Learn the colour exactly as CCEA words it."
+  ],
+  "txt": ""
+ }
+]

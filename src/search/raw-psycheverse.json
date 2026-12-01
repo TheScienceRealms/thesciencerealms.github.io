@@ -1,0 +1,1448 @@
+[
+ {
+  "h": "theoretical-frontier",
+  "pt": "",
+  "labels": [
+   "Enter Unit 1 →",
+   "← Unit 1"
+  ],
+  "ctx": [
+   "The Theoretical Frontier",
+   "Unit 1 Bank",
+   "Approach Arena",
+   "Command Word Sort"
+  ],
+  "sum": [
+   "The different psychological approaches, theories and explanations of human behaviour.",
+   "Assumptions, therapies, studies and key terms are all mixed up. Send each one to its approach."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "research-frontier",
+  "pt": "",
+  "labels": [
+   "Enter Unit 2 →",
+   "← Unit 2"
+  ],
+  "ctx": [
+   "The Research Frontier",
+   "Unit 2 Bank",
+   "Music and memory",
+   "Using conditioning techniques to control the behaviour of children"
+  ],
+  "sum": [
+   "Research methods, experimental design, data collection and analysis.",
+   "A psychologist wanted to find out whether listening to music with lyrics affects memory. Twenty Year 12 students in a school in Cardiff were asked to take part during a free lesson. Ten learned a list of 20 words in sile"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "quiz-u1",
+  "pt": "",
+  "labels": [
+   "Unit 1 Bank | 10 random multiple-choice questions"
+  ],
+  "ctx": [
+   "Mixed practice"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "sort-arena",
+  "pt": "",
+  "labels": [
+   "Approach Arena | Which approach does it belong to?",
+   "Approach Arena | Sort 30 ideas into the five approaches"
+  ],
+  "ctx": [
+   "Mixed practice",
+   "Unit 1 exam skills"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "sort-cmd",
+  "pt": "",
+  "labels": [
+   "Command Word Sort | AO1, AO2 or AO3?"
+  ],
+  "ctx": [
+   "Exam technique",
+   "Unit 1 exam skills"
+  ],
+  "sum": [
+   "7 Answer Builder questions are in the topics below."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "cmdq",
+  "pt": "",
+  "labels": [
+   "Describe vs Evaluate | Pick the answer that fits"
+  ],
+  "ctx": [
+   "Exam technique",
+   "Unit 1 exam skills"
+  ],
+  "sum": [
+   "7 Answer Builder questions are in the topics below."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "notes-bio",
+  "pt": "",
+  "labels": [
+   "Mind Notes | Key points and exam tips"
+  ],
+  "ctx": [
+   "The biological approach"
+  ],
+  "sum": [],
+  "txt": "The Psycheverse WJEC PSYCHOLOGY · UNIT 1 · Mind Notes The biological approach ← Unit 1 Behaviour is explained by genes, the brain, the nervous system and chemicals such as neurotransmitters and hormones. Assumptions Evolutionary influences: behaviours that helped our ancestors survive and reproduce are passed on through natural selection. Localisation of brain function: specific areas do specific jobs, e.g. Broca’s area (speech production), the prefrontal cortex (planning and self-control), the amygdala (fear and emotion). Neurotransmitters: chemical messengers cross the synapse; too much or too little affects behaviour (serotonin and depression; dopamine and schizophrenia). Therapies Drug therapy: changes neurotransmitter levels. SSRIs block serotonin reuptake; antipsychotics block dopamine receptors. Quick and cheap, but side effects, dependence and relapse when stopped. Psychosurgery: destroys or disconnects brain tissue (lobotomy → modern cingulotomy, stereotactic surgery, deep brain stimulation). Last resort; irreversible lesions and consent issues. Classic research Raine, Buchsbaum and LaCasse (1997): 41 murderers pleading NGRI vs 41 matched controls; PET scan during a 32-minute continuous performance task. Lower glucose metabolism in the prefrontal cortex, superior parietal gyrus, left angular gyrus and corpus callosum; abnormal asymmetry in the amygdala, thalamus and medial temporal lobe. Strengths Scientific: objective, measurable methods such as PET and fMRI. Real-world applications: drug therapies help millions. Explains why some behaviours are universal (evolution). Weaknesses Reductionist: reduces complex behaviour to biology. Deterministic: ignores free will and responsibility. Ignores the role of environment and upbringing. Relationship formation Evolution: partners chosen for reproductive success. Buss (1989), 37 cultures: men value youth and attractiveness (fertility), women value resources and status. Neurotransmitters: oxytocin (touch, intimacy) and dopamine (reward) create bonding and pleasure. Mr Quigley’s exam tips Name brain areas precisely: ‘prefrontal cortex’, not ‘the front of the brain’. For Raine, findings are about glucose metabolism (activity), not brain size. Test yourself: Topic Quiz →"
+ },
+ {
+  "h": "quiz-bio",
+  "pt": "",
+  "labels": [
+   "Topic Quiz | 6 WJEC-style questions",
+   "Test yourself: Topic Quiz →"
+  ],
+  "ctx": [
+   "The biological approach"
+  ],
+  "sum": [
+   "Behaviour is explained by genes, the brain, the nervous system and chemicals such as neurotransmitters and hormones."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sort-ther-drug",
+  "pt": "",
+  "labels": [
+   "Therapy Lab: Drug therapy | Components, strengths, weaknesses"
+  ],
+  "ctx": [
+   "The biological approach"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "sort-ther-surg",
+  "pt": "",
+  "labels": [
+   "Therapy Lab: Psychosurgery | Components, strengths, weaknesses"
+  ],
+  "ctx": [
+   "The biological approach"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "sort-case-raine",
+  "pt": "",
+  "labels": [
+   "Case File: Raine et al. (1997) | Sort method to ethics"
+  ],
+  "ctx": [
+   "The biological approach"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "facts-raine",
+  "pt": "",
+  "labels": [
+   "Fact Check: Raine et al. (1997) | Exact details"
+  ],
+  "ctx": [
+   "The biological approach"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "build-bio-surg",
+  "pt": "",
+  "labels": [
+   "Answer Builder [8] | Describe the main components of psychosurgery."
+  ],
+  "ctx": [
+   "The biological approach"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "notes-pd",
+  "pt": "",
+  "labels": [
+   "Mind Notes | Key points and exam tips"
+  ],
+  "ctx": [
+   "The psychodynamic approach"
+  ],
+  "sum": [],
+  "txt": "The Psycheverse WJEC PSYCHOLOGY · UNIT 1 · Mind Notes The psychodynamic approach ← Unit 1 Behaviour is driven by unconscious forces and shaped by early childhood experiences (Freud). Assumptions Influence of childhood experiences: psychosexual stages (oral, anal, phallic, latency, genital). Fixation at a stage shapes adult personality. The unconscious mind: most of the mind is hidden like an iceberg; repressed thoughts influence behaviour through dreams and slips of the tongue. Tripartite personality: id (pleasure principle), ego (reality principle), superego (morality principle). Conflict is managed by defence mechanisms: repression, denial, displacement. Therapies Dream analysis: dream diary; therapist interprets symbols to reveal latent content behind the manifest content. ‘The royal road to the unconscious’. Group analysis psychotherapy: 6–8 clients with a conductor (Foulkes); free discussion and transference within the group. Classic research Bowlby (1944) Forty-four juvenile thieves: 44 thieves aged 5–16 at the London Child Guidance Clinic vs 44 emotionally disturbed non-thieves. 14 thieves were affectionless; 12 of these had prolonged separation before age 5. 17/44 thieves vs 2/44 controls separated. Conclusion: maternal deprivation linked to affectionless psychopathy. Strengths Highlights the importance of childhood. Led to talking therapies. Explains irrational behaviour that other approaches cannot. Weaknesses Unfalsifiable: the id and unconscious cannot be measured. Based on case studies of a small, unrepresentative sample. Deterministic and often criticised as gender biased. Relationship formation Childhood experiences: the attachment to the mother forms an internal working model, a template for adult relationships. Unconscious mind: people are unconsciously drawn to partners who resemble a parent (transference). Mr Quigley’s exam tips Always use the technical terms: latent content, manifest content, conductor, transference. Bowlby’s data were retrospective, which is a good AO3 point. Test yourself: Topic Quiz →"
+ },
+ {
+  "h": "quiz-pd",
+  "pt": "",
+  "labels": [
+   "Topic Quiz | 5 WJEC-style questions",
+   "Test yourself: Topic Quiz →"
+  ],
+  "ctx": [
+   "The psychodynamic approach"
+  ],
+  "sum": [
+   "Behaviour is driven by unconscious forces and shaped by early childhood experiences (Freud)."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sort-ther-dream",
+  "pt": "",
+  "labels": [
+   "Therapy Lab: Dream analysis | Components, strengths, weaknesses"
+  ],
+  "ctx": [
+   "The psychodynamic approach"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "sort-ther-group",
+  "pt": "",
+  "labels": [
+   "Therapy Lab: Group analysis psychotherapy | Components, strengths, weaknesses"
+  ],
+  "ctx": [
+   "The psychodynamic approach"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "sort-case-bowlby",
+  "pt": "",
+  "labels": [
+   "Case File: Bowlby (1944) | Sort method to ethics"
+  ],
+  "ctx": [
+   "The psychodynamic approach"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "facts-bowlby",
+  "pt": "",
+  "labels": [
+   "Fact Check: Bowlby (1944) | Exact details"
+  ],
+  "ctx": [
+   "The psychodynamic approach"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "build-pd-rel",
+  "pt": "",
+  "labels": [
+   "Answer Builder [5] | Explain how a relationship is formed using the psychodynamic…"
+  ],
+  "ctx": [
+   "The psychodynamic approach"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "notes-beh",
+  "pt": "",
+  "labels": [
+   "Mind Notes | Key points and exam tips"
+  ],
+  "ctx": [
+   "The behaviourist approach"
+  ],
+  "sum": [],
+  "txt": "The Psycheverse WJEC PSYCHOLOGY · UNIT 1 · Mind Notes The behaviourist approach ← Unit 1 All behaviour is learnt from the environment through conditioning. Assumptions Blank slate (tabula rasa): we are born with no innate knowledge. Behaviour learnt through conditioning: classical (Pavlov: association; UCS → UCR; NS + UCS; CS → CR) and operant (Skinner: positive and negative reinforcement, punishment). Humans and animals learn in similar ways: so findings from animal research (Pavlov’s dogs, Skinner’s rats) generalise to humans. Therapies Aversion therapy: pairs an unwanted behaviour with an unpleasant stimulus (e.g. Antabuse with alcohol causes nausea). Covert sensitisation uses imagination. Systematic desensitisation: relaxation training, anxiety hierarchy, gradual exposure (in vivo or in vitro). Reciprocal inhibition: you cannot be relaxed and anxious at once. Classic research Watson and Rayner (1920) Little Albert: baseline at about 9 months, no fear of rat. At 11 months a steel bar was struck when he touched the rat (seven pairings). Fear generalised to a rabbit, dog, fur coat, cotton wool and a Santa mask. He left before deconditioning. Strengths Scientific: controlled lab experiments, observable behaviour. Effective therapies for phobias (SD). Practical applications in schools (token economies). Weaknesses Ignores thoughts, emotions and biology (reductionist). Deterministic: no free will. Animal research may not generalise to humans. Relationship formation Operant conditioning: a rewarding partner is positively reinforcing, so we return to them. Classical conditioning: a person paired with pleasant experiences becomes associated with good feelings. Mrs Byrne’s exam tips Negative reinforcement is NOT punishment: it removes something unpleasant and increases behaviour. Label the stimuli in Little Albert: NS/CS = white rat, UCS = loud noise, UCR/CR = fear. Test yourself: Topic Quiz →"
+ },
+ {
+  "h": "quiz-beh",
+  "pt": "",
+  "labels": [
+   "Topic Quiz | 5 WJEC-style questions",
+   "Test yourself: Topic Quiz →"
+  ],
+  "ctx": [
+   "The behaviourist approach"
+  ],
+  "sum": [
+   "All behaviour is learnt from the environment through conditioning."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sort-ther-aver",
+  "pt": "",
+  "labels": [
+   "Therapy Lab: Aversion therapy | Components, strengths, weaknesses"
+  ],
+  "ctx": [
+   "The behaviourist approach"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "sort-ther-sd",
+  "pt": "",
+  "labels": [
+   "Therapy Lab: Systematic desensitisation | Components, strengths, weaknesses"
+  ],
+  "ctx": [
+   "The behaviourist approach"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "sort-case-albert",
+  "pt": "",
+  "labels": [
+   "Case File: Watson and Rayner (1920) | Sort method to ethics"
+  ],
+  "ctx": [
+   "The behaviourist approach"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "facts-albert",
+  "pt": "",
+  "labels": [
+   "Fact Check: Watson and Rayner (1920) | Exact details"
+  ],
+  "ctx": [
+   "The behaviourist approach"
+  ],
+  "sum": [],
+  "txt": "The Psycheverse Fact Check Watson and Rayner (1920) ← Unit 1 Question 1/5 Correct 0 What happened at the end of the study? 1 Albert left before deconditioning 2 He was tested for ten years 3 He was fully deconditioned 4 He was given therapy"
+ },
+ {
+  "h": "build-beh-assume",
+  "pt": "",
+  "labels": [
+   "Answer Builder [4] | Describe one assumption of the behaviourist approach."
+  ],
+  "ctx": [
+   "The behaviourist approach"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "notes-cog",
+  "pt": "",
+  "labels": [
+   "Mind Notes | Key points and exam tips"
+  ],
+  "ctx": [
+   "The cognitive approach"
+  ],
+  "sum": [],
+  "txt": "The Psycheverse WJEC PSYCHOLOGY · UNIT 1 · Mind Notes The cognitive approach ← Unit 1 Behaviour is explained by internal mental processes such as perception, memory and thinking. Assumptions Computer analogy: input → processing → output; information is encoded, stored and retrieved. Internal mental processes: attention, perception, memory and language mediate between stimulus and response. Schemas: mental frameworks built from experience that help us organise information but can distort it. Therapies CBT: identify negative automatic thoughts, challenge them, test them with homework and behavioural experiments. REBT (Ellis): ABC model (Activating event, Beliefs, Consequences) then D (Dispute irrational beliefs) and E (Effective new philosophy). Classic research Loftus and Palmer (1974): Exp. 1: 45 students, seven crash films; smashed 40.8, collided 39.3, bumped 38.1, hit 34.0, contacted 31.8 mph. Exp. 2: 150 students; one week later, ‘broken glass’: smashed 16/50, hit 7/50, control 6/50. Strengths Scientific: lab experiments with high control. Effective therapies (CBT recommended by NICE). Explains memory and thinking, ignored by behaviourists. Weaknesses Computer analogy ignores emotion and motivation. Lab tasks lack ecological validity. Mental processes can only be inferred. Relationship formation Schemas: we form relationships with people who fit our relationship schema. Internal processes: weighing up costs and benefits leads to the decision to commit. Mrs Byrne’s exam tips Learn the Loftus and Palmer numbers: examiners reward accurate findings. Use ‘mediational processes’ to sound precise. Test yourself: Topic Quiz →"
+ },
+ {
+  "h": "quiz-cog",
+  "pt": "",
+  "labels": [
+   "Topic Quiz | 5 WJEC-style questions",
+   "Test yourself: Topic Quiz →"
+  ],
+  "ctx": [
+   "The cognitive approach"
+  ],
+  "sum": [
+   "Behaviour is explained by internal mental processes such as perception, memory and thinking."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sort-ther-cbt",
+  "pt": "",
+  "labels": [
+   "Therapy Lab: Cognitive behavioural therapy (CBT) | Components, strengths, weaknesses"
+  ],
+  "ctx": [
+   "The cognitive approach"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "sort-ther-rebt",
+  "pt": "",
+  "labels": [
+   "Therapy Lab: Rational emotive behaviour therapy (REBT) | Components, strengths, weaknesses"
+  ],
+  "ctx": [
+   "The cognitive approach"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "sort-case-loftus",
+  "pt": "",
+  "labels": [
+   "Case File: Loftus and Palmer (1974) | Sort method to ethics"
+  ],
+  "ctx": [
+   "The cognitive approach"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "facts-loftus",
+  "pt": "",
+  "labels": [
+   "Fact Check: Loftus and Palmer (1974) | Exact details"
+  ],
+  "ctx": [
+   "The cognitive approach"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "build-cog-rel",
+  "pt": "",
+  "labels": [
+   "Answer Builder [5] | Explain how a relationship is formed using the cognitive app…"
+  ],
+  "ctx": [
+   "The cognitive approach"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "build-cog-eval",
+  "pt": "",
+  "labels": [
+   "Answer Builder [10] | Evaluate cognitive behavioural therapy (CBT)."
+  ],
+  "ctx": [
+   "The cognitive approach"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "notes-pos",
+  "pt": "",
+  "labels": [
+   "Mind Notes | Key points and exam tips"
+  ],
+  "ctx": [
+   "The positive approach"
+  ],
+  "sum": [],
+  "txt": "The Psycheverse WJEC PSYCHOLOGY · UNIT 1 · Mind Notes The positive approach ← Unit 1 Psychology should study what makes life worth living: strengths, well-being and flourishing (Seligman, 1998). Assumptions Acknowledgement of free will: people choose how to live and can change. Authenticity of goodness and excellence: good qualities such as kindness are genuine, not defences. Focus on ‘the good life’: eudaimonia, meaning and flourishing; PERMA (Positive emotion, Engagement, Relationships, Meaning, Accomplishment). Therapies Mindfulness: present-moment awareness without judgement; breathing and body scan; MBCT 8-week course. Quality of life therapy (Frisch): 16 life areas; CASIO: Circumstances, Attitude, Standards, Importance, Overall satisfaction. Classic research Myers and Diener (1995) Who is happy?: review of subjective well-being. Age, gender and (above poverty) wealth give little clue. Happiness linked to self-esteem, personal control, optimism, extraversion, relationships, flow at work, faith and culture. Strengths Focuses on prevention and strengths, not just illness. Acknowledges free will. Practical applications in schools and workplaces. Weaknesses Culturally biased towards Western individualism. Relies on self-report. May blame individuals for unhappiness caused by circumstances. Relationship formation The good life: relationships build positive emotions and well-being. Free will: people actively choose partners who help them grow. Mr Quigley’s exam tips Positive psychology is the only one of the five that is NOT deterministic: great for comparison questions. CASIO: Circumstances, Attitude, Standards, Importance, Overall. Test yourself: Topic Quiz →"
+ },
+ {
+  "h": "quiz-pos",
+  "pt": "",
+  "labels": [
+   "Topic Quiz | 5 WJEC-style questions",
+   "Test yourself: Topic Quiz →"
+  ],
+  "ctx": [
+   "The positive approach"
+  ],
+  "sum": [
+   "Psychology should study what makes life worth living: strengths, well-being and flourishing (Seligman, 1998)."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sort-ther-mind",
+  "pt": "",
+  "labels": [
+   "Therapy Lab: Mindfulness | Components, strengths, weaknesses"
+  ],
+  "ctx": [
+   "The positive approach"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "sort-ther-qolt",
+  "pt": "",
+  "labels": [
+   "Therapy Lab: Quality of life therapy | Components, strengths, weaknesses"
+  ],
+  "ctx": [
+   "The positive approach"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "sort-case-myers",
+  "pt": "",
+  "labels": [
+   "Case File: Myers and Diener (1995) | Sort method to ethics"
+  ],
+  "ctx": [
+   "The positive approach"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "facts-myers",
+  "pt": "",
+  "labels": [
+   "Fact Check: Myers and Diener (1995) | Exact details"
+  ],
+  "ctx": [
+   "The positive approach"
+  ],
+  "sum": [],
+  "txt": "The Psycheverse Fact Check Myers and Diener (1995) ← Unit 1 Question 1/5 Correct 0 What was found about wealth? 1 Above poverty level it is only weakly linked to happiness 2 Wealth strongly predicts happiness 3 Poor people are happiest 4 It was not studied"
+ },
+ {
+  "h": "build-pos-qolt",
+  "pt": "",
+  "labels": [
+   "Answer Builder [8] | Describe the main components of quality of life therapy."
+  ],
+  "ctx": [
+   "The positive approach"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "notes-ex1",
+  "pt": "",
+  "labels": [
+   "Mind Notes | Key points and exam tips"
+  ],
+  "ctx": [
+   "Unit 1 exam skills"
+  ],
+  "sum": [],
+  "txt": "The Psycheverse WJEC PSYCHOLOGY · UNIT 1 · Mind Notes Unit 1 exam skills ← Unit 1 How Unit 1 questions are marked and how to hit the top band. Command words Describe / outline / identify (AO1): accurate detail, no evaluation. Explain / apply (AO2): show how or why; link to the scenario. Evaluate / assess / discuss (AO3): strengths and weaknesses with reasons and evidence. Compare and contrast: similarities and differences in the same sentence. Writing 4 and 5-mark answers One assumption, named clearly, then developed with detail, a key term and an example. For relationship formation, the two explanations must be from different approaches. Point → explain → example for each strength or weakness. Comparison issues Nature vs nurture Free will vs determinism Reductionism vs holism Scientific methods Idiographic vs nomothetic Animal research Classic research checklist Methodology (design, sample) Procedure (what happened, in order) Findings (numbers) Conclusions (what it means) Ethical issues Social implications Mr Quigley’s exam tips WJEC marks positively in bands: well detailed, accurate and effective terminology at the top. Only details from the original article are credited for classic studies. Test yourself: Topic Quiz →"
+ },
+ {
+  "h": "quiz-ex1",
+  "pt": "",
+  "labels": [
+   "Topic Quiz | 4 WJEC-style questions",
+   "Test yourself: Topic Quiz →"
+  ],
+  "ctx": [
+   "Unit 1 exam skills"
+  ],
+  "sum": [
+   "How Unit 1 questions are marked and how to hit the top band."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "relate",
+  "pt": "",
+  "labels": [
+   "Relationship Builder | Assumption → explanation"
+  ],
+  "ctx": [
+   "Unit 1 exam skills"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "build-bio-weak",
+  "pt": "",
+  "labels": [
+   "Answer Builder [10] | Compare and contrast the biological and behaviourist approac…"
+  ],
+  "ctx": [
+   "Unit 1 exam skills"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "quiz-u2",
+  "pt": "",
+  "labels": [
+   "Unit 2 Bank | 10 random multiple-choice questions"
+  ],
+  "ctx": [
+   "Mixed practice"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "scen-music",
+  "pt": "",
+  "labels": [
+   "Scenario Lab | Novel scenarios, Section B style",
+   "Music and memory | Novel scenario",
+   "Music and memory"
+  ],
+  "ctx": [
+   "Mixed practice",
+   "Novel scenarios and Section B skills",
+   "Anxiety scores",
+   "Ethics Committee: the stress study"
+  ],
+  "sum": [
+   "A therapist recorded anxiety ratings (1–10) for five clients before a course of systematic desensitisation: 4, 6, 7, 8, 10.",
+   "A student plans a study for their project. Year 7 pupils will be told they are taking an IQ test that will decide their maths set. In reality, the test is fake and is used to see how stress affects concentration. Results"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-condition",
+  "pt": "",
+  "labels": [
+   "Debate essays | Five model essays and 20/20 plans",
+   "Model essay + 20/20 plan",
+   "Using conditioning techniques to…",
+   "Read the full model essay"
+  ],
+  "ctx": [
+   "Exam technique",
+   "Using conditioning techniques to control the behaviour of children",
+   "Using conditioning techniques to control the behaviour of children20/20 plan",
+   "The ethics of neuroscience"
+  ],
+  "sum": [
+   "2 Answer Builder questions are in the topics below.",
+   "A model 20-mark answer. Each paragraph is labelled so you can see the structure: intro, both sides with named evidence, implications, conclusion."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sd-a",
+  "pt": "",
+  "labels": [
+   "Standard Deviation Lab | Step-by-step, n − 1",
+   "Standard Deviation Lab 1 | 5 scores · step by step"
+  ],
+  "ctx": [
+   "Exam technique",
+   "Levels of measurement, graphs and statistics"
+  ],
+  "sum": [
+   "2 Answer Builder questions are in the topics below."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "notes-deb",
+  "pt": "",
+  "labels": [
+   "Mind Notes | Key points and exam tips"
+  ],
+  "ctx": [
+   "Contemporary debates"
+  ],
+  "sum": [],
+  "txt": "The Psycheverse WJEC PSYCHOLOGY · UNIT 2 · Mind Notes Contemporary debates ← Unit 2 Section A: one 20-mark essay on a contemporary debate. Argue both sides, use named evidence and consider ethical, economic and social implications. The five debates The ethics of neuroscience (biological) The mother as primary care-giver of an infant (psychodynamic) Using conditioning techniques to control the behaviour of children (behaviourist) Reliability of eye-witness testimony, including children (cognitive) Relevance of positive psychology in today’s society (positive) What WJEC rewards Balanced debate Constant evaluation Contemporary relevance A clear, justified conclusion Named evidence throughout Ethical, economic and social implications Links to the approaches; Welsh examples where possible Exam technique for the 20-mark essay Mr Quigley says: tips for the 20-marker Running out of time? Add a counter-argument. If you’re stuck for time, a quick counter-argument is one of the best ways to secure extra marks. WJEC love counter-arguments: they show you can evaluate (AO3), not just describe. The 20/20 plans and model essays for every debate are below and in each Debate Arena. Learn a model debate, then make it fit the question. You can learn any of the model essays, as long as on exam day you find a way to relate every point to the exact question asked, and keep the debate accurate and balanced. How I did it: I learned the positive approach model essay from these Mind Notes and, on the day, wrote it almost word for word for the relevance of positive psychology in today’s society. To make it fit, I linked it to today: Gen Z’s self-care culture (matcha and Pilates), workplaces allowing annual leave and maternity leave, and companies offering gym memberships for wellbeing. It worked because every example was relevant and debated accurately. Adrianna, 20/20 on this question Safe 20/20 structure Intro: define the key terms and outline the debate Agree paragraph Agree paragraph Counterargument Counterargument Judgement and conclusion You only need about four developed arguments if they are well evidenced. 30-minute strategy 5 min Plan your arguments 20 min Main essay 5 min Conclusion and improvements Golden rule: WJEC rewards balance, evaluation and contemporary relevance more than lots of AO1 description. To hit the top band, always Debate both sides Use evidence in every paragraph Evaluate explicitly Link back to the question Terms to drop in: determinism, free will, redu"
+ },
+ {
+  "h": "quiz-deb",
+  "pt": "",
+  "labels": [
+   "Topic Quiz | 5 WJEC-style questions",
+   "Test yourself: Topic Quiz →"
+  ],
+  "ctx": [
+   "Contemporary debates"
+  ],
+  "sum": [
+   "Section A: one 20-mark essay on a contemporary debate. Argue both sides, use named evidence and consider ethical, economic and social implications."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sort-deb-neuro",
+  "pt": "",
+  "labels": [
+   "Debate Arena",
+   "Practise: Debate Arena →"
+  ],
+  "ctx": [
+   "The ethics of neuroscience",
+   "The ethics of neuroscience20/20 plan"
+  ],
+  "sum": [
+   "“Neuroscience has huge benefits, but ethical concerns about privacy, determinism and misuse mean findings must be treated cautiously.”",
+   "A model 20-mark answer. Each paragraph is labelled so you can see the structure: intro, both sides with named evidence, implications, conclusion."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-neuro",
+  "pt": "",
+  "labels": [
+   "Model essay + 20/20 plan",
+   "The ethics of neuroscience",
+   "Read the full model essay"
+  ],
+  "ctx": [
+   "The ethics of neuroscience",
+   "Using conditioning techniques to control the behaviour of children",
+   "The ethics of neuroscience20/20 plan",
+   "The mother as primary care-giver of an infant"
+  ],
+  "sum": [
+   "A model 20-mark answer. Each paragraph is labelled so you can see the structure: intro, both sides with named evidence, implications, conclusion.",
+   "“Neuroscience has huge benefits, but ethical concerns about privacy, determinism and misuse mean findings must be treated cautiously.”"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sort-deb-mother",
+  "pt": "",
+  "labels": [
+   "Debate Arena",
+   "Practise: Debate Arena →"
+  ],
+  "ctx": [
+   "The mother as primary care-giver of an infant",
+   "The mother as primary care-giver of an infant20/20 plan"
+  ],
+  "sum": [
+   "“Mothers are important attachment figures, but evidence suggests sensitive caregiving matters more than gender.”",
+   "A model 20-mark answer. Each paragraph is labelled so you can see the structure: intro, both sides with named evidence, implications, conclusion."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-mother",
+  "pt": "",
+  "labels": [
+   "Model essay + 20/20 plan",
+   "The mother as primary…",
+   "Read the full model essay"
+  ],
+  "ctx": [
+   "The mother as primary care-giver of an infant",
+   "Using conditioning techniques to control the behaviour of children",
+   "The mother as primary care-giver of an infant20/20 plan",
+   "The ethics of neuroscience"
+  ],
+  "sum": [
+   "A model 20-mark answer. Each paragraph is labelled so you can see the structure: intro, both sides with named evidence, implications, conclusion.",
+   "“Mothers are important attachment figures, but evidence suggests sensitive caregiving matters more than gender.”"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sort-deb-condition",
+  "pt": "",
+  "labels": [
+   "Debate Arena",
+   "Practise: Debate Arena →"
+  ],
+  "ctx": [
+   "Using conditioning techniques to control the behaviour of children",
+   "Using conditioning techniques to control the behaviour of children20/20 plan"
+  ],
+  "sum": [
+   "A model 20-mark answer. Each paragraph is labelled so you can see the structure: intro, both sides with named evidence, implications, conclusion.",
+   "“Conditioning can effectively shape children’s behaviour, but overuse raises ethical concerns and may harm intrinsic motivation.”"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sort-deb-ewt",
+  "pt": "",
+  "labels": [
+   "Debate Arena",
+   "Practise: Debate Arena →"
+  ],
+  "ctx": [
+   "Reliability of eye-witness testimony (including children)",
+   "Reliability of eye-witness testimony (including children)20/20 plan"
+  ],
+  "sum": [
+   "“Eyewitness testimony can be persuasive, but memory distortions mean it should never be relied upon alone.”",
+   "A model 20-mark answer. Each paragraph is labelled so you can see the structure: intro, both sides with named evidence, implications, conclusion."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-ewt",
+  "pt": "",
+  "labels": [
+   "Model essay + 20/20 plan",
+   "Reliability of eye-witness testimony…",
+   "Read the full model essay"
+  ],
+  "ctx": [
+   "Reliability of eye-witness testimony (including children)",
+   "Using conditioning techniques to control the behaviour of children",
+   "Reliability of eye-witness testimony (including children)20/20 plan",
+   "The ethics of neuroscience"
+  ],
+  "sum": [
+   "A model 20-mark answer. Each paragraph is labelled so you can see the structure: intro, both sides with named evidence, implications, conclusion.",
+   "“Eyewitness testimony can be persuasive, but memory distortions mean it should never be relied upon alone.”"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sort-deb-positive",
+  "pt": "",
+  "labels": [
+   "Debate Arena",
+   "Practise: Debate Arena →"
+  ],
+  "ctx": [
+   "Relevance of positive psychology in today’s society",
+   "Relevance of positive psychology in today’s society20/20 plan"
+  ],
+  "sum": [
+   "“Positive psychology is highly relevant today because it promotes well-being and resilience, although critics argue it oversimplifies mental health.”",
+   "A model 20-mark answer. Each paragraph is labelled so you can see the structure: intro, both sides with named evidence, implications, conclusion."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "essay-positive",
+  "pt": "",
+  "labels": [
+   "Model essay + 20/20 plan",
+   "Relevance of positive psychology…",
+   "Read the full model essay"
+  ],
+  "ctx": [
+   "Relevance of positive psychology in today’s society",
+   "Using conditioning techniques to control the behaviour of children",
+   "Relevance of positive psychology in today’s society20/20 plan",
+   "The ethics of neuroscience"
+  ],
+  "sum": [
+   "A model 20-mark answer. Each paragraph is labelled so you can see the structure: intro, both sides with named evidence, implications, conclusion.",
+   "“Positive psychology is highly relevant today because it promotes well-being and resilience, although critics argue it oversimplifies mental health.”"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "notes-cls",
+  "pt": "",
+  "labels": [
+   "Mind Notes | Key points and exam tips"
+  ],
+  "ctx": [
+   "Milgram and Kohlberg"
+  ],
+  "sum": [],
+  "txt": "The Psycheverse WJEC PSYCHOLOGY · UNIT 2 · Mind Notes Milgram and Kohlberg ← Unit 2 Section B classic research: Milgram (1963) for social psychology and Kohlberg (1968) for developmental psychology. Milgram (1963) 40 men aged 20–50, New Haven, newspaper advert and mail; paid $4.50; Yale lab. Rigged draw; ‘learner’ was a confederate; generator 15–450 V; four prods. All went to 300 V; 26/40 (65%) to 450 V; extreme tension, three seizures. Students predicted about 1–3% would go to the end. Ethics: deception, stress, right to withdraw; debrief and follow-up (84% glad to have taken part). Kohlberg (1968) Longitudinal: 75 American boys aged 10–16, followed for 12 years, interviewed every three years. Cross-cultural: Britain, Canada, Taiwan, Mexico and Turkey. Moral dilemmas such as Heinz; reasoning scored. Three levels (pre-conventional, conventional, post-conventional), six stages, invariant and universal sequence. Criticisms: male-only sample (Gilligan), hypothetical dilemmas, reasoning ≠ behaviour. Mr Quigley’s exam tips Separate findings (numbers) from conclusions (meaning). For Kohlberg, the stages are the findings. Test yourself: Topic Quiz →"
+ },
+ {
+  "h": "quiz-cls",
+  "pt": "",
+  "labels": [
+   "Topic Quiz | 5 WJEC-style questions",
+   "Test yourself: Topic Quiz →"
+  ],
+  "ctx": [
+   "Milgram and Kohlberg"
+  ],
+  "sum": [
+   "Section B classic research: Milgram (1963) for social psychology and Kohlberg (1968) for developmental psychology."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sort-case-milgram",
+  "pt": "",
+  "labels": [
+   "Case File: Milgram (1963) | Sort method to ethics"
+  ],
+  "ctx": [
+   "Milgram and Kohlberg"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "facts-milgram",
+  "pt": "",
+  "labels": [
+   "Fact Check: Milgram (1963) | Exact details"
+  ],
+  "ctx": [
+   "Milgram and Kohlberg"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "sort-case-kohlberg",
+  "pt": "",
+  "labels": [
+   "Case File: Kohlberg (1968) | Sort method to ethics"
+  ],
+  "ctx": [
+   "Milgram and Kohlberg"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "facts-kohlberg",
+  "pt": "",
+  "labels": [
+   "Fact Check: Kohlberg (1968) | Exact details"
+  ],
+  "ctx": [
+   "Milgram and Kohlberg"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "build-eth-milgram",
+  "pt": "",
+  "labels": [
+   "Answer Builder [8] | Discuss the ethical issues in Milgram (1963) with reference …"
+  ],
+  "ctx": [
+   "Milgram and Kohlberg"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "notes-rq",
+  "pt": "",
+  "labels": [
+   "Mind Notes | Key points and exam tips"
+  ],
+  "ctx": [
+   "Aims, hypotheses and variables"
+  ],
+  "sum": [],
+  "txt": "The Psycheverse WJEC PSYCHOLOGY · UNIT 2 · Mind Notes Aims, hypotheses and variables ← Unit 2 Every study starts with an aim and a hypothesis, and identifies its variables. Hypotheses Aim: what the study sets out to investigate. Alternative / experimental: predicts a difference or relationship. Directional (one-tailed): states the direction, e.g. ‘more’. Non-directional (two-tailed): predicts a difference, not its direction. Null (H0): predicts no difference or relationship. Variables IV: manipulated. DV: measured. Co-variables: measured in a correlation. Operationalisation: making variables measurable. Extraneous: any other variable that could affect the DV. Confounding: an extraneous variable that did affect the DV and varied with the IV. Mrs Byrne’s exam tips A 2-mark directional hypothesis must be operationalised AND in context. ‘Condition A will do better than B’ gets 1. A non-directional hypothesis scores 0 when a directional one is asked for. Test yourself: Topic Quiz →"
+ },
+ {
+  "h": "quiz-rq",
+  "pt": "",
+  "labels": [
+   "Topic Quiz | 4 WJEC-style questions",
+   "Test yourself: Topic Quiz →"
+  ],
+  "ctx": [
+   "Aims, hypotheses and variables"
+  ],
+  "sum": [
+   "Every study starts with an aim and a hypothesis, and identifies its variables."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sort-trait-vars",
+  "pt": "",
+  "labels": [
+   "Variable Sort | Which type of variable is it?"
+  ],
+  "ctx": [
+   "Aims, hypotheses and variables"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "build-rq-hyp",
+  "pt": "",
+  "labels": [
+   "Answer Builder [2] | A researcher tests whether chewing gum improves concentratio…"
+  ],
+  "ctx": [
+   "Aims, hypotheses and variables"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "notes-meth",
+  "pt": "",
+  "labels": [
+   "Mind Notes | Key points and exam tips"
+  ],
+  "ctx": [
+   "Methodologies and data"
+  ],
+  "sum": [],
+  "txt": "The Psycheverse WJEC PSYCHOLOGY · UNIT 2 · Mind Notes Methodologies and data ← Unit 2 Know the characteristics, strengths and weaknesses of each methodology. Experiments Laboratory: IV manipulated, high control, cause and effect; low ecological validity. Field: real setting; more valid, less control. Quasi: IV is a characteristic (e.g. gender); no random allocation. Natural: IV changes naturally; researcher has no control. Non-experimental methods Observation: participant or non-participant, covert or overt, structured with a coding scheme. Content analysis: coding themes in media or text. Structured interview / questionnaire: fixed questions; easy to compare. Semi-structured interview: some fixed questions plus follow-ups; rich data. Correlation: relationship between co-variables; no cause and effect. Case study: in-depth study of one person or group. Self-report: participants report their own thoughts or behaviour. Data Quantitative: numbers; easy to analyse; may lack depth. Qualitative: words and meanings; rich but subjective. Primary: collected first-hand. Secondary: collected by someone else. Mr Quigley’s exam tips When asked for a strength in a scenario, name the method AND link it to the study. Test yourself: Topic Quiz →"
+ },
+ {
+  "h": "quiz-meth",
+  "pt": "",
+  "labels": [
+   "Topic Quiz | 4 WJEC-style questions",
+   "Test yourself: Topic Quiz →"
+  ],
+  "ctx": [
+   "Methodologies and data"
+  ],
+  "sum": [
+   "Know the characteristics, strengths and weaknesses of each methodology."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sort-trait-methods",
+  "pt": "",
+  "labels": [
+   "Method Match | Which methodology has this characteristic?"
+  ],
+  "ctx": [
+   "Methodologies and data"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "sort-trait-quasi",
+  "pt": "",
+  "labels": [
+   "Experiment or not? | Classify each type of research"
+  ],
+  "ctx": [
+   "Methodologies and data"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "sort-trait-data",
+  "pt": "",
+  "labels": [
+   "Data Detective | What type of data is this?"
+  ],
+  "ctx": [
+   "Methodologies and data"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "notes-loc",
+  "pt": "",
+  "labels": [
+   "Mind Notes | Key points and exam tips"
+  ],
+  "ctx": [
+   "Location of research"
+  ],
+  "sum": [],
+  "txt": "The Psycheverse WJEC PSYCHOLOGY · UNIT 2 · Mind Notes Location of research ← Unit 2 Where research happens affects control, validity and ethics. Laboratory Controlled, artificial setting; easy to replicate. Risk of demand characteristics; low ecological validity. Field Natural setting; higher ecological validity. Less control; consent and debriefing may be difficult. Online Large, varied and cheap samples; anonymity may reduce social desirability. Cannot verify identity or age; hard to debrief; less control of conditions. Mr Quigley’s exam tips Online is now part of the WJEC specification: learn its strengths and weaknesses. Test yourself: Topic Quiz →"
+ },
+ {
+  "h": "quiz-loc",
+  "pt": "",
+  "labels": [
+   "Topic Quiz | 3 WJEC-style questions",
+   "Test yourself: Topic Quiz →"
+  ],
+  "ctx": [
+   "Location of research"
+  ],
+  "sum": [
+   "Where research happens affects control, validity and ethics."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sort-trait-loc",
+  "pt": "",
+  "labels": [
+   "Location, Location | Where does this research happen?"
+  ],
+  "ctx": [
+   "Location of research"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "notes-samp",
+  "pt": "",
+  "labels": [
+   "Mind Notes | Key points and exam tips"
+  ],
+  "ctx": [
+   "Participants and sampling"
+  ],
+  "sum": [],
+  "txt": "The Psycheverse WJEC PSYCHOLOGY · UNIT 2 · Mind Notes Participants and sampling ← Unit 2 Choosing participants from the target population. Key terms Target population: the group the researcher wants to study. Sampling frame: a list of all members of the target population. Sample: the people who take part. Techniques Random: equal chance for everyone (random number generator). Systematic: every nth person from the sampling frame. Stratified: subgroups in proportion, random within each. Quota: subgroups in proportion, opportunity within each. Opportunity: whoever is available. Self-selected: volunteers respond to an advert. Snowball: participants recruit others; for hard-to-reach groups. Observational sampling Event sampling: record every time the behaviour occurs. Time sampling: record at set intervals. Mrs Byrne’s exam tips Stratified uses random selection; quota does not. Milgram used a self-selected (volunteer) sample. Test yourself: Topic Quiz →"
+ },
+ {
+  "h": "quiz-samp",
+  "pt": "",
+  "labels": [
+   "Topic Quiz | 4 WJEC-style questions",
+   "Test yourself: Topic Quiz →"
+  ],
+  "ctx": [
+   "Participants and sampling"
+  ],
+  "sum": [
+   "Choosing participants from the target population."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sort-trait-samp",
+  "pt": "",
+  "labels": [
+   "Sampling Sort | Match each description to the sampling technique"
+  ],
+  "ctx": [
+   "Participants and sampling"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "notes-des",
+  "pt": "",
+  "labels": [
+   "Mind Notes | Key points and exam tips"
+  ],
+  "ctx": [
+   "Experimental design"
+  ],
+  "sum": [],
+  "txt": "The Psycheverse WJEC PSYCHOLOGY · UNIT 2 · Mind Notes Experimental design ← Unit 2 How participants are allocated to conditions. Designs Independent groups: different participants per condition. No order effects; participant variables. Repeated measures: same participants in all conditions (also accepted: related measures, within groups). Removes participant variables; order effects. Matched pairs: pairs matched on a key variable, one in each condition. Fewer participant variables, no order effects; time-consuming. Dealing with problems Counterbalancing (ABBA): reduces order effects. Random allocation: spreads participant variables evenly. Standardised procedures: everyone has the same instructions. Mr Quigley’s exam tips ‘Quick’ is not credited as an advantage. Explain and apply it to the study for 3 marks. Test yourself: Topic Quiz →"
+ },
+ {
+  "h": "quiz-des",
+  "pt": "",
+  "labels": [
+   "Topic Quiz | 3 WJEC-style questions",
+   "Test yourself: Topic Quiz →"
+  ],
+  "ctx": [
+   "Experimental design"
+  ],
+  "sum": [
+   "How participants are allocated to conditions."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sort-trait-design",
+  "pt": "",
+  "labels": [
+   "Design Desk | Which experimental design is this?"
+  ],
+  "ctx": [
+   "Experimental design"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "notes-data",
+  "pt": "",
+  "labels": [
+   "Mind Notes | Key points and exam tips"
+  ],
+  "ctx": [
+   "Levels of measurement, graphs and statistics"
+  ],
+  "sum": [],
+  "txt": "The Psycheverse WJEC PSYCHOLOGY · UNIT 2 · Mind Notes Levels of measurement, graphs and statistics ← Unit 2 Levels of measurement, graphs and descriptive statistics. Levels of measurement Nominal: categories → mode. Ordinal: ranked, unequal gaps → median. Interval: equal intervals, no true zero → mean. Ratio: equal intervals and a true zero → mean. Graphs Frequency table: tallies and totals. Bar chart: categories, gaps between bars. Histogram: continuous data, bars touch. Line graph: change across continuous data. Pie chart: proportions of a whole. Scatter diagram: correlations. Descriptive statistics Mean: add up and divide by n; uses all data, distorted by outliers. Median: middle value; not affected by outliers. Mode: most common; can have more than one. Range: highest − lowest. Standard deviation: s = √(Σ(x − x̄)² ÷ (n − 1)). A large SD means scores are spread out. Mr Quigley’s exam tips SD step marks: mean, (x − x̄), (x − x̄)², total, divide by n − 1, square root. Graph marks: title, x-axis label, y-axis label, scale, accurate plotting. Test yourself: Topic Quiz →"
+ },
+ {
+  "h": "quiz-data",
+  "pt": "",
+  "labels": [
+   "Topic Quiz | 5 WJEC-style questions",
+   "Test yourself: Topic Quiz →"
+  ],
+  "ctx": [
+   "Levels of measurement, graphs and statistics"
+  ],
+  "sum": [
+   "Levels of measurement, graphs and descriptive statistics."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sort-trait-levels",
+  "pt": "",
+  "labels": [
+   "Level Up | Which level of measurement?"
+  ],
+  "ctx": [
+   "Levels of measurement, graphs and statistics"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "sort-trait-graphs",
+  "pt": "",
+  "labels": [
+   "Graph Choice | Which graph or table fits?"
+  ],
+  "ctx": [
+   "Levels of measurement, graphs and statistics"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "sd-b",
+  "pt": "",
+  "labels": [
+   "Standard Deviation Lab 2 | 6 scores · step by step"
+  ],
+  "ctx": [
+   "Levels of measurement, graphs and statistics"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "sd-c",
+  "pt": "",
+  "labels": [
+   "Standard Deviation Lab 3 | 8 scores · step by step"
+  ],
+  "ctx": [
+   "Levels of measurement, graphs and statistics"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "scen-anxiety",
+  "pt": "",
+  "labels": [
+   "Anxiety scores | Novel scenario",
+   "Anxiety scores"
+  ],
+  "ctx": [
+   "Levels of measurement, graphs and statistics",
+   "Music and memory",
+   "Ethics Committee: the stress study",
+   "Ethics Committee: the online gambling survey"
+  ],
+  "sum": [
+   "A psychologist wanted to find out whether listening to music with lyrics affects memory. Twenty Year 12 students in a school in Cardiff were asked to take part during a free lesson. Ten learned a list of 20 words in sile",
+   "A student plans a study for their project. Year 7 pupils will be told they are taking an IQ test that will decide their maths set. In reality, the test is fake and is used to see how stress affects concentration. Results"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "notes-rv",
+  "pt": "",
+  "labels": [
+   "Mind Notes | Key points and exam tips"
+  ],
+  "ctx": [
+   "Reliability and validity"
+  ],
+  "sum": [],
+  "txt": "The Psycheverse WJEC PSYCHOLOGY · UNIT 2 · Mind Notes Reliability and validity ← Unit 2 Reliability is consistency. Validity is accuracy: measuring what you intend to measure. Reliability Internal: consistency within a test, checked by split-half. External: consistency over time or between researchers, checked by test–retest and inter-rater reliability. Improve with standardised procedures, clear operationalised categories and training observers. Validity Internal: the study measures what it claims; threatened by researcher bias, demand characteristics and social desirability. External: results generalise (ecological, population, temporal). Ways to assess: face, content, concurrent, predictive, construct. Improve with double-blind procedures, anonymity, deception (with debrief), field settings. Mr Quigley’s exam tips Social desirability: answering to look good. Demand characteristics: guessing the aim. A study can be reliable but not valid. Test yourself: Topic Quiz →"
+ },
+ {
+  "h": "quiz-rv",
+  "pt": "",
+  "labels": [
+   "Topic Quiz | 5 WJEC-style questions",
+   "Test yourself: Topic Quiz →"
+  ],
+  "ctx": [
+   "Reliability and validity"
+  ],
+  "sum": [
+   "Reliability is consistency. Validity is accuracy: measuring what you intend to measure."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sort-trait-rel",
+  "pt": "",
+  "labels": [
+   "Reliability or Validity? | Sort the terms and ways of dealing with them"
+  ],
+  "ctx": [
+   "Reliability and validity"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "notes-eth",
+  "pt": "",
+  "labels": [
+   "Mind Notes | Key points and exam tips"
+  ],
+  "ctx": [
+   "Ethics"
+  ],
+  "sum": [],
+  "txt": "The Psycheverse WJEC PSYCHOLOGY · UNIT 2 · Mind Notes Ethics ← Unit 2 BPS Code of Ethics: respect, competence, responsibility and integrity. Issues Confidentiality Deception Risk of stress, anxiety, humiliation or pain Risk to values, beliefs, relationships, status or privacy Valid consent Vulnerable individuals, including children Use of animals Dealing with them Informed consent (parental for under-16s); presumptive or prior general consent. Right to withdraw, including data. Debriefing. Anonymity: numbers or pseudonyms. Ethics committees weigh costs and benefits. Following BPS guidelines. Mrs Byrne’s exam tips In scenario questions, name the issue, link it to the study, then say how to deal with it. Test yourself: Topic Quiz →"
+ },
+ {
+  "h": "quiz-eth",
+  "pt": "",
+  "labels": [
+   "Topic Quiz | 4 WJEC-style questions",
+   "Test yourself: Topic Quiz →"
+  ],
+  "ctx": [
+   "Ethics"
+  ],
+  "sum": [
+   "BPS Code of Ethics: respect, competence, responsibility and integrity."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sort-trait-eth",
+  "pt": "",
+  "labels": [
+   "Ethics Sort | Which ethical issue does this relate to?"
+  ],
+  "ctx": [
+   "Ethics"
+  ],
+  "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "scen-ethicsA",
+  "pt": "",
+  "labels": [
+   "Ethics Committee: the stress study | Ethics Committee",
+   "Ethics Committee: the stress study"
+  ],
+  "ctx": [
+   "Ethics",
+   "Music and memory",
+   "Anxiety scores",
+   "Ethics Committee: the online gambling survey"
+  ],
+  "sum": [
+   "A psychologist wanted to find out whether listening to music with lyrics affects memory. Twenty Year 12 students in a school in Cardiff were asked to take part during a free lesson. Ten learned a list of 20 words in sile",
+   "A therapist recorded anxiety ratings (1–10) for five clients before a course of systematic desensitisation: 4, 6, 7, 8, 10."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "scen-ethicsB",
+  "pt": "",
+  "labels": [
+   "Ethics Committee: the online gambling survey | Ethics Committee",
+   "Ethics Committee: the online gambling survey"
+  ],
+  "ctx": [
+   "Ethics",
+   "Music and memory",
+   "Anxiety scores",
+   "Ethics Committee: the stress study"
+  ],
+  "sum": [
+   "A psychologist wanted to find out whether listening to music with lyrics affects memory. Twenty Year 12 students in a school in Cardiff were asked to take part during a free lesson. Ten learned a list of 20 words in sile",
+   "A therapist recorded anxiety ratings (1–10) for five clients before a course of systematic desensitisation: 4, 6, 7, 8, 10."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "notes-ex2",
+  "pt": "",
+  "labels": [
+   "Mind Notes | Key points and exam tips"
+  ],
+  "ctx": [
+   "Novel scenarios and Section B skills"
+  ],
+  "sum": [],
+  "txt": "The Psycheverse WJEC PSYCHOLOGY · UNIT 2 · Mind Notes Novel scenarios and Section B skills ← Unit 2 Section B novel scenarios test whether you can apply research methods to a new study. Approach Read the scenario twice; underline the IV, DV, sample and setting. Every answer should mention the scenario (names, tasks, settings). Show working in calculations. Use exact terms: ‘independent groups’, not ‘different people’. Common questions Identify the design / sampling / level of measurement [1] Directional hypothesis [2] Confounding variable [2] Advantage of a design [3] Draw a graph [5–6] Standard deviation [5] Validity issues and improvements [4+4] Ethical issues [up to 8] Mrs Byrne’s exam tips Generic answers usually cap at half marks in Section B. Test yourself: Topic Quiz →"
+ },
+ {
+  "h": "quiz-ex2",
+  "pt": "",
+  "labels": [
+   "Topic Quiz | 3 WJEC-style questions",
+   "Test yourself: Topic Quiz →"
+  ],
+  "ctx": [
+   "Novel scenarios and Section B skills"
+  ],
+  "sum": [
+   "Section B novel scenarios test whether you can apply research methods to a new study."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "scen-screen",
+  "pt": "",
+  "labels": [
+   "Screen time and sleep | Novel scenario",
+   "Screen time and sleep"
+  ],
+  "ctx": [
+   "Novel scenarios and Section B skills",
+   "Music and memory",
+   "Anxiety scores",
+   "Ethics Committee: the stress study"
+  ],
+  "sum": [
+   "A psychologist wanted to find out whether listening to music with lyrics affects memory. Twenty Year 12 students in a school in Cardiff were asked to take part during a free lesson. Ten learned a list of 20 words in sile",
+   "A therapist recorded anxiety ratings (1–10) for five clients before a course of systematic desensitisation: 4, 6, 7, 8, 10."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "scen-obs",
+  "pt": "",
+  "labels": [
+   "Playground observation | Novel scenario",
+   "Playground observation"
+  ],
+  "ctx": [
+   "Novel scenarios and Section B skills",
+   "Music and memory",
+   "Anxiety scores",
+   "Ethics Committee: the stress study"
+  ],
+  "sum": [
+   "A psychologist wanted to find out whether listening to music with lyrics affects memory. Twenty Year 12 students in a school in Cardiff were asked to take part during a free lesson. Ten learned a list of 20 words in sile",
+   "A therapist recorded anxiety ratings (1–10) for five clients before a course of systematic desensitisation: 4, 6, 7, 8, 10."
+  ],
+  "txt": ""
+ }
+]
