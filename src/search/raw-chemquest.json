@@ -38,6 +38,25 @@
   "txt": ""
  },
  {
+  "h": "sixmark",
+  "pt": "",
+  "labels": [
+   "Open the Six-Mark Lab →",
+   "← Six-Mark Lab"
+  ],
+  "ctx": [
+   "Six-Mark Lab",
+   "1.2 Atomic structure",
+   "1.4 Intermolecular forces",
+   "1.5 Structure"
+  ],
+  "sum": [
+   "Every CCEA 6-mark question from 2022–2026 and the specimen papers, plus practice 6-markers on the practicals and topics that come up. Learn the mark scheme points with true or false, drag the key words, and an examiner g",
+   "Describe the mass spectrum of chlorine gas. Give the total number of peaks, the m/z value of each peak and the species that causes each one. [6]"
+  ],
+  "txt": ""
+ },
+ {
   "h": "quiz-as1",
   "pt": "",
   "labels": [
@@ -361,6 +380,38 @@
   "txt": ""
  },
  {
+  "h": "sixmark/as1-2026",
+  "pt": "",
+  "labels": [
+   "6-marker: AS1 Summer 2026 | Describe the mass spectrum of chlorine gas. Give the total number of p…",
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Atomic structure",
+   "1.2 Atomic structure"
+  ],
+  "sum": [
+   "Describe the mass spectrum of chlorine gas. Give the total number of peaks, the m/z value of each peak and the species that causes each one. [6]"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/as1-2022",
+  "pt": "",
+  "labels": [
+   "6-marker: AS1 Summer 2022 | State and explain the general trend in first ionisation energy across …",
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Atomic structure",
+   "1.2 Atomic structure"
+  ],
+  "sum": [
+   "State and explain the general trend in first ionisation energy across Period 2. Identify and explain any exceptions to the trend. [6]"
+  ],
+  "txt": ""
+ },
+ {
   "h": "notes-1-3",
   "pt": "",
   "labels": [
@@ -529,6 +580,38 @@
   "txt": ""
  },
  {
+  "h": "sixmark/as2-2023",
+  "pt": "",
+  "labels": [
+   "6-marker: AS2 Summer 2023 | Pentane, butanal and butan-1-ol have similar relative formula masses b…",
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Intermolecular forces",
+   "1.4 Intermolecular forces"
+  ],
+  "sum": [
+   "Pentane, butanal and butan-1-ol have similar relative formula masses but very different boiling points. Identify which has the highest and which the lowest boiling point, and explain the variation in terms of intermolecu"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/water",
+  "pt": "",
+  "labels": [
+   "6-marker: practice | Explain how hydrogen bonding forms between water molecules and how it …",
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Intermolecular forces",
+   "1.4 Intermolecular forces"
+  ],
+  "sum": [
+   "Explain how hydrogen bonding forms between water molecules and how it explains why ice is less dense than liquid water and why water has a relatively high boiling point. [6]"
+  ],
+  "txt": ""
+ },
+ {
   "h": "forcefield",
   "pt": "",
   "labels": [
@@ -576,6 +659,54 @@
    "Structure"
   ],
   "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/as1-2023",
+  "pt": "",
+  "labels": [
+   "6-marker: AS1 Summer 2023 | Describe the bonding and structure of carbon (graphite) and oxygen, an…",
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Structure",
+   "1.5 Structure"
+  ],
+  "sum": [
+   "Describe the bonding and structure of carbon (graphite) and oxygen, and explain the difference in their melting points. [6]"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/as1-spec",
+  "pt": "",
+  "labels": [
+   "6-marker: AS1 Specimen paper | Describe the structure and bonding in lithium, carbon (diamond) and ox…",
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Structure",
+   "1.5 Structure"
+  ],
+  "sum": [
+   "Describe the structure and bonding in lithium, carbon (diamond) and oxygen. [6]"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/nacl",
+  "pt": "",
+  "labels": [
+   "6-marker: practice | Describe the structure and bonding in sodium chloride and use it to ex…",
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Structure",
+   "1.5 Structure"
+  ],
+  "sum": [
+   "Describe the structure and bonding in sodium chloride and use it to explain its melting point and electrical conductivity. [6]"
+  ],
   "txt": ""
  },
  {
@@ -658,6 +789,38 @@
    "Practise this topic"
   ],
   "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/as1-2025",
+  "pt": "",
+  "labels": [
+   "6-marker: AS1 Summer 2025 | Ammonia can gain H⁺ to form the ammonium ion, NH₄⁺, or lose H⁺ to form…",
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Shapes of molecules",
+   "1.6 Shapes of molecules"
+  ],
+  "sum": [
+   "Ammonia can gain H⁺ to form the ammonium ion, NH₄⁺, or lose H⁺ to form the azanide ion, NH₂⁻. State and explain the shape of each ion, including approximate bond angles. [6]"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/polar",
+  "pt": "",
+  "labels": [
+   "6-marker: practice | Carbon dioxide and water both contain polar bonds, but only water is a…",
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Shapes of molecules",
+   "1.6 Shapes of molecules"
+  ],
+  "sum": [
+   "Carbon dioxide and water both contain polar bonds, but only water is a polar molecule. Explain why, referring to their shapes. [6]"
+  ],
   "txt": ""
  },
  {
@@ -845,6 +1008,38 @@
   "txt": ""
  },
  {
+  "h": "sixmark/halide",
+  "pt": "",
+  "labels": [
+   "6-marker: practice | Describe how silver nitrate and ammonia solutions can be used to ident…",
+   "📋 Plan"
+  ],
+  "ctx": [
+   "The halogens",
+   "1.8 The halogens"
+  ],
+  "sum": [
+   "Describe how silver nitrate and ammonia solutions can be used to identify chloride, bromide and iodide ions in solution. [6]"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/h2so4",
+  "pt": "",
+  "labels": [
+   "6-marker: practice | Concentrated sulfuric acid is added to solid sodium chloride and to so…",
+   "📋 Plan"
+  ],
+  "ctx": [
+   "The halogens",
+   "1.8 The halogens"
+  ],
+  "sum": [
+   "Concentrated sulfuric acid is added to solid sodium chloride and to solid sodium iodide. Describe what is observed and explain the difference in terms of the reducing power of the halide ions. [6]"
+  ],
+  "txt": ""
+ },
+ {
   "h": "notes-1-9",
   "pt": "",
   "labels": [
@@ -949,6 +1144,38 @@
   "txt": ""
  },
  {
+  "h": "sixmark/as1-2024",
+  "pt": "",
+  "labels": [
+   "6-marker: AS1 Summer 2024 | A solution of tartaric acid (a weak acid) is titrated against sodium h…",
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Acid–base titrations",
+   "1.9 Acid–base titrations"
+  ],
+  "sum": [
+   "A solution of tartaric acid (a weak acid) is titrated against sodium hydroxide solution. Name a suitable indicator and the colour change at the end point, and describe how you would obtain accurate results. [6]"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/stdsol",
+  "pt": "",
+  "labels": [
+   "6-marker: practice | Describe how to prepare 250 cm³ of a standard solution from a weighed …",
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Acid–base titrations",
+   "1.9 Acid–base titrations"
+  ],
+  "sum": [
+   "Describe how to prepare 250 cm³ of a standard solution from a weighed solid. [6]"
+  ],
+  "txt": ""
+ },
+ {
   "h": "prac-std",
   "pt": "",
   "labels": [
@@ -1014,6 +1241,22 @@
    "Practise this topic"
   ],
   "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/flame",
+  "pt": "",
+  "labels": [
+   "6-marker: practice | Describe how a flame test is carried out on a solid sample, and give t…",
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Qualitative tests",
+   "1.10 Qualitative tests"
+  ],
+  "sum": [
+   "Describe how a flame test is carried out on a solid sample, and give the flame colours of lithium, sodium, potassium, calcium and barium ions. [6]"
+  ],
   "txt": ""
  },
  {
@@ -1257,6 +1500,22 @@
   "txt": ""
  },
  {
+  "h": "sixmark/as2-2022",
+  "pt": "",
+  "labels": [
+   "6-marker: AS2 Summer 2022 | One alkene (with two methyl groups on one C of the C=C) has no E–Z iso…",
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Nomenclature and isomerism",
+   "2.2 Nomenclature and isomerism"
+  ],
+  "sum": [
+   "One alkene (with two methyl groups on one C of the C=C) has no E–Z isomers, while pent-2-ene does. Draw the Z isomer of pent-2-ene, explain using priority why it is the Z isomer, and explain why only the second molecule "
+  ],
+  "txt": ""
+ },
+ {
   "h": "notes-2-3",
   "pt": "",
   "labels": [
@@ -1346,6 +1605,22 @@
    "Practise this topic"
   ],
   "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/radical",
+  "pt": "",
+  "labels": [
+   "6-marker: practice | Describe the mechanism for the reaction of methane with chlorine in UV…",
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Alkanes",
+   "2.3 Alkanes"
+  ],
+  "sum": [
+   "Describe the mechanism for the reaction of methane with chlorine in UV light, naming each stage and giving equations. [6]"
+  ],
   "txt": ""
  },
  {
@@ -1477,6 +1752,22 @@
   "txt": ""
  },
  {
+  "h": "sixmark/as2-2024",
+  "pt": "",
+  "labels": [
+   "6-marker: AS2 Summer 2024 | The reactivity of alkenes comes from the C=C group. Describe how C–C a…",
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Alkenes",
+   "2.4 Alkenes"
+  ],
+  "sum": [
+   "The reactivity of alkenes comes from the C=C group. Describe how C–C and C=C bonds form in terms of sigma and pi bonds, and compare the bond strength, bond length and reactivity of C–C and C=C. [6]"
+  ],
+  "txt": ""
+ },
+ {
   "h": "notes-2-5",
   "pt": "",
   "labels": [
@@ -1588,6 +1879,38 @@
    "Halogenoalkanes"
   ],
   "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/as2-spec",
+  "pt": "",
+  "labels": [
+   "6-marker: AS2 Specimen paper | 1-bromo-2-methylpropane can be made from the matching alcohol. Outline…",
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Halogenoalkanes",
+   "2.5 Halogenoalkanes"
+  ],
+  "sum": [
+   "1-bromo-2-methylpropane can be made from the matching alcohol. Outline, with experimental details, how a sample could be prepared. Purification is not needed. [6]"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/hydrolysis",
+  "pt": "",
+  "labels": [
+   "6-marker: practice | Describe an experiment to compare the rates of hydrolysis of 1-chlorob…",
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Halogenoalkanes",
+   "2.5 Halogenoalkanes"
+  ],
+  "sum": [
+   "Describe an experiment to compare the rates of hydrolysis of 1-chlorobutane, 1-bromobutane and 1-iodobutane, and explain the results. [6]"
+  ],
   "txt": ""
  },
  {
@@ -1720,6 +2043,22 @@
    "Alcohols"
   ],
   "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/as2-2026",
+  "pt": "",
+  "labels": [
+   "6-marker: AS2 Summer 2026 | Propan-1-ol can be oxidised to two different organic products. Name ea…",
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Alcohols",
+   "2.6 Alcohols"
+  ],
+  "sum": [
+   "Propan-1-ol can be oxidised to two different organic products. Name each product, state the experimental method used to make each one, and describe how infrared spectroscopy could distinguish each product from propan-1-o"
+  ],
   "txt": ""
  },
  {
@@ -1917,6 +2256,38 @@
   "txt": ""
  },
  {
+  "h": "sixmark/as2-2025",
+  "pt": "",
+  "labels": [
+   "6-marker: AS2 Summer 2025 | 50 cm³ of 1.00 mol dm⁻³ potassium hydroxide is mixed with 25 cm³ of 1.…",
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Energetics",
+   "2.8 Energetics"
+  ],
+  "sum": [
+   "50 cm³ of 1.00 mol dm⁻³ potassium hydroxide is mixed with 25 cm³ of 1.00 mol dm⁻³ sulfuric acid. Describe, with practical details, how the enthalpy change of this neutralisation could be found by experiment. [6]"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/combust",
+  "pt": "",
+  "labels": [
+   "6-marker: practice | Describe an experiment to find the enthalpy of combustion of ethanol, …",
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Energetics",
+   "2.8 Energetics"
+  ],
+  "sum": [
+   "Describe an experiment to find the enthalpy of combustion of ethanol, and give two reasons why the value is less exothermic than the data book value. [6]"
+  ],
+  "txt": ""
+ },
+ {
   "h": "prac-neut",
   "pt": "",
   "labels": [
@@ -2035,6 +2406,22 @@
   "txt": ""
  },
  {
+  "h": "sixmark/boltz",
+  "pt": "",
+  "labels": [
+   "6-marker: practice | Use the Maxwell–Boltzmann distribution to explain how increasing tempe…",
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Kinetics",
+   "2.9 Kinetics"
+  ],
+  "sum": [
+   "Use the Maxwell–Boltzmann distribution to explain how increasing temperature and adding a catalyst each increase the rate of a reaction. [6]"
+  ],
+  "txt": ""
+ },
+ {
   "h": "notes-2-10",
   "pt": "",
   "labels": [
@@ -2122,6 +2509,22 @@
    "Equilibrium"
   ],
   "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/equil",
+  "pt": "",
+  "labels": [
+   "6-marker: practice | For N₂(g) + 3H₂(g) ⇌ 2NH₃(g), ΔH = –92 kJ mol⁻¹, use Le Chatelier’s pr…",
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Equilibrium",
+   "2.10 Equilibrium"
+  ],
+  "sum": [
+   "For N₂(g) + 3H₂(g) ⇌ 2NH₃(g), ΔH = –92 kJ mol⁻¹, use Le Chatelier’s principle to explain the effect of temperature, pressure and a catalyst on the equilibrium yield of ammonia. [6]"
+  ],
   "txt": ""
  },
  {
@@ -2226,6 +2629,1297 @@
    "Group II elements and compounds"
   ],
   "sum": [],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/group2",
+  "pt": "",
+  "labels": [
+   "6-marker: practice | Describe the trends in solubility of Group II hydroxides and sulfates,…",
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Group II elements and compounds",
+   "2.11 Group II elements and compounds"
+  ],
+  "sum": [
+   "Describe the trends in solubility of Group II hydroxides and sulfates, and explain how barium chloride solution is used to test for sulfate ions. [6]"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/as1-2026/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "1.2 Atomic structure",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "Describe the mass spectrum of chlorine gas. Give the total number of peaks, the m/z value of each peak and the species that causes each one. [6]",
+   "Band A [5–6] needs 5+ points · Band B [3–4] needs 3+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/as1-2026/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "1.2 Atomic structure",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "Describe the mass spectrum of chlorine gas. Give the total number of peaks, the m/z value of each peak and the species that causes each one. [6]",
+   "Band A [5–6] needs 5+ points · Band B [3–4] needs 3+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/as1-2026/mark",
+  "pt": "",
+  "labels": [
+   "🖊 Mark it",
+   "🖊 Mark it →"
+  ],
+  "ctx": [
+   "1.2 Atomic structure",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "Describe the mass spectrum of chlorine gas. Give the total number of peaks, the m/z value of each peak and the species that causes each one. [6]",
+   "Band A [5–6] needs 5+ points · Band B [3–4] needs 3+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/as1-2025/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "1.6 Shapes of molecules",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "Ammonia can gain H⁺ to form the ammonium ion, NH₄⁺, or lose H⁺ to form the azanide ion, NH₂⁻. State and explain the shape of each ion, including approximate bond angles. [6]",
+   "Band A [5–6] needs 7+ points · Band B [3–4] needs 5+ · Band C [1–2] needs 3+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/as1-2025/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "1.6 Shapes of molecules",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "Ammonia can gain H⁺ to form the ammonium ion, NH₄⁺, or lose H⁺ to form the azanide ion, NH₂⁻. State and explain the shape of each ion, including approximate bond angles. [6]",
+   "Band A [5–6] needs 7+ points · Band B [3–4] needs 5+ · Band C [1–2] needs 3+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/as1-2025/mark",
+  "pt": "",
+  "labels": [
+   "🖊 Mark it",
+   "🖊 Mark it →"
+  ],
+  "ctx": [
+   "1.6 Shapes of molecules",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "Ammonia can gain H⁺ to form the ammonium ion, NH₄⁺, or lose H⁺ to form the azanide ion, NH₂⁻. State and explain the shape of each ion, including approximate bond angles. [6]",
+   "Band A [5–6] needs 7+ points · Band B [3–4] needs 5+ · Band C [1–2] needs 3+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/as1-2024/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "1.9 Acid–base titrations",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "A solution of tartaric acid (a weak acid) is titrated against sodium hydroxide solution. Name a suitable indicator and the colour change at the end point, and describe how you would obtain accurate results. [6]",
+   "Band A [5–6] needs 5+ points · Band B [3–4] needs 3+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/as1-2024/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "1.9 Acid–base titrations",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "A solution of tartaric acid (a weak acid) is titrated against sodium hydroxide solution. Name a suitable indicator and the colour change at the end point, and describe how you would obtain accurate results. [6]",
+   "Band A [5–6] needs 5+ points · Band B [3–4] needs 3+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/as1-2024/mark",
+  "pt": "",
+  "labels": [
+   "🖊 Mark it",
+   "🖊 Mark it →"
+  ],
+  "ctx": [
+   "1.9 Acid–base titrations",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "A solution of tartaric acid (a weak acid) is titrated against sodium hydroxide solution. Name a suitable indicator and the colour change at the end point, and describe how you would obtain accurate results. [6]",
+   "Band A [5–6] needs 5+ points · Band B [3–4] needs 3+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/as1-2023/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "1.5 Structure",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "Describe the bonding and structure of carbon (graphite) and oxygen, and explain the difference in their melting points. [6]",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/as1-2023/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "1.5 Structure",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "Describe the bonding and structure of carbon (graphite) and oxygen, and explain the difference in their melting points. [6]",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/as1-2023/mark",
+  "pt": "",
+  "labels": [
+   "🖊 Mark it",
+   "🖊 Mark it →"
+  ],
+  "ctx": [
+   "1.5 Structure",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "Describe the bonding and structure of carbon (graphite) and oxygen, and explain the difference in their melting points. [6]",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/as1-2022/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "1.2 Atomic structure",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "State and explain the general trend in first ionisation energy across Period 2. Identify and explain any exceptions to the trend. [6]",
+   "Band A [5–6] needs 5+ points · Band B [3–4] needs 3+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/as1-2022/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "1.2 Atomic structure",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "State and explain the general trend in first ionisation energy across Period 2. Identify and explain any exceptions to the trend. [6]",
+   "Band A [5–6] needs 5+ points · Band B [3–4] needs 3+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/as1-2022/mark",
+  "pt": "",
+  "labels": [
+   "🖊 Mark it",
+   "🖊 Mark it →"
+  ],
+  "ctx": [
+   "1.2 Atomic structure",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "State and explain the general trend in first ionisation energy across Period 2. Identify and explain any exceptions to the trend. [6]",
+   "Band A [5–6] needs 5+ points · Band B [3–4] needs 3+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/as1-spec/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "1.5 Structure",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "Describe the structure and bonding in lithium, carbon (diamond) and oxygen. [6]",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 3+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/as1-spec/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "1.5 Structure",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "Describe the structure and bonding in lithium, carbon (diamond) and oxygen. [6]",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 3+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/as1-spec/mark",
+  "pt": "",
+  "labels": [
+   "🖊 Mark it",
+   "🖊 Mark it →"
+  ],
+  "ctx": [
+   "1.5 Structure",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "Describe the structure and bonding in lithium, carbon (diamond) and oxygen. [6]",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 3+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/as2-2026/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "2.6 Alcohols",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "Propan-1-ol can be oxidised to two different organic products. Name each product, state the experimental method used to make each one, and describe how infrared spectroscopy could distinguish each product from propan-1-o",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/as2-2026/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "2.6 Alcohols",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "Propan-1-ol can be oxidised to two different organic products. Name each product, state the experimental method used to make each one, and describe how infrared spectroscopy could distinguish each product from propan-1-o",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/as2-2026/mark",
+  "pt": "",
+  "labels": [
+   "🖊 Mark it",
+   "🖊 Mark it →"
+  ],
+  "ctx": [
+   "2.6 Alcohols",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "Propan-1-ol can be oxidised to two different organic products. Name each product, state the experimental method used to make each one, and describe how infrared spectroscopy could distinguish each product from propan-1-o",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/as2-2025/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "2.8 Energetics",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "50 cm³ of 1.00 mol dm⁻³ potassium hydroxide is mixed with 25 cm³ of 1.00 mol dm⁻³ sulfuric acid. Describe, with practical details, how the enthalpy change of this neutralisation could be found by experiment. [6]",
+   "Band A [5–6] needs 5+ points · Band B [3–4] needs 3+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/as2-2025/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "2.8 Energetics",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "50 cm³ of 1.00 mol dm⁻³ potassium hydroxide is mixed with 25 cm³ of 1.00 mol dm⁻³ sulfuric acid. Describe, with practical details, how the enthalpy change of this neutralisation could be found by experiment. [6]",
+   "Band A [5–6] needs 5+ points · Band B [3–4] needs 3+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/as2-2025/mark",
+  "pt": "",
+  "labels": [
+   "🖊 Mark it",
+   "🖊 Mark it →"
+  ],
+  "ctx": [
+   "2.8 Energetics",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "50 cm³ of 1.00 mol dm⁻³ potassium hydroxide is mixed with 25 cm³ of 1.00 mol dm⁻³ sulfuric acid. Describe, with practical details, how the enthalpy change of this neutralisation could be found by experiment. [6]",
+   "Band A [5–6] needs 5+ points · Band B [3–4] needs 3+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/as2-2024/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "2.4 Alkenes",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "The reactivity of alkenes comes from the C=C group. Describe how C–C and C=C bonds form in terms of sigma and pi bonds, and compare the bond strength, bond length and reactivity of C–C and C=C. [6]",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/as2-2024/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "2.4 Alkenes",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "The reactivity of alkenes comes from the C=C group. Describe how C–C and C=C bonds form in terms of sigma and pi bonds, and compare the bond strength, bond length and reactivity of C–C and C=C. [6]",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/as2-2024/mark",
+  "pt": "",
+  "labels": [
+   "🖊 Mark it",
+   "🖊 Mark it →"
+  ],
+  "ctx": [
+   "2.4 Alkenes",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "The reactivity of alkenes comes from the C=C group. Describe how C–C and C=C bonds form in terms of sigma and pi bonds, and compare the bond strength, bond length and reactivity of C–C and C=C. [6]",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/as2-2023/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "1.4 Intermolecular forces",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "Pentane, butanal and butan-1-ol have similar relative formula masses but very different boiling points. Identify which has the highest and which the lowest boiling point, and explain the variation in terms of intermolecu",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/as2-2023/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "1.4 Intermolecular forces",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "Pentane, butanal and butan-1-ol have similar relative formula masses but very different boiling points. Identify which has the highest and which the lowest boiling point, and explain the variation in terms of intermolecu",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/as2-2023/mark",
+  "pt": "",
+  "labels": [
+   "🖊 Mark it",
+   "🖊 Mark it →"
+  ],
+  "ctx": [
+   "1.4 Intermolecular forces",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "Pentane, butanal and butan-1-ol have similar relative formula masses but very different boiling points. Identify which has the highest and which the lowest boiling point, and explain the variation in terms of intermolecu",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/as2-2022/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "2.2 Nomenclature and isomerism",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "One alkene (with two methyl groups on one C of the C=C) has no E–Z isomers, while pent-2-ene does. Draw the Z isomer of pent-2-ene, explain using priority why it is the Z isomer, and explain why only the second molecule ",
+   "Band A [5–6] needs 5+ points · Band B [3–4] needs 3+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/as2-2022/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "2.2 Nomenclature and isomerism",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "One alkene (with two methyl groups on one C of the C=C) has no E–Z isomers, while pent-2-ene does. Draw the Z isomer of pent-2-ene, explain using priority why it is the Z isomer, and explain why only the second molecule ",
+   "Band A [5–6] needs 5+ points · Band B [3–4] needs 3+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/as2-2022/mark",
+  "pt": "",
+  "labels": [
+   "🖊 Mark it",
+   "🖊 Mark it →"
+  ],
+  "ctx": [
+   "2.2 Nomenclature and isomerism",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "One alkene (with two methyl groups on one C of the C=C) has no E–Z isomers, while pent-2-ene does. Draw the Z isomer of pent-2-ene, explain using priority why it is the Z isomer, and explain why only the second molecule ",
+   "Band A [5–6] needs 5+ points · Band B [3–4] needs 3+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/as2-spec/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "2.5 Halogenoalkanes",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "1-bromo-2-methylpropane can be made from the matching alcohol. Outline, with experimental details, how a sample could be prepared. Purification is not needed. [6]",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 3+ · Band C [1–2] needs 1+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/as2-spec/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "2.5 Halogenoalkanes",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "1-bromo-2-methylpropane can be made from the matching alcohol. Outline, with experimental details, how a sample could be prepared. Purification is not needed. [6]",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 3+ · Band C [1–2] needs 1+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/as2-spec/mark",
+  "pt": "",
+  "labels": [
+   "🖊 Mark it",
+   "🖊 Mark it →"
+  ],
+  "ctx": [
+   "2.5 Halogenoalkanes",
+   "Mark scheme points (reworded)"
+  ],
+  "sum": [
+   "1-bromo-2-methylpropane can be made from the matching alcohol. Outline, with experimental details, how a sample could be prepared. Purification is not needed. [6]",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 3+ · Band C [1–2] needs 1+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/flame/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "1.10 Qualitative tests",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe how a flame test is carried out on a solid sample, and give the flame colours of lithium, sodium, potassium, calcium and barium ions. [6]",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/flame/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "1.10 Qualitative tests",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe how a flame test is carried out on a solid sample, and give the flame colours of lithium, sodium, potassium, calcium and barium ions. [6]",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/flame/mark",
+  "pt": "",
+  "labels": [
+   "🖊 Mark it",
+   "🖊 Mark it →"
+  ],
+  "ctx": [
+   "1.10 Qualitative tests",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe how a flame test is carried out on a solid sample, and give the flame colours of lithium, sodium, potassium, calcium and barium ions. [6]",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/stdsol/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "1.9 Acid–base titrations",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe how to prepare 250 cm³ of a standard solution from a weighed solid. [6]",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/stdsol/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "1.9 Acid–base titrations",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe how to prepare 250 cm³ of a standard solution from a weighed solid. [6]",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/stdsol/mark",
+  "pt": "",
+  "labels": [
+   "🖊 Mark it",
+   "🖊 Mark it →"
+  ],
+  "ctx": [
+   "1.9 Acid–base titrations",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe how to prepare 250 cm³ of a standard solution from a weighed solid. [6]",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/halide/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "1.8 The halogens",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe how silver nitrate and ammonia solutions can be used to identify chloride, bromide and iodide ions in solution. [6]",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/halide/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "1.8 The halogens",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe how silver nitrate and ammonia solutions can be used to identify chloride, bromide and iodide ions in solution. [6]",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/halide/mark",
+  "pt": "",
+  "labels": [
+   "🖊 Mark it",
+   "🖊 Mark it →"
+  ],
+  "ctx": [
+   "1.8 The halogens",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe how silver nitrate and ammonia solutions can be used to identify chloride, bromide and iodide ions in solution. [6]",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/h2so4/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "1.8 The halogens",
+   "Points to include"
+  ],
+  "sum": [
+   "Concentrated sulfuric acid is added to solid sodium chloride and to solid sodium iodide. Describe what is observed and explain the difference in terms of the reducing power of the halide ions. [6]",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/h2so4/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "1.8 The halogens",
+   "Points to include"
+  ],
+  "sum": [
+   "Concentrated sulfuric acid is added to solid sodium chloride and to solid sodium iodide. Describe what is observed and explain the difference in terms of the reducing power of the halide ions. [6]",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/h2so4/mark",
+  "pt": "",
+  "labels": [
+   "🖊 Mark it",
+   "🖊 Mark it →"
+  ],
+  "ctx": [
+   "1.8 The halogens",
+   "Points to include"
+  ],
+  "sum": [
+   "Concentrated sulfuric acid is added to solid sodium chloride and to solid sodium iodide. Describe what is observed and explain the difference in terms of the reducing power of the halide ions. [6]",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/nacl/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "1.5 Structure",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe the structure and bonding in sodium chloride and use it to explain its melting point and electrical conductivity. [6]",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/nacl/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "1.5 Structure",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe the structure and bonding in sodium chloride and use it to explain its melting point and electrical conductivity. [6]",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/nacl/mark",
+  "pt": "",
+  "labels": [
+   "🖊 Mark it",
+   "🖊 Mark it →"
+  ],
+  "ctx": [
+   "1.5 Structure",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe the structure and bonding in sodium chloride and use it to explain its melting point and electrical conductivity. [6]",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/water/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "1.4 Intermolecular forces",
+   "Points to include"
+  ],
+  "sum": [
+   "Explain how hydrogen bonding forms between water molecules and how it explains why ice is less dense than liquid water and why water has a relatively high boiling point. [6]",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/water/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "1.4 Intermolecular forces",
+   "Points to include"
+  ],
+  "sum": [
+   "Explain how hydrogen bonding forms between water molecules and how it explains why ice is less dense than liquid water and why water has a relatively high boiling point. [6]",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/water/mark",
+  "pt": "",
+  "labels": [
+   "🖊 Mark it",
+   "🖊 Mark it →"
+  ],
+  "ctx": [
+   "1.4 Intermolecular forces",
+   "Points to include"
+  ],
+  "sum": [
+   "Explain how hydrogen bonding forms between water molecules and how it explains why ice is less dense than liquid water and why water has a relatively high boiling point. [6]",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/polar/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "1.6 Shapes of molecules",
+   "Points to include"
+  ],
+  "sum": [
+   "Carbon dioxide and water both contain polar bonds, but only water is a polar molecule. Explain why, referring to their shapes. [6]",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/polar/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "1.6 Shapes of molecules",
+   "Points to include"
+  ],
+  "sum": [
+   "Carbon dioxide and water both contain polar bonds, but only water is a polar molecule. Explain why, referring to their shapes. [6]",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/polar/mark",
+  "pt": "",
+  "labels": [
+   "🖊 Mark it",
+   "🖊 Mark it →"
+  ],
+  "ctx": [
+   "1.6 Shapes of molecules",
+   "Points to include"
+  ],
+  "sum": [
+   "Carbon dioxide and water both contain polar bonds, but only water is a polar molecule. Explain why, referring to their shapes. [6]",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/combust/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "2.8 Energetics",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe an experiment to find the enthalpy of combustion of ethanol, and give two reasons why the value is less exothermic than the data book value. [6]",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/combust/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "2.8 Energetics",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe an experiment to find the enthalpy of combustion of ethanol, and give two reasons why the value is less exothermic than the data book value. [6]",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/combust/mark",
+  "pt": "",
+  "labels": [
+   "🖊 Mark it",
+   "🖊 Mark it →"
+  ],
+  "ctx": [
+   "2.8 Energetics",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe an experiment to find the enthalpy of combustion of ethanol, and give two reasons why the value is less exothermic than the data book value. [6]",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/hydrolysis/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "2.5 Halogenoalkanes",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe an experiment to compare the rates of hydrolysis of 1-chlorobutane, 1-bromobutane and 1-iodobutane, and explain the results. [6]",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/hydrolysis/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "2.5 Halogenoalkanes",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe an experiment to compare the rates of hydrolysis of 1-chlorobutane, 1-bromobutane and 1-iodobutane, and explain the results. [6]",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/hydrolysis/mark",
+  "pt": "",
+  "labels": [
+   "🖊 Mark it",
+   "🖊 Mark it →"
+  ],
+  "ctx": [
+   "2.5 Halogenoalkanes",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe an experiment to compare the rates of hydrolysis of 1-chlorobutane, 1-bromobutane and 1-iodobutane, and explain the results. [6]",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/radical/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "2.3 Alkanes",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe the mechanism for the reaction of methane with chlorine in UV light, naming each stage and giving equations. [6]",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/radical/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "2.3 Alkanes",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe the mechanism for the reaction of methane with chlorine in UV light, naming each stage and giving equations. [6]",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/radical/mark",
+  "pt": "",
+  "labels": [
+   "🖊 Mark it",
+   "🖊 Mark it →"
+  ],
+  "ctx": [
+   "2.3 Alkanes",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe the mechanism for the reaction of methane with chlorine in UV light, naming each stage and giving equations. [6]",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/boltz/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "2.9 Kinetics",
+   "Points to include"
+  ],
+  "sum": [
+   "Use the Maxwell–Boltzmann distribution to explain how increasing temperature and adding a catalyst each increase the rate of a reaction. [6]",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/boltz/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "2.9 Kinetics",
+   "Points to include"
+  ],
+  "sum": [
+   "Use the Maxwell–Boltzmann distribution to explain how increasing temperature and adding a catalyst each increase the rate of a reaction. [6]",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/boltz/mark",
+  "pt": "",
+  "labels": [
+   "🖊 Mark it",
+   "🖊 Mark it →"
+  ],
+  "ctx": [
+   "2.9 Kinetics",
+   "Points to include"
+  ],
+  "sum": [
+   "Use the Maxwell–Boltzmann distribution to explain how increasing temperature and adding a catalyst each increase the rate of a reaction. [6]",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/equil/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "2.10 Equilibrium",
+   "Points to include"
+  ],
+  "sum": [
+   "For N₂(g) + 3H₂(g) ⇌ 2NH₃(g), ΔH = –92 kJ mol⁻¹, use Le Chatelier’s principle to explain the effect of temperature, pressure and a catalyst on the equilibrium yield of ammonia. [6]",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/equil/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "2.10 Equilibrium",
+   "Points to include"
+  ],
+  "sum": [
+   "For N₂(g) + 3H₂(g) ⇌ 2NH₃(g), ΔH = –92 kJ mol⁻¹, use Le Chatelier’s principle to explain the effect of temperature, pressure and a catalyst on the equilibrium yield of ammonia. [6]",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/equil/mark",
+  "pt": "",
+  "labels": [
+   "🖊 Mark it",
+   "🖊 Mark it →"
+  ],
+  "ctx": [
+   "2.10 Equilibrium",
+   "Points to include"
+  ],
+  "sum": [
+   "For N₂(g) + 3H₂(g) ⇌ 2NH₃(g), ΔH = –92 kJ mol⁻¹, use Le Chatelier’s principle to explain the effect of temperature, pressure and a catalyst on the equilibrium yield of ammonia. [6]",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/group2/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "2.11 Group II elements and compounds",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe the trends in solubility of Group II hydroxides and sulfates, and explain how barium chloride solution is used to test for sulfate ions. [6]",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/group2/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "2.11 Group II elements and compounds",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe the trends in solubility of Group II hydroxides and sulfates, and explain how barium chloride solution is used to test for sulfate ions. [6]",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 2+."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "sixmark/group2/mark",
+  "pt": "",
+  "labels": [
+   "🖊 Mark it",
+   "🖊 Mark it →"
+  ],
+  "ctx": [
+   "2.11 Group II elements and compounds",
+   "Points to include"
+  ],
+  "sum": [
+   "Describe the trends in solubility of Group II hydroxides and sulfates, and explain how barium chloride solution is used to test for sulfate ions. [6]",
+   "Band A [5–6] needs 6+ points · Band B [3–4] needs 4+ · Band C [1–2] needs 2+."
+  ],
   "txt": ""
  },
  {

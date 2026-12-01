@@ -1,0 +1,34 @@
+/* Psycheverse DEBATE CHAMBER data. Points come from the 20/20 plans (PLANS) at runtime, plus extra
+   evidence below. Past questions are WJEC AS Unit 2 Section A debates (2016-2025), reworded. */
+const DCH={
+ neuro:{x1:["Techniques such as fMRI show which brain areas are active during a task","Neuroscience evidence has been used in court, e.g. to argue for reduced responsibility"],
+  x3:["Economic implication: scanning is expensive, raising questions about who gets access","Social implication: labelling people as ‘high risk’ from scans could lead to discrimination"],
+  f:[["Raine found increased activity in the prefrontal cortex of murderers","Raine found REDUCED prefrontal activity"],["fMRI scans directly show a person’s thoughts","Scans show blood flow/activity; interpretation is subjective"],["Neuroscience findings prove brain differences cause crime","Correlation does not equal causation"],["Brain data raises no privacy issues","Brain data could be misused by employers, insurers or governments"]],
+  k:["fMRI","prefrontal cortex","Raine","determinism","free will","privacy","reductionism","Correlation"]},
+ mother:{x1:["Freud: the mother is the first love object, shaping later relationships","Rutter: Romanian orphans adopted early recovered better, showing early care quality matters"],
+  x3:["Social implication: shared parental leave means fathers can take the main caring role","Cultural diversity: single-parent families, grandparents and same-sex couples also raise children successfully","Economic implication: the cost of childcare affects whether mothers stay at home or return to work","Historical evidence like Bowlby (1950s) may not apply to modern families"],
+  f:[["Schaffer and Emerson found most infants attached only to their mother","Many infants formed multiple attachments"],["Harlow’s monkeys preferred the wire mother with food","They preferred the cloth mother for comfort"],["Bowlby’s 44 thieves proves maternal deprivation causes delinquency","It is correlational and retrospective, so it cannot prove cause"],["Lamb found fathers cannot be primary care-givers","Lamb found fathers can be successful primary care-givers"]],
+  k:["monotropy","Bowlby","Harlow","Schaffer and Emerson","multiple","Lamb","44 thieves","gender"]},
+ condition:{x1:["Watson: classical conditioning can create emotional responses (Little Albert)"],
+  x3:["Economic implication: token economies are cheap and easy for schools to run","Social implication: well-behaved classrooms benefit every pupil’s learning"],
+  f:[["Positive reinforcement means adding something unpleasant to stop a behaviour","Positive reinforcement adds a reward to increase a behaviour"],["The naughty step is an example of positive punishment","It removes attention: it is negative punishment / extinction"],["Rewards always increase intrinsic motivation","Rewards may reduce intrinsic motivation"],["Skinner believed behaviour is mainly caused by genes","Skinner: behaviour is learned through reinforcement and punishment"]],
+  k:["Skinner","reinforcement","Token economy","naughty step","extinction","intrinsic motivation","reductionist","Bandura"]},
+ ewt:{x1:["Children are more suggestible than adults, especially to leading questions from adults (e.g. Ceci and Bruck)","Children make more false identifications than adults when the culprit is absent from a line-up (e.g. Pozzulo and Lindsay)","Bartlett: memory is reconstructed using schemas"],
+  x3:["Social implication: wrongful convictions damage lives and trust in the justice system","Ethical implication: questioning children must avoid causing distress","Lab studies such as Loftus and Palmer lack ecological validity: watching a film is not a real crime"],
+  f:[["Loftus and Palmer found ‘hit’ led to higher speed estimates than ‘smashed’","‘Smashed’ led to the highest estimates"],["Any level of anxiety always improves recall","Yerkes–Dodson: moderate arousal helps, high arousal harms recall"],["The cognitive interview was developed by Loftus and Palmer","It was developed by Fisher and Geiselman"],["Children are always less accurate than adults in every situation","Differences depend on the task, e.g. target-absent line-ups and leading questions"]],
+  k:["reconstructive","leading questions","Loftus and Palmer","weapon focus","Innocence Project","Yerkes–Dodson","cognitive interview","schemas"]},
+ positive:{x1:["Seligman’s learned optimism: optimism can be taught","Myers and Diener: happiness is linked to relationships, not wealth"],
+  x3:["Economic implication: well-being programmes may reduce costs of mental illness and absence from work","Social implication: in times of economic and social problems, building resilience is very relevant"],
+  f:[["PERMA stands for Pleasure, Exercise, Rest, Money and Achievement","Positive emotion, Engagement, Relationships, Meaning, Achievement"],["Positive psychology was founded by Freud","It was launched by Martin Seligman (1998)"],["Happiness is easy to measure objectively","It is subjective and relies on self-report"],["Positive psychology is meant to replace clinical treatment","It is best used alongside traditional approaches"]],
+  k:["Seligman","PERMA","flourishing","Mindfulness","resilience","stigma","Culturally biased","self-report"]}
+};
+const DCH_PP=[
+ {id:"2025",deb:"mother",ser:"Summer 2025",q:"‘Infants attach most strongly to whoever holds them and interacts with them most, so the mother does not need to be the primary caregiver.’ Discuss how far psychological evidence agrees or disagrees with this view."},
+ {id:"2024",deb:"ewt",ser:"Summer 2024",q:"With reference to psychological research and/or theories, critically consider whether eye-witness testimony is reliable."},
+ {id:"2023",deb:"condition",ser:"Summer 2023",q:"‘Using conditioning to control children’s behaviour is unethical and has negative social and economic implications.’ Discuss how far psychological research and/or theories agree or disagree."},
+ {id:"2019",deb:"positive",ser:"Summer 2019",q:"‘With growing economic and social problems in the world, positive psychology is completely relevant to today’s society.’ Discuss."},
+ {id:"2018",deb:"mother",ser:"Summer 2018",q:"Assess the role of the mother as primary care-giver, including social and cultural diversity."},
+ {id:"2017",deb:"condition",ser:"Summer 2017",q:"Discuss the use of conditioning techniques to control children’s behaviour, including ethical and social implications."},
+ {id:"2016",deb:"ewt",ser:"Summer 2016",q:"‘Children’s eye-witness reports are less reliable than adults’.’ Discuss the reliability of eye-witness testimony in this context."},
+ {id:"practice-neuro",deb:"neuro",ser:"Practice question",q:"Discuss the ethical implications of neuroscience, referring to psychological research. (Not yet set by WJEC.)"}
+];

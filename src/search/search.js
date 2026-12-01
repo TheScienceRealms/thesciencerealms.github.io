@@ -5,7 +5,7 @@ const C=window.SX_CFG,IDX=C.idx;if(!IDX)return;
 const SUB={"₀":"0","₁":"1","₂":"2","₃":"3","₄":"4","₅":"5","₆":"6","₇":"7","₈":"8","₉":"9","⁰":"0","¹":"1","²":"2","³":"3","⁴":"4","⁵":"5","⁶":"6","⁷":"7","⁸":"8","⁹":"9","⁺":"+","⁻":"-","–":"-","—":"-","’":"'"};
 const norm=s=>String(s).replace(/[₀-₉⁰¹²³⁴-⁹⁺⁻–—’]/g,c=>SUB[c]||c).normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const ALIAS={pp:"past paper",pastpaper:"past paper","15marker":"15 marker",marker:"essay",sd:"standard deviation",cbt:"cognitive behavioural therapy",ewt:"eye-witness testimony",ions:"ion",shapes:"shape",notes:"notes"};
+const ALIAS={pp:"past paper",pastpaper:"past paper","15marker":"15 marker",sd:"standard deviation",cbt:"cognitive behavioural therapy",ewt:"eye-witness testimony",ions:"ion",shapes:"shape",notes:"notes"};
 IDX.forEach(e=>{e._t=norm(e.t);e._k=norm(e.k);e._s=norm(e.s);e._w=norm(e.w)});
 function find(q){let qs=norm(q).replace(/\s+/g," ").trim();if(!qs)return [];
  Object.entries(ALIAS).forEach(([a,b])=>{qs=qs.replace(new RegExp("\\b"+a+"\\b","g"),b)});

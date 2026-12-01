@@ -38,6 +38,25 @@
   "txt": ""
  },
  {
+  "h": "chamber",
+  "pt": "",
+  "labels": [
+   "Enter the Debate Chamber →",
+   "← The Debate Chamber"
+  ],
+  "ctx": [
+   "The Debate Chamber",
+   "The ethics of neuroscience",
+   "The mother as primary care-giver of an infant",
+   "Using conditioning techniques to control the behaviour of children"
+  ],
+  "sum": [
+   "All five contemporary debates with every WJEC debate question since 2016. Learn the AO1 evidence and AO3 evaluation with true or false, drag the key words, and an examiner game that marks your answer.",
+   "Debate: The ethics of neuroscience [20]"
+  ],
+  "txt": ""
+ },
+ {
   "h": "quiz-u1",
   "pt": "",
   "labels": [
@@ -166,7 +185,7 @@
    "The biological approach"
   ],
   "sum": [],
-  "txt": ""
+  "txt": "The Psycheverse Fact Check Raine et al. (1997) ← Unit 1 Question 1/5 Correct 0 What did participants do during the scan uptake? 1 Answered a questionnaire 2 Slept 3 Watched violent films 4 A continuous performance task"
  },
  {
   "h": "build-bio-surg",
@@ -340,7 +359,7 @@
    "The behaviourist approach"
   ],
   "sum": [],
-  "txt": "The Psycheverse Fact Check Watson and Rayner (1920) ← Unit 1 Question 1/5 Correct 0 What happened at the end of the study? 1 Albert left before deconditioning 2 He was tested for ten years 3 He was fully deconditioned 4 He was given therapy"
+  "txt": ""
  },
  {
   "h": "build-beh-assume",
@@ -526,7 +545,7 @@
    "The positive approach"
   ],
   "sum": [],
-  "txt": "The Psycheverse Fact Check Myers and Diener (1995) ← Unit 1 Question 1/5 Correct 0 What was found about wealth? 1 Above poverty level it is only weakly linked to happiness 2 Wealth strongly predicts happiness 3 Poor people are happiest 4 It was not studied"
+  "txt": ""
  },
  {
   "h": "build-pos-qolt",
@@ -629,6 +648,7 @@
   "labels": [
    "Debate essays | Five model essays and 20/20 plans",
    "Model essay + 20/20 plan",
+   "Model essay",
    "Using conditioning techniques to…",
    "Read the full model essay"
   ],
@@ -640,7 +660,7 @@
   ],
   "sum": [
    "2 Answer Builder questions are in the topics below.",
-   "A model 20-mark answer. Each paragraph is labelled so you can see the structure: intro, both sides with named evidence, implications, conclusion."
+   "WJEC has set this debate in 2023, 2017. Questions reworded in our own words."
   ],
   "txt": ""
  },
@@ -692,15 +712,16 @@
   "pt": "",
   "labels": [
    "Debate Arena",
-   "Practise: Debate Arena →"
+   "Practise: Debate Arena →",
+   "Debate Arena: sort the arguments"
   ],
   "ctx": [
    "The ethics of neuroscience",
    "The ethics of neuroscience20/20 plan"
   ],
   "sum": [
-   "“Neuroscience has huge benefits, but ethical concerns about privacy, determinism and misuse mean findings must be treated cautiously.”",
-   "A model 20-mark answer. Each paragraph is labelled so you can see the structure: intro, both sides with named evidence, implications, conclusion."
+   "Not yet set by WJEC: practise it anyway, it could come up.",
+   "“Neuroscience has huge benefits, but ethical concerns about privacy, determinism and misuse mean findings must be treated cautiously.”"
   ],
   "txt": ""
  },
@@ -709,6 +730,7 @@
   "pt": "",
   "labels": [
    "Model essay + 20/20 plan",
+   "Model essay",
    "The ethics of neuroscience",
    "Read the full model essay"
   ],
@@ -719,8 +741,23 @@
    "The mother as primary care-giver of an infant"
   ],
   "sum": [
-   "A model 20-mark answer. Each paragraph is labelled so you can see the structure: intro, both sides with named evidence, implications, conclusion.",
-   "“Neuroscience has huge benefits, but ethical concerns about privacy, determinism and misuse mean findings must be treated cautiously.”"
+   "Not yet set by WJEC: practise it anyway, it could come up.",
+   "A model 20-mark answer. Each paragraph is labelled so you can see the structure: intro, both sides with named evidence, implications, conclusion."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/neuro",
+  "pt": "",
+  "labels": [
+   "Debate Chamber",
+   "📋 Plan"
+  ],
+  "ctx": [
+   "The ethics of neuroscience"
+  ],
+  "sum": [
+   "Debate: The ethics of neuroscience [20]"
   ],
   "txt": ""
  },
@@ -729,15 +766,16 @@
   "pt": "",
   "labels": [
    "Debate Arena",
-   "Practise: Debate Arena →"
+   "Practise: Debate Arena →",
+   "Debate Arena: sort the arguments"
   ],
   "ctx": [
    "The mother as primary care-giver of an infant",
    "The mother as primary care-giver of an infant20/20 plan"
   ],
   "sum": [
-   "“Mothers are important attachment figures, but evidence suggests sensitive caregiving matters more than gender.”",
-   "A model 20-mark answer. Each paragraph is labelled so you can see the structure: intro, both sides with named evidence, implications, conclusion."
+   "WJEC has set this debate in 2025, 2018. Questions reworded in our own words.",
+   "“Mothers are important attachment figures, but evidence suggests sensitive caregiving matters more than gender.”"
   ],
   "txt": ""
  },
@@ -746,6 +784,7 @@
   "pt": "",
   "labels": [
    "Model essay + 20/20 plan",
+   "Model essay",
    "The mother as primary…",
    "Read the full model essay"
   ],
@@ -756,8 +795,23 @@
    "The ethics of neuroscience"
   ],
   "sum": [
-   "A model 20-mark answer. Each paragraph is labelled so you can see the structure: intro, both sides with named evidence, implications, conclusion.",
-   "“Mothers are important attachment figures, but evidence suggests sensitive caregiving matters more than gender.”"
+   "WJEC has set this debate in 2025, 2018. Questions reworded in our own words.",
+   "A model 20-mark answer. Each paragraph is labelled so you can see the structure: intro, both sides with named evidence, implications, conclusion."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/mother",
+  "pt": "",
+  "labels": [
+   "Debate Chamber",
+   "📋 Plan"
+  ],
+  "ctx": [
+   "The mother as primary care-giver of an infant"
+  ],
+  "sum": [
+   "Debate: The mother as primary care-giver of an infant [20]"
   ],
   "txt": ""
  },
@@ -766,15 +820,31 @@
   "pt": "",
   "labels": [
    "Debate Arena",
-   "Practise: Debate Arena →"
+   "Practise: Debate Arena →",
+   "Debate Arena: sort the arguments"
   ],
   "ctx": [
    "Using conditioning techniques to control the behaviour of children",
    "Using conditioning techniques to control the behaviour of children20/20 plan"
   ],
   "sum": [
-   "A model 20-mark answer. Each paragraph is labelled so you can see the structure: intro, both sides with named evidence, implications, conclusion.",
-   "“Conditioning can effectively shape children’s behaviour, but overuse raises ethical concerns and may harm intrinsic motivation.”"
+   "WJEC has set this debate in 2023, 2017. Questions reworded in our own words.",
+   "A model 20-mark answer. Each paragraph is labelled so you can see the structure: intro, both sides with named evidence, implications, conclusion."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/condition",
+  "pt": "",
+  "labels": [
+   "Debate Chamber",
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Using conditioning techniques to control the behaviour of children"
+  ],
+  "sum": [
+   "Debate: Using conditioning techniques to control the behaviour of children [20]"
   ],
   "txt": ""
  },
@@ -783,15 +853,16 @@
   "pt": "",
   "labels": [
    "Debate Arena",
-   "Practise: Debate Arena →"
+   "Practise: Debate Arena →",
+   "Debate Arena: sort the arguments"
   ],
   "ctx": [
    "Reliability of eye-witness testimony (including children)",
    "Reliability of eye-witness testimony (including children)20/20 plan"
   ],
   "sum": [
-   "“Eyewitness testimony can be persuasive, but memory distortions mean it should never be relied upon alone.”",
-   "A model 20-mark answer. Each paragraph is labelled so you can see the structure: intro, both sides with named evidence, implications, conclusion."
+   "WJEC has set this debate in 2024, 2016. Questions reworded in our own words.",
+   "“Eyewitness testimony can be persuasive, but memory distortions mean it should never be relied upon alone.”"
   ],
   "txt": ""
  },
@@ -800,6 +871,7 @@
   "pt": "",
   "labels": [
    "Model essay + 20/20 plan",
+   "Model essay",
    "Reliability of eye-witness testimony…",
    "Read the full model essay"
   ],
@@ -810,8 +882,23 @@
    "The ethics of neuroscience"
   ],
   "sum": [
-   "A model 20-mark answer. Each paragraph is labelled so you can see the structure: intro, both sides with named evidence, implications, conclusion.",
-   "“Eyewitness testimony can be persuasive, but memory distortions mean it should never be relied upon alone.”"
+   "WJEC has set this debate in 2024, 2016. Questions reworded in our own words.",
+   "A model 20-mark answer. Each paragraph is labelled so you can see the structure: intro, both sides with named evidence, implications, conclusion."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/ewt",
+  "pt": "",
+  "labels": [
+   "Debate Chamber",
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Reliability of eye-witness testimony (including children)"
+  ],
+  "sum": [
+   "Debate: Reliability of eye-witness testimony (including children) [20]"
   ],
   "txt": ""
  },
@@ -820,15 +907,16 @@
   "pt": "",
   "labels": [
    "Debate Arena",
-   "Practise: Debate Arena →"
+   "Practise: Debate Arena →",
+   "Debate Arena: sort the arguments"
   ],
   "ctx": [
    "Relevance of positive psychology in today’s society",
    "Relevance of positive psychology in today’s society20/20 plan"
   ],
   "sum": [
-   "“Positive psychology is highly relevant today because it promotes well-being and resilience, although critics argue it oversimplifies mental health.”",
-   "A model 20-mark answer. Each paragraph is labelled so you can see the structure: intro, both sides with named evidence, implications, conclusion."
+   "WJEC has set this debate in 2019. Questions reworded in our own words.",
+   "“Positive psychology is highly relevant today because it promotes well-being and resilience, although critics argue it oversimplifies mental health.”"
   ],
   "txt": ""
  },
@@ -837,6 +925,7 @@
   "pt": "",
   "labels": [
    "Model essay + 20/20 plan",
+   "Model essay",
    "Relevance of positive psychology…",
    "Read the full model essay"
   ],
@@ -847,8 +936,23 @@
    "The ethics of neuroscience"
   ],
   "sum": [
-   "A model 20-mark answer. Each paragraph is labelled so you can see the structure: intro, both sides with named evidence, implications, conclusion.",
-   "“Positive psychology is highly relevant today because it promotes well-being and resilience, although critics argue it oversimplifies mental health.”"
+   "WJEC has set this debate in 2019. Questions reworded in our own words.",
+   "A model 20-mark answer. Each paragraph is labelled so you can see the structure: intro, both sides with named evidence, implications, conclusion."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/positive",
+  "pt": "",
+  "labels": [
+   "Debate Chamber",
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Relevance of positive psychology in today’s society"
+  ],
+  "sum": [
+   "Debate: Relevance of positive psychology in today’s society [20]"
   ],
   "txt": ""
  },
@@ -1442,6 +1546,781 @@
   "sum": [
    "A psychologist wanted to find out whether listening to music with lyrics affects memory. Twenty Year 12 students in a school in Cardiff were asked to take part during a free lesson. Ten learned a list of 20 words in sile",
    "A therapist recorded anxiety ratings (1–10) for five clients before a course of systematic desensitisation: 4, 6, 7, 8, 10."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/neuro/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "The ethics of neuroscience",
+   "AO1 · Knowledge: research, theories and evidence · 10 marks"
+  ],
+  "sum": [
+   "Debate: The ethics of neuroscience [20]",
+   "Estimated from the number of creditworthy points (8+ points = 10 marks)."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/neuro/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "The ethics of neuroscience",
+   "AO1 · Knowledge: research, theories and evidence · 10 marks"
+  ],
+  "sum": [
+   "Debate: The ethics of neuroscience [20]",
+   "Estimated from the number of creditworthy points (8+ points = 10 marks)."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/neuro/mark",
+  "pt": "",
+  "labels": [
+   "🖊 Mark it",
+   "🖊 Mark it →"
+  ],
+  "ctx": [
+   "The ethics of neuroscience",
+   "AO1 · Knowledge: research, theories and evidence · 10 marks"
+  ],
+  "sum": [
+   "Debate: The ethics of neuroscience [20]",
+   "Estimated from the number of creditworthy points (8+ points = 10 marks)."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/pp-practice-neuro",
+  "pt": "",
+  "labels": [
+   "📋 Plan"
+  ],
+  "ctx": [
+   "The ethics of neuroscience"
+  ],
+  "sum": [
+   "Discuss the ethical implications of neuroscience, referring to psychological research. (Not yet set by WJEC.) [20]"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/pp-practice-neuro/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "The ethics of neuroscience",
+   "AO1 · Knowledge: research, theories and evidence · 10 marks"
+  ],
+  "sum": [
+   "Discuss the ethical implications of neuroscience, referring to psychological research. (Not yet set by WJEC.) [20]",
+   "Estimated from the number of creditworthy points (8+ points = 10 marks)."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/pp-practice-neuro/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "The ethics of neuroscience",
+   "AO1 · Knowledge: research, theories and evidence · 10 marks"
+  ],
+  "sum": [
+   "Discuss the ethical implications of neuroscience, referring to psychological research. (Not yet set by WJEC.) [20]",
+   "Estimated from the number of creditworthy points (8+ points = 10 marks)."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/pp-practice-neuro/mark",
+  "pt": "",
+  "labels": [
+   "🖊 Mark it",
+   "🖊 Mark it →"
+  ],
+  "ctx": [
+   "The ethics of neuroscience",
+   "AO1 · Knowledge: research, theories and evidence · 10 marks"
+  ],
+  "sum": [
+   "Discuss the ethical implications of neuroscience, referring to psychological research. (Not yet set by WJEC.) [20]",
+   "Estimated from the number of creditworthy points (8+ points = 10 marks)."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/mother/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "The mother as primary care-giver of an infant",
+   "AO1 · Knowledge: research, theories and evidence · 10 marks"
+  ],
+  "sum": [
+   "Debate: The mother as primary care-giver of an infant [20]",
+   "Estimated from the number of creditworthy points (8+ points = 10 marks)."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/mother/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "The mother as primary care-giver of an infant",
+   "AO1 · Knowledge: research, theories and evidence · 10 marks"
+  ],
+  "sum": [
+   "Debate: The mother as primary care-giver of an infant [20]",
+   "Estimated from the number of creditworthy points (8+ points = 10 marks)."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/mother/mark",
+  "pt": "",
+  "labels": [
+   "🖊 Mark it",
+   "🖊 Mark it →"
+  ],
+  "ctx": [
+   "The mother as primary care-giver of an infant",
+   "AO1 · Knowledge: research, theories and evidence · 10 marks"
+  ],
+  "sum": [
+   "Debate: The mother as primary care-giver of an infant [20]",
+   "Estimated from the number of creditworthy points (8+ points = 10 marks)."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/pp-2025",
+  "pt": "",
+  "labels": [
+   "📋 Plan"
+  ],
+  "ctx": [
+   "The mother as primary care-giver of an infant"
+  ],
+  "sum": [
+   "‘Infants attach most strongly to whoever holds them and interacts with them most, so the mother does not need to be the primary caregiver.’ Discuss how far psychological evidence agrees or disagrees with this view. [20]"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/pp-2025/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "The mother as primary care-giver of an infant",
+   "AO1 · Knowledge: research, theories and evidence · 10 marks"
+  ],
+  "sum": [
+   "‘Infants attach most strongly to whoever holds them and interacts with them most, so the mother does not need to be the primary caregiver.’ Discuss how far psychological evidence agrees or disagrees with this view. [20]",
+   "Estimated from the number of creditworthy points (8+ points = 10 marks)."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/pp-2025/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "The mother as primary care-giver of an infant",
+   "AO1 · Knowledge: research, theories and evidence · 10 marks"
+  ],
+  "sum": [
+   "‘Infants attach most strongly to whoever holds them and interacts with them most, so the mother does not need to be the primary caregiver.’ Discuss how far psychological evidence agrees or disagrees with this view. [20]",
+   "Estimated from the number of creditworthy points (8+ points = 10 marks)."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/pp-2025/mark",
+  "pt": "",
+  "labels": [
+   "🖊 Mark it",
+   "🖊 Mark it →"
+  ],
+  "ctx": [
+   "The mother as primary care-giver of an infant",
+   "AO1 · Knowledge: research, theories and evidence · 10 marks"
+  ],
+  "sum": [
+   "‘Infants attach most strongly to whoever holds them and interacts with them most, so the mother does not need to be the primary caregiver.’ Discuss how far psychological evidence agrees or disagrees with this view. [20]",
+   "Estimated from the number of creditworthy points (8+ points = 10 marks)."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/pp-2018",
+  "pt": "",
+  "labels": [
+   "📋 Plan"
+  ],
+  "ctx": [
+   "The mother as primary care-giver of an infant"
+  ],
+  "sum": [
+   "Assess the role of the mother as primary care-giver, including social and cultural diversity. [20]"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/pp-2018/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "The mother as primary care-giver of an infant",
+   "AO1 · Knowledge: research, theories and evidence · 10 marks"
+  ],
+  "sum": [
+   "Assess the role of the mother as primary care-giver, including social and cultural diversity. [20]",
+   "Estimated from the number of creditworthy points (8+ points = 10 marks)."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/pp-2018/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "The mother as primary care-giver of an infant",
+   "AO1 · Knowledge: research, theories and evidence · 10 marks"
+  ],
+  "sum": [
+   "Assess the role of the mother as primary care-giver, including social and cultural diversity. [20]",
+   "Estimated from the number of creditworthy points (8+ points = 10 marks)."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/pp-2018/mark",
+  "pt": "",
+  "labels": [
+   "🖊 Mark it",
+   "🖊 Mark it →"
+  ],
+  "ctx": [
+   "The mother as primary care-giver of an infant",
+   "AO1 · Knowledge: research, theories and evidence · 10 marks"
+  ],
+  "sum": [
+   "Assess the role of the mother as primary care-giver, including social and cultural diversity. [20]",
+   "Estimated from the number of creditworthy points (8+ points = 10 marks)."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/condition/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "Using conditioning techniques to control the behaviour of children",
+   "AO1 · Knowledge: research, theories and evidence · 10 marks"
+  ],
+  "sum": [
+   "Debate: Using conditioning techniques to control the behaviour of children [20]",
+   "Estimated from the number of creditworthy points (8+ points = 10 marks)."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/condition/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "Using conditioning techniques to control the behaviour of children",
+   "AO1 · Knowledge: research, theories and evidence · 10 marks"
+  ],
+  "sum": [
+   "Debate: Using conditioning techniques to control the behaviour of children [20]",
+   "Estimated from the number of creditworthy points (8+ points = 10 marks)."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/condition/mark",
+  "pt": "",
+  "labels": [
+   "🖊 Mark it",
+   "🖊 Mark it →"
+  ],
+  "ctx": [
+   "Using conditioning techniques to control the behaviour of children",
+   "AO1 · Knowledge: research, theories and evidence · 10 marks"
+  ],
+  "sum": [
+   "Debate: Using conditioning techniques to control the behaviour of children [20]",
+   "Estimated from the number of creditworthy points (8+ points = 10 marks)."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/pp-2023",
+  "pt": "",
+  "labels": [
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Using conditioning techniques to control the behaviour of children"
+  ],
+  "sum": [
+   "‘Using conditioning to control children’s behaviour is unethical and has negative social and economic implications.’ Discuss how far psychological research and/or theories agree or disagree. [20]"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/pp-2023/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "Using conditioning techniques to control the behaviour of children",
+   "AO1 · Knowledge: research, theories and evidence · 10 marks"
+  ],
+  "sum": [
+   "‘Using conditioning to control children’s behaviour is unethical and has negative social and economic implications.’ Discuss how far psychological research and/or theories agree or disagree. [20]",
+   "Estimated from the number of creditworthy points (8+ points = 10 marks)."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/pp-2023/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "Using conditioning techniques to control the behaviour of children",
+   "AO1 · Knowledge: research, theories and evidence · 10 marks"
+  ],
+  "sum": [
+   "‘Using conditioning to control children’s behaviour is unethical and has negative social and economic implications.’ Discuss how far psychological research and/or theories agree or disagree. [20]",
+   "Estimated from the number of creditworthy points (8+ points = 10 marks)."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/pp-2023/mark",
+  "pt": "",
+  "labels": [
+   "🖊 Mark it",
+   "🖊 Mark it →"
+  ],
+  "ctx": [
+   "Using conditioning techniques to control the behaviour of children",
+   "AO1 · Knowledge: research, theories and evidence · 10 marks"
+  ],
+  "sum": [
+   "‘Using conditioning to control children’s behaviour is unethical and has negative social and economic implications.’ Discuss how far psychological research and/or theories agree or disagree. [20]",
+   "Estimated from the number of creditworthy points (8+ points = 10 marks)."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/pp-2017",
+  "pt": "",
+  "labels": [
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Using conditioning techniques to control the behaviour of children"
+  ],
+  "sum": [
+   "Discuss the use of conditioning techniques to control children’s behaviour, including ethical and social implications. [20]"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/pp-2017/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "Using conditioning techniques to control the behaviour of children",
+   "AO1 · Knowledge: research, theories and evidence · 10 marks"
+  ],
+  "sum": [
+   "Discuss the use of conditioning techniques to control children’s behaviour, including ethical and social implications. [20]",
+   "Estimated from the number of creditworthy points (8+ points = 10 marks)."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/pp-2017/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "Using conditioning techniques to control the behaviour of children",
+   "AO1 · Knowledge: research, theories and evidence · 10 marks"
+  ],
+  "sum": [
+   "Discuss the use of conditioning techniques to control children’s behaviour, including ethical and social implications. [20]",
+   "Estimated from the number of creditworthy points (8+ points = 10 marks)."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/pp-2017/mark",
+  "pt": "",
+  "labels": [
+   "🖊 Mark it",
+   "🖊 Mark it →"
+  ],
+  "ctx": [
+   "Using conditioning techniques to control the behaviour of children",
+   "AO1 · Knowledge: research, theories and evidence · 10 marks"
+  ],
+  "sum": [
+   "Discuss the use of conditioning techniques to control children’s behaviour, including ethical and social implications. [20]",
+   "Estimated from the number of creditworthy points (8+ points = 10 marks)."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/ewt/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "Reliability of eye-witness testimony (including children)",
+   "AO1 · Knowledge: research, theories and evidence · 10 marks"
+  ],
+  "sum": [
+   "Debate: Reliability of eye-witness testimony (including children) [20]",
+   "Estimated from the number of creditworthy points (8+ points = 10 marks)."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/ewt/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "Reliability of eye-witness testimony (including children)",
+   "AO1 · Knowledge: research, theories and evidence · 10 marks"
+  ],
+  "sum": [
+   "Debate: Reliability of eye-witness testimony (including children) [20]",
+   "Estimated from the number of creditworthy points (8+ points = 10 marks)."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/ewt/mark",
+  "pt": "",
+  "labels": [
+   "🖊 Mark it",
+   "🖊 Mark it →"
+  ],
+  "ctx": [
+   "Reliability of eye-witness testimony (including children)",
+   "AO1 · Knowledge: research, theories and evidence · 10 marks"
+  ],
+  "sum": [
+   "Debate: Reliability of eye-witness testimony (including children) [20]",
+   "Estimated from the number of creditworthy points (8+ points = 10 marks)."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/pp-2024",
+  "pt": "",
+  "labels": [
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Reliability of eye-witness testimony (including children)"
+  ],
+  "sum": [
+   "With reference to psychological research and/or theories, critically consider whether eye-witness testimony is reliable. [20]"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/pp-2024/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "Reliability of eye-witness testimony (including children)",
+   "AO1 · Knowledge: research, theories and evidence · 10 marks"
+  ],
+  "sum": [
+   "With reference to psychological research and/or theories, critically consider whether eye-witness testimony is reliable. [20]",
+   "Estimated from the number of creditworthy points (8+ points = 10 marks)."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/pp-2024/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "Reliability of eye-witness testimony (including children)",
+   "AO1 · Knowledge: research, theories and evidence · 10 marks"
+  ],
+  "sum": [
+   "With reference to psychological research and/or theories, critically consider whether eye-witness testimony is reliable. [20]",
+   "Estimated from the number of creditworthy points (8+ points = 10 marks)."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/pp-2024/mark",
+  "pt": "",
+  "labels": [
+   "🖊 Mark it",
+   "🖊 Mark it →"
+  ],
+  "ctx": [
+   "Reliability of eye-witness testimony (including children)",
+   "AO1 · Knowledge: research, theories and evidence · 10 marks"
+  ],
+  "sum": [
+   "With reference to psychological research and/or theories, critically consider whether eye-witness testimony is reliable. [20]",
+   "Estimated from the number of creditworthy points (8+ points = 10 marks)."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/pp-2016",
+  "pt": "",
+  "labels": [
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Reliability of eye-witness testimony (including children)"
+  ],
+  "sum": [
+   "‘Children’s eye-witness reports are less reliable than adults’.’ Discuss the reliability of eye-witness testimony in this context. [20]"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/pp-2016/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "Reliability of eye-witness testimony (including children)",
+   "AO1 · Knowledge: research, theories and evidence · 10 marks"
+  ],
+  "sum": [
+   "‘Children’s eye-witness reports are less reliable than adults’.’ Discuss the reliability of eye-witness testimony in this context. [20]",
+   "Estimated from the number of creditworthy points (8+ points = 10 marks)."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/pp-2016/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "Reliability of eye-witness testimony (including children)",
+   "AO1 · Knowledge: research, theories and evidence · 10 marks"
+  ],
+  "sum": [
+   "‘Children’s eye-witness reports are less reliable than adults’.’ Discuss the reliability of eye-witness testimony in this context. [20]",
+   "Estimated from the number of creditworthy points (8+ points = 10 marks)."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/pp-2016/mark",
+  "pt": "",
+  "labels": [
+   "🖊 Mark it",
+   "🖊 Mark it →"
+  ],
+  "ctx": [
+   "Reliability of eye-witness testimony (including children)",
+   "AO1 · Knowledge: research, theories and evidence · 10 marks"
+  ],
+  "sum": [
+   "‘Children’s eye-witness reports are less reliable than adults’.’ Discuss the reliability of eye-witness testimony in this context. [20]",
+   "Estimated from the number of creditworthy points (8+ points = 10 marks)."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/positive/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "Relevance of positive psychology in today’s society",
+   "AO1 · Knowledge: research, theories and evidence · 10 marks"
+  ],
+  "sum": [
+   "Debate: Relevance of positive psychology in today’s society [20]",
+   "Estimated from the number of creditworthy points (8+ points = 10 marks)."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/positive/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "Relevance of positive psychology in today’s society",
+   "AO1 · Knowledge: research, theories and evidence · 10 marks"
+  ],
+  "sum": [
+   "Debate: Relevance of positive psychology in today’s society [20]",
+   "Estimated from the number of creditworthy points (8+ points = 10 marks)."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/positive/mark",
+  "pt": "",
+  "labels": [
+   "🖊 Mark it",
+   "🖊 Mark it →"
+  ],
+  "ctx": [
+   "Relevance of positive psychology in today’s society",
+   "AO1 · Knowledge: research, theories and evidence · 10 marks"
+  ],
+  "sum": [
+   "Debate: Relevance of positive psychology in today’s society [20]",
+   "Estimated from the number of creditworthy points (8+ points = 10 marks)."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/pp-2019",
+  "pt": "",
+  "labels": [
+   "📋 Plan"
+  ],
+  "ctx": [
+   "Relevance of positive psychology in today’s society"
+  ],
+  "sum": [
+   "‘With growing economic and social problems in the world, positive psychology is completely relevant to today’s society.’ Discuss. [20]"
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/pp-2019/tf",
+  "pt": "",
+  "labels": [
+   "✔✘ True or false",
+   "✔✘ True or false →"
+  ],
+  "ctx": [
+   "Relevance of positive psychology in today’s society",
+   "AO1 · Knowledge: research, theories and evidence · 10 marks"
+  ],
+  "sum": [
+   "‘With growing economic and social problems in the world, positive psychology is completely relevant to today’s society.’ Discuss. [20]",
+   "Estimated from the number of creditworthy points (8+ points = 10 marks)."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/pp-2019/drag",
+  "pt": "",
+  "labels": [
+   "🧩 Drag the key words",
+   "🧩 Drag the key words →"
+  ],
+  "ctx": [
+   "Relevance of positive psychology in today’s society",
+   "AO1 · Knowledge: research, theories and evidence · 10 marks"
+  ],
+  "sum": [
+   "‘With growing economic and social problems in the world, positive psychology is completely relevant to today’s society.’ Discuss. [20]",
+   "Estimated from the number of creditworthy points (8+ points = 10 marks)."
+  ],
+  "txt": ""
+ },
+ {
+  "h": "chamber/pp-2019/mark",
+  "pt": "",
+  "labels": [
+   "🖊 Mark it",
+   "🖊 Mark it →"
+  ],
+  "ctx": [
+   "Relevance of positive psychology in today’s society",
+   "AO1 · Knowledge: research, theories and evidence · 10 marks"
+  ],
+  "sum": [
+   "‘With growing economic and social problems in the world, positive psychology is completely relevant to today’s society.’ Discuss. [20]",
+   "Estimated from the number of creditworthy points (8+ points = 10 marks)."
   ],
   "txt": ""
  }
