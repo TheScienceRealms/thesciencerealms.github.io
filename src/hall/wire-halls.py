@@ -56,25 +56,25 @@ const _raHall=realmActs;realmActs=function(code){let s=_raHall(code);const L=HAL
 '''
 chem_home=('      <section class="tqhome" aria-labelledby="tqhome-h">','''      <section class="tqhome hl-home" aria-labelledby="hlhome-h">
         <div class="tqhome-ic" aria-hidden="true">🧪</div>
-        <div><div class="kicker">Quality of written communication</div><h2 id="hlhome-h">Six-Mark Lab</h2>
+        <div><div class="kk2">Quality of written communication</div><h2 id="hlhome-h">Six-Mark Lab</h2>
           <p>Every CCEA 6-mark question from 2022–2026 and the specimen papers, plus practice 6-markers on the practicals and topics that come up. Learn the mark scheme points with true or false, drag the key words, and an examiner game.</p></div>
-        <div class="tqhome-b"><a class="play" href="#sixmark">Open the Six-Mark Lab →</a></div>
+        <div class="tqhome-b"><a class="tq-btn" href="#sixmark" style="justify-content:center">Open the Six-Mark Lab →</a></div>
       </section>
 
 ''')
 wire('chemquest',rd('chem-sixmark.js'),'\n/* ================= THE BONDING WORKSHOP (1.3) and THE FORCE FIELD (1.4) ================= */',None,None,chem_extra,
-     ':root{--hl-ac:#0b4f7a;--hl-soft:#e0f2fe}',chem_home)
+     ':root{--hl-ac:#0b4f7a;--hl-soft:#e0f2fe}\n.tqhome.hl-home{background:#e3f4ff;border-color:#8ec9ee}.tqhome.hl-home .tqhome-ic{background:#fff3bf}',chem_home)
 # ---- Psycheverse
 psy_home=('      <section class="tqhome" aria-labelledby="tqhome-h">','''      <section class="tqhome hl-home" aria-labelledby="hlhome-h">
         <div class="tqhome-ic" aria-hidden="true">⚖️</div>
-        <div><div class="kicker">Unit 2 Section A · 20 marks</div><h2 id="hlhome-h">The Debate Chamber</h2>
+        <div><div class="kk2">Unit 2 Section A · 20 marks</div><h2 id="hlhome-h">The Debate Chamber</h2>
           <p>All five contemporary debates with every WJEC debate question since 2016. Learn the AO1 evidence and AO3 evaluation with true or false, drag the key words, and an examiner game that marks your answer.</p></div>
-        <div class="tqhome-b"><a class="play" href="#chamber">Enter the Debate Chamber →</a></div>
+        <div class="tqhome-b"><a class="tq-btn" href="#chamber" style="justify-content:center">Enter the Debate Chamber →</a></div>
       </section>
 
 ''')
 wire('psycheverse',rd('psych-debates.js')+rd('psych-build.js'),'\nfunction route(){\n  G=null;const h=location.hash.slice(1);let m,ok=true;',
      '  else if((m=h.match(/^essay-(\\w+)$/))&&DEBATES.some(d=>d.id===m[1])){show(false);renderEssay(m[1])}',
      '  else if((m=h.match(/^essay-(\\w+)$/))&&DEBATES.some(d=>d.id===m[1])){show(false);renderEssay(m[1])}\n  else if(Hall.ok(h)){show(false);Hall.route(h)}','',
-     ':root{--hl-ac:#5b21b6;--hl-soft:#ede9fe}',psy_home)
+     ':root{--hl-ac:#5b21b6;--hl-soft:#ede9fe}\n.tqhome.hl-home{background:#f8ecff;border-color:#dcb6f2}.tqhome.hl-home .tqhome-ic{background:#ffd9ec}',psy_home)
 print('ok')
