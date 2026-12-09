@@ -1,0 +1,280 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Food Tests Lab</title>
+<meta name="claude:search" content="A playable 3D school science lab where you stand at a bench in gloves and run the AS Biology food tests: Benedict's, non-reducing sugar, iodine, biuret and the emulsion test on six mystery samples. Tap the bottles, water bath and tubes to do each step, record colour changes in a results table, then identify every sample and answer exam questions. Looks like a first-person lab simulator.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday learning, playful but exact
+   IDEA a first-person school practical: you are at the bench, gloved, following the method card
+   PICTURE the 3D bench itself fills the screen; the method card and results float over it
+   COLOUR warm lab: granite, oak, butter-yellow walls; ink #0b1622; accent yellow #ffd60a; green ticks
+   TYPE Inter 800 for headings, Inter for text
+   LAYOUT laptop: title chip top-left, method card top-right; phone: title top, method card as bottom sheet */
+:root{color-scheme:dark;--ink:#eaf2f8;--panel:rgba(11,22,34,.88);--acc:#ffd60a;--ok:#16a34a;--muted:#9fb3c8}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{height:100%;margin:0;overflow:hidden;background:#0b1622;color:var(--ink);font:15px/1.45 Inter,system-ui,sans-serif}
+canvas{display:block;touch-action:none}
+#vig{position:fixed;inset:0;pointer-events:none;box-shadow:inset 0 0 120px 30px rgba(170,215,255,.28);border-radius:56px;outline:12px solid rgba(40,70,100,.2);opacity:0;transition:opacity .8s}
+#vig.on{opacity:1}
+.card{background:var(--panel);border-radius:16px;padding:12px 16px;backdrop-filter:blur(6px)}
+#hud{position:fixed;left:calc(16px + env(safe-area-inset-left,0px));top:calc(14px + env(safe-area-inset-top,0px));max-width:340px}
+#hud,#panel{transition:opacity .2s}.minb{position:absolute;top:6px;right:8px;min-height:26px;padding:2px 9px;font-size:13px;background:#0f2a44}#hud,#panel{position:fixed;padding-right:44px}#hud.min .chips,#hud.min h1{display:none}#hud.min{padding:8px 44px 8px 12px}#panel.min #why,#panel.min #acts,#panel.min #tools,#panel.min #bar{display:none}#panel.min{padding:8px 44px 8px 12px}#panel.min #step{font-size:13px;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
+#hud small{color:var(--acc);font-weight:800;font-size:11px;letter-spacing:.05em}
+#hud h1{margin:2px 0 6px;font-size:18px;line-height:1.15}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border-radius:999px;padding:3px 10px;font-size:12px;font-weight:700;background:#334155;color:#cbd5e1}
+.chip.ok{background:var(--ok);color:#fff}
+#panel{position:fixed;right:calc(16px + env(safe-area-inset-right,0px));top:calc(14px + env(safe-area-inset-top,0px));width:min(440px,calc(100vw - 32px))}
+#step{font-size:15px}
+#step b{color:var(--acc)}
+#why{margin-top:6px;font-size:13px;color:#cfe3f3}
+#acts{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+button{font:700 13px Inter,system-ui,sans-serif;border:0;border-radius:999px;padding:8px 14px;background:#1e3a5f;color:#fff;cursor:pointer;min-height:36px}
+button:hover{filter:brightness(1.15)}
+button.go{background:var(--acc);color:#0b1622}
+button:disabled{opacity:.45;cursor:default}
+#bar{height:6px;border-radius:6px;background:#1e293b;margin-top:8px;overflow:hidden;display:none}
+#bar i{display:block;height:100%;width:0;background:var(--acc)}
+#tools{display:flex;gap:6px;margin-top:10px;border-top:1px solid #24405e;padding-top:10px}
+#tools button{background:#0f2a44}
+.ov{position:fixed;inset:0;background:rgba(5,12,20,.72);display:grid;place-items:center;padding:16px}
+.ov .card{width:min(720px,100%);max-height:calc(100% - 32px);overflow:auto;padding:18px 20px}
+.ov h2{margin:0 0 4px;font-size:22px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{padding:7px 6px;text-align:left;border-bottom:1px solid #24405e;vertical-align:middle}
+th{color:var(--muted);font-weight:600}
+.sw{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1px solid rgba(255,255,255,.4)}
+.idrow{display:grid;grid-template-columns:70px 1fr;gap:10px;align-items:center;margin:8px 0}
+select{font:15px Inter,system-ui,sans-serif;padding:8px;border-radius:10px;background:#0f2a44;color:#fff;border:1px solid #2b4a6b;width:100%}
+.q{margin:14px 0}
+.q p{margin:0 0 6px;font-weight:600}
+.q button{display:block;width:100%;text-align:left;border-radius:10px;margin:5px 0;background:#0f2a44}
+.q button.right{background:var(--ok)}.q button.wrong{background:#b91c1c}
+#toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:#0b1622;border:1px solid var(--acc);color:#fff;border-radius:999px;padding:8px 16px;font-weight:700;font-size:13px;opacity:0;transition:opacity .3s;pointer-events:none;max-width:calc(100vw - 32px);text-align:center}
+#toast.on{opacity:1}
+#load{position:fixed;inset:0;display:grid;place-items:center;background:#0b1622;z-index:9}
+#load div{text-align:center}#load b{font-size:20px}
+#load p{color:var(--muted);margin:6px 0 0}
+.credit{font-size:11px;color:var(--muted);margin-top:12px}
+@media(max-width:700px){
+#hud{max-width:calc(100vw - 32px)}#hud h1{font-size:16px}
+#panel{top:auto;bottom:calc(10px + env(safe-area-inset-bottom,0px));right:16px;left:16px;width:auto}
+#step{font-size:14px}#why{font-size:12px}
+#toast{bottom:auto;top:calc(110px + env(safe-area-inset-top,0px))}
+}
+</style>
+<div id="load"><div><b>Setting up the lab…</b><p id="lp">0%</p></div></div>
+<div id="vig"></div>
+<div id="hud" class="card"><button class="minb" data-min="hud" aria-label="Minimise">–</button><small>QUIZTOPLASM · 3D PRACTICAL 1 · CCEA 1.1.8</small><h1>Biochemical tests</h1>
+<div class="chips"><span class="chip" id="c-coat">Lab coat</span><span class="chip" id="c-gog">Goggles</span><span class="chip" id="c-glo">Gloves</span><span class="chip" id="c-res">0 / 30 results</span></div></div>
+<div id="panel" class="card"><button class="minb" data-min="panel" aria-label="Minimise">–</button><div id="step"></div><div id="why"></div><div id="bar"><i></i></div><div id="acts"></div>
+<div id="tools"><button id="b-res">Results table</button><button id="b-id">Identify samples</button><button id="b-view">Recentre view</button><button id="b-cam">View: Standing</button><button id="b-reset">Start again</button></div></div>
+<div id="toast"></div>
+<div class="ov" id="ov-res" hidden><div class="card"><h2>Results table</h2><p style="color:var(--muted);margin:0 0 10px">Colour seen after each test. Run a test on a sample to fill its box.</p><div class="scroll"><table id="rt"></table></div><p style="margin-top:12px"><button class="go" data-close>Back to the bench</button></p></div></div>
+<div class="ov" id="ov-id" hidden><div class="card"><h2>Identify the samples</h2><p style="color:var(--muted);margin:0 0 6px">Use your results to name each mystery sample.</p><div id="idl"></div><div id="idmsg" style="margin:10px 0;font-weight:700"></div><p><button class="go" id="b-check">Check my answers</button> <button data-close>Back to the bench</button></p><div id="exam"></div>
+<p class="credit">3D models: lab bench, fume hood and fridge by vinish.dev (CC BY 4.0); gloves, goggles, water bath, bottles, lab coat from mint.gg (CC0); eye wash station by vinish.dev (CC BY 4.0); anatomical heart and full skeleton by vinish.dev (CC BY 4.0); DNA and glucose models by vinish.dev (CC BY 4.0); salt lattice from mint.gg (CC0); plastic tray by Aullwen on Sketchfab (CC BY 4.0).</p></div></div>
+<script type="importmap">{"imports":{"three":"../vendor/three.module.min.js","three/addons/":"../vendor/addons/"}}</script>
+<script type="module">
+import * as THREE from 'three';import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
+const $=id=>document.getElementById(id);const TOUCH=matchMedia('(pointer:coarse)').matches;const word=t=>TOUCH?t:t.replace(/\bTap\b/g,'Click').replace(/\btap\b/g,'click');
+// ---------- data ----------
+const SAMPLES=['A','B','C','D','E','F'];
+const BASE={A:[0xdbeafe,.35],B:[0xdbeafe,.35],C:[0xf1f5f9,.85],D:[0xfef3c7,.75],E:[0xfde68a,.7],F:[0xdbeafe,.3]};
+const ANSWER={A:'glucose',B:'sucrose',C:'starch',D:'protein',E:'lipid',F:'water'};
+const NAMES={glucose:'Glucose (reducing sugar)',sucrose:'Sucrose (non-reducing sugar)',starch:'Starch',protein:'Protein (albumen)',lipid:'Lipid (oil)',water:'Water (control)'};
+const BLUE=0x2f6fd6,BRICK=0xb4321f;
+const TESTS={
+ ben:{name:"Reducing sugar",short:"Benedict's",steps:[['add','benedict',"Add <b>2 cm³ Benedict’s reagent</b> to the tube (an equal volume)."],['heat','bath',"Heat in the <b>water bath at about 80 °C</b> for 5 minutes."]],
+  res:s=>s==='A'?['Brick-red precipitate',BRICK]:['Stays blue',BLUE],why:"Reducing sugars reduce blue copper(II) ions to a brick-red copper(I) oxide precipitate. Colour order: blue → green → yellow → orange → brick red."},
+ non:{name:"Non-reducing sugar",short:"Non-reducing",steps:[['add','hcl',"Add <b>1 cm³ dilute hydrochloric acid</b>."],['heat','bath',"<b>Boil</b> in the water bath for 5 minutes to hydrolyse any sucrose."],['add','bicarb',"Neutralise with <b>sodium hydrogencarbonate</b> until the fizzing stops."],['add','benedict',"Add <b>2 cm³ Benedict’s reagent</b>."],['heat','bath',"Heat again at about <b>80 °C</b> for 5 minutes."]],
+  res:s=>s==='A'||s==='B'?['Brick-red precipitate',BRICK]:s==='C'?['Green (a little starch hydrolysed)',0x65a30d]:['Stays blue',BLUE],why:"Acid hydrolyses the glycosidic bond in sucrose into glucose and fructose. Benedict’s only works in alkaline conditions, so the acid must be neutralised first. Only use this test if the first Benedict’s test was negative!"},
+ iod:{name:"Starch",short:"Iodine",steps:[['add','iodine',"Add a few drops of <b>iodine in potassium iodide solution</b>."]],
+  res:s=>s==='C'?['Blue-black',0x1e1b4b]:['Stays yellow-brown',0xb7791f],why:"Iodine ions fit inside the amylose helix, giving a blue-black colour."},
+ biu:{name:"Protein",short:"Biuret",steps:[['add','biuret',"Add <b>2 cm³ biuret reagent</b> and mix."]],
+  res:s=>s==='D'?['Lilac / purple',0x7e22ce]:['Stays blue',0x3b82f6],why:"Copper ions in biuret reagent form a purple complex with peptide bonds. No heating needed."},
+ emu:{name:"Lipid",short:"Emulsion",steps:[['add','ethanol',"Add <b>2 cm³ ethanol</b>."],['shake','work',"<b>Shake</b> the tube to dissolve any lipid."],['add','water',"Pour into a tube of <b>water</b>."]],
+  res:s=>s==='E'?['Milky-white emulsion',0xf8f8f2]:['Stays clear',0xe0f2fe],why:"Lipids dissolve in ethanol but not in water, so they come out as tiny droplets that make a milky emulsion."}};
+const LABC={benedict:['#2563eb','BENEDICT’S'],biuret:['#7c3aed','BIURET'],iodine:['#1e293b','IODINE'],ethanol:['#16a34a','ETHANOL'],hcl:['#dc2626','DIL. HCl'],bicarb:['#ca8a04','NaHCO₃']};
+const REAG={benedict:["Benedict’s",BLUE],biuret:['Biuret',0x60a5fa],iodine:['Iodine',0x92400e],ethanol:['Ethanol',0xf1f5f9],hcl:['Dilute HCl',0xe2e8f0],bicarb:['NaHCO₃',0xf8fafc]};
+// ---------- state ----------
+let st={coat:0,gog:0,glo:0,res:{},test:null,sample:null,step:0,busy:0};
+const saved=window.claude?.hot?.data;if(saved&&saved.res)Object.assign(st,{coat:saved.coat,gog:saved.gog,glo:saved.glo,res:saved.res});
+window.claude?.hot?.snapshot?.(()=>({coat:st.coat,gog:st.gog,glo:st.glo,res:st.res}));
+// ---------- renderer ----------
+let R;try{R=new THREE.WebGLRenderer({antialias:true})}catch(e){$('load').hidden=false;$('load').innerHTML='<div style="max-width:420px;padding:20px"><b>3D isn’t switched on here</b><p>This lab needs WebGL (3D graphics). Try opening it in Chrome, Safari or Edge on a laptop or iPad, and check hardware acceleration is on.</p></div>';throw e}R.setPixelRatio(Math.min(devicePixelRatio,2));R.setSize(innerWidth,innerHeight);R.toneMapping=THREE.ACESFilmicToneMapping;R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;document.body.prepend(R.domElement);
+const S=new THREE.Scene();S.background=new THREE.Color(0xdfe7ee);S.environment=new THREE.PMREMGenerator(R).fromScene(new RoomEnvironment(),.04).texture;
+const C=new THREE.PerspectiveCamera(52,innerWidth/innerHeight,.02,60);S.add(C);
+const M=(c,o={})=>new THREE.MeshStandardMaterial({color:c,roughness:.6,...o});
+S.add(new THREE.HemisphereLight(0xffffff,0x8a9aa8,.7));
+const sun=new THREE.DirectionalLight(0xfff6e8,1.2);sun.position.set(-1.5,4,1);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);Object.assign(sun.shadow.camera,{left:-2,right:2,top:2,bottom:-2,near:.5,far:10});sun.shadow.bias=-.0004;S.add(sun);
+let sd=11;const rnd=()=>(sd=(sd*16807)%2147483647)/2147483647;
+const tex=(w,h,draw,rep)=>{const c=document.createElement('canvas');c.width=w;c.height=h;draw(c.getContext('2d'),w,h);const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;t.wrapS=t.wrapT=THREE.RepeatWrapping;if(rep)t.repeat.set(rep[0],rep[1]);t.anisotropy=8;return t};
+// room
+const fl=tex(512,512,(g,w,h)=>{const t=w/2;[[0,0,'#a39d94'],[t,t,'#a39d94'],[t,0,'#857f77'],[0,t,'#857f77']].forEach(([x,y,c])=>{g.fillStyle=c;g.fillRect(x,y,t,t)});for(let i=0;i<2500;i++){g.fillStyle=['#7b8590','#eef1f4','#9aa3ad','#5f6873'][(rnd()*4)|0];g.globalAlpha=.5;g.fillRect(rnd()*w,rnd()*h,1+rnd()*3,1+rnd()*1.5)}g.globalAlpha=1;g.strokeStyle='#6b665f';g.lineWidth=2;for(const p of [0,t]){g.beginPath();g.moveTo(p,0);g.lineTo(p,h);g.moveTo(0,p);g.lineTo(w,p);g.stroke()}},[23,23]);
+const floor=new THREE.Mesh(new THREE.PlaneGeometry(14,14),new THREE.MeshStandardMaterial({map:fl,roughness:.3}));floor.rotation.x=-Math.PI/2;floor.receiveShadow=true;S.add(floor);
+const wallT=tex(512,820,(g,w,h)=>{const sp=h*(1-1.15/3.2);g.fillStyle='#f6e7b0';g.fillRect(0,0,w,sp);g.fillStyle='#c4ad8f';g.fillRect(0,sp,w,h-sp);g.strokeStyle='#9c8466';g.lineWidth=2;const th=12,tw=34;for(let y=sp,row=0;y<h;y+=th,row++){g.beginPath();g.moveTo(0,y);g.lineTo(w,y);g.stroke();for(let x=(row%2)*tw/2;x<w;x+=tw){g.beginPath();g.moveTo(x,y);g.lineTo(x,y+th);g.stroke()}}g.fillStyle='#a8743f';g.fillRect(0,sp-10,w,12)},[7,1]);
+const wall=(w,h,x,z,ry)=>{const m=new THREE.Mesh(new THREE.PlaneGeometry(w,h),new THREE.MeshStandardMaterial({map:wallT,roughness:.85}));m.position.set(x,h/2,z);m.rotation.y=ry;S.add(m)};
+wall(14,3.2,0,-.62,0);wall(14,3.2,-3.2,3,Math.PI/2);wall(14,3.2,3.4,3,-Math.PI/2);
+// loading
+const L=new GLTFLoader();let nDone=0;const NMOD=16;
+L.register(parser=>{parser.loadImageSource=function(si){const src=this.json.images[si];return this.getDependency('bufferView',src.bufferView).then(bv=>createImageBitmap(new Blob([bv],{type:src.mimeType}),{premultiplyAlpha:'none',colorSpaceConversion:'none'})).then(b=>{const t=new THREE.Texture(b);t.needsUpdate=true;return t})};return {name:'inlineImages'}});
+const toGLB=j=>{const b64=j.buffers[0].uri.split(',')[1];const bin=Uint8Array.from(atob(b64),c=>c.charCodeAt(0));delete j.buffers[0].uri;j.buffers[0].byteLength=bin.length;
+ const enc=new TextEncoder().encode(JSON.stringify(j));const jl=Math.ceil(enc.length/4)*4,bl=Math.ceil(bin.length/4)*4;const buf=new ArrayBuffer(28+jl+bl);const dv=new DataView(buf),u8=new Uint8Array(buf);
+ dv.setUint32(0,0x46546C67,true);dv.setUint32(4,2,true);dv.setUint32(8,buf.byteLength,true);dv.setUint32(12,jl,true);dv.setUint32(16,0x4E4F534A,true);u8.fill(32,20,20+jl);u8.set(enc,20);dv.setUint32(20+jl,bl,true);dv.setUint32(24+jl,0x004E4942,true);u8.set(bin,28+jl);return buf};
+const load=async n=>{const r=await fetch('../models/'+n+'.json');if(!r.ok)throw new Error(n+' '+r.status);const j=JSON.parse(await r.text());const g=await new Promise((ok,no)=>L.parse(toGLB(j),'',ok,no));
+ g.scene.traverse(o=>{if(o.isMesh){o.castShadow=true;o.receiveShadow=true}});nDone++;$('lp').textContent=Math.round(nDone/NMOD*100)+'%';return g.scene};
+const box=o=>new THREE.Box3().setFromObject(o);const size=o=>box(o).getSize(new THREE.Vector3());
+const fitMax=(o,len)=>{const z=size(o);o.scale.multiplyScalar(len/Math.max(z.x,z.y,z.z));return o};
+const place=(o,x,y,z,ry=0)=>{o.rotation.y=ry;o.updateMatrixWorld(true);const b=box(o);o.position.x+=x-(b.min.x+b.max.x)/2;o.position.z+=z-(b.min.z+b.max.z)/2;o.position.y+=y-b.min.y;S.add(o);return o};
+const tag=(t,x,y,z,bg='#ffd60a',sc=1)=>{const cv=document.createElement('canvas');cv.height=72;const g0=cv.getContext('2d');g0.font='800 34px Inter,system-ui,sans-serif';cv.width=Math.max(120,Math.ceil(g0.measureText(t).width)+44);const g=cv.getContext('2d');g.fillStyle=bg;g.beginPath();g.roundRect(4,4,cv.width-8,64,32);g.fill();g.fillStyle='#0b1622';g.font='800 34px Inter,system-ui,sans-serif';g.textAlign='center';g.textBaseline='middle';g.fillText(t,cv.width/2,38);const sp=new THREE.Sprite(new THREE.SpriteMaterial({map:new THREE.CanvasTexture(cv),depthTest:false,toneMapped:false}));sp.scale.set(.075*cv.width/256*sc,.021*sc,1);sp.position.set(x,y,z);sp.renderOrder=9;S.add(sp);return sp};
+let bench,glove,bath,drop,wash,gogM,hood,fridge,tray,eyeW,coatM,dHeart,dSalt,dDna,dGlu,dSkel;
+try{[bench,glove,bath,drop,wash,gogM,hood,fridge,tray,eyeW,coatM,dHeart,dSalt,dDna,dGlu,dSkel]=await Promise.all(['v-lab-bench','m-disposable-nitrile-glove','m-laboratory-water-bath','m-glass-dropper-bottle','m-laboratory-wash-bottle','m-lab-safety-goggles','v-fume-hood','v-lab-fridge','s-plastic-tray','v-eyewash-station','m-white-lab-coat','anatomical-human-heart','salt-crystal-lattice-model','dna-double-helix-model','glucose-molecule-model','hanging-classroom-skeleton'].map(load))}catch(e){$('load').innerHTML='<div><b>The lab could not load.</b><p>Check your connection and refresh.</p><p style="font-size:12px">'+String(e&&e.message||e).slice(0,120).replace(/[<>&]/g,'')+'</p></div>';throw e}
+S.add(bench);bench.updateMatrixWorld(true);
+const TOP=(()=>{const h=new THREE.Raycaster(new THREE.Vector3(-.3,1.2,.2),new THREE.Vector3(0,-1,0)).intersectObject(bench,true)[0];return h?h.point.y:.89})();
+place(hood,-2.35,0,-.2);place(fridge,2.75,0,.1,-Math.PI/2);
+// bench theme
+{const gran=tex(1024,1024,(g,w,h)=>{g.fillStyle='#2f2b28';g.fillRect(0,0,w,h);const cols=['#e8e1d3','#b9a68a','#8c7a68','#c79a5a','#5d5751','#1b1917'];for(let i=0;i<16000;i++){g.fillStyle=cols[(rnd()*cols.length)|0];g.globalAlpha=.3+rnd()*.5;g.beginPath();g.arc(rnd()*w,rnd()*h,rnd()<.03?2.5+rnd()*3:.5+rnd()*1.4,0,7);g.fill()}g.globalAlpha=1});
+ const oak=tex(512,512,(g,w,h)=>{g.fillStyle='#d9b382';g.fillRect(0,0,w,h);for(let i=0;i<140;i++){const x=rnd()*w;g.strokeStyle=`rgba(${120+rnd()*40|0},${80+rnd()*30|0},${40+rnd()*20|0},${.15+rnd()*.25})`;g.lineWidth=.6+rnd()*2.2;g.beginPath();g.moveTo(x,0);for(let y=0;y<=h;y+=16)g.lineTo(x+Math.sin(y*.02+i)*6,y);g.stroke()}},[2,2]);
+ const v=new THREE.Vector3();
+ bench.traverse(o=>{if(!o.isMesh)return;const n=o.material.name;if(['Glass','Liquid_Red','Liquid_Purple'].includes(n)){o.visible=false;return}
+  const uv=(sx,a)=>{const g=o.geometry,p=g.attributes.position,u=new Float32Array(p.count*2);for(let i=0;i<p.count;i++){v.fromBufferAttribute(p,i).applyMatrix4(o.matrixWorld);u[i*2]=v[a[0]]*sx;u[i*2+1]=v[a[1]]*sx}g.setAttribute('uv',new THREE.BufferAttribute(u,2))};
+  if(n==='Epoxy_Black'){uv(3,['x','z']);o.material=new THREE.MeshStandardMaterial({map:gran,roughness:.32,envMapIntensity:.4})}
+  else if(n==='Cabinet'){uv(1.5,['x','y']);o.material=new THREE.MeshStandardMaterial({map:oak,roughness:.55})}
+  else if(n==='Paint_Grey'){o.material=new THREE.MeshStandardMaterial({color:0x3b3f45,roughness:.45})}
+  else o.material.envMapIntensity=.4});
+ const wb=tex(1024,600,(g,w,h)=>{g.fillStyle='#fbfdff';g.fillRect(0,0,w,h);g.font='bold 54px "Comic Sans MS",Inter,sans-serif';g.fillStyle='#1d4ed8';g.fillText('Food tests',40,80);g.font='36px "Comic Sans MS",Inter,sans-serif';g.fillStyle='#111827';['Benedict’s: blue → green → yellow →','              orange → brick red','Biuret: blue → lilac','Iodine: yellow-brown → blue-black','Emulsion: clear → milky'].forEach((t,i)=>g.fillText(t,40,160+i*62));g.fillStyle='#dc2626';g.fillText('Always include a water control!',40,500)});
+ const wbm=new THREE.Mesh(new THREE.BoxGeometry(1.7,1,.03),[M(0xffffff),M(0xffffff),M(0xffffff),M(0xffffff),new THREE.MeshStandardMaterial({map:wb,roughness:.25}),M(0xffffff)]);wbm.position.set(-3.18,1.55,.95);wbm.rotation.y=Math.PI/2;S.add(wbm)}
+// ---------- bench objects ----------
+const clickable=[];const reg=(o,id)=>{o.userData.id=id;clickable.push(o);return o};
+const glassM=new THREE.MeshStandardMaterial({color:0xeaf6ff,roughness:.05,transparent:true,opacity:.3,side:THREE.DoubleSide,depthWrite:false});
+const makeTube=(col,op)=>{const g=new THREE.Group();const t=new THREE.Mesh(new THREE.CylinderGeometry(.009,.009,.12,24,1,true),glassM);t.position.y=.06;g.add(t);const b=new THREE.Mesh(new THREE.SphereGeometry(.009,16,8,0,6.283,Math.PI/2,Math.PI/2),glassM);g.add(b);
+ const lm=new THREE.MeshStandardMaterial({color:col,roughness:.2,transparent:true,opacity:op});const liq=new THREE.Mesh(new THREE.CylinderGeometry(.0083,.0083,.035,24),lm);liq.position.y=.0175;g.add(liq);const lb=new THREE.Mesh(new THREE.SphereGeometry(.0083,16,8,0,6.283,Math.PI/2,Math.PI/2),lm);g.add(lb);g.userData.liq=lm;g.userData.liqMesh=liq;return g};
+// sample rack (oak)
+const rackG=new THREE.Group();{const oakM=M(0xc9a272,{roughness:.6});const top=new THREE.Mesh(new THREE.BoxGeometry(.28,.012,.05),oakM);top.position.y=.07;rackG.add(top);const base=new THREE.Mesh(new THREE.BoxGeometry(.28,.01,.05),oakM);base.position.y=.005;rackG.add(base);[-.135,.135].forEach(x=>{const s=new THREE.Mesh(new THREE.BoxGeometry(.01,.075,.05),oakM);s.position.set(x,.04,0);rackG.add(s)});rackG.traverse(o=>{o.castShadow=true})}
+const RX=-.258,RZ=.073,RRY=.786;rackG.position.set(RX,TOP,RZ);rackG.rotation.y=RRY;S.add(rackG);const rk=dx=>[RX+dx*Math.cos(RRY),RZ-dx*Math.sin(RRY)];
+const rackTubes={};SAMPLES.forEach((s,i)=>{const t=makeTube(...BASE[s]);const [tx,tz]=rk(-.1+i*.04);t.position.set(tx,TOP+.012,tz);S.add(reg(t,'s'+s));rackTubes[s]=t;tag(s,tx,TOP+.155,tz+.01,'#ffffff',.8)});
+tag('Mystery samples',RX,TOP+.19,RZ+.01,'#e0f2fe');
+// reagent bottles
+{const tg=new THREE.Group();const tc=tray.clone(true);fitMax(tc,.35*.828);tc.traverse(o=>{if(o.isMesh){o.material=o.material.clone();o.material.color.set(0xe6e2cf)}});tg.add(tc);place(tg,.046,TOP,-.034,0)}
+const bottles={};const BXP=[-.061,-.017,.026,.069,.111,.156];const BX=['benedict','biuret','iodine','ethanol','hcl','bicarb'];
+BX.forEach((k,i)=>{const d=drop.clone(true);fitMax(d,.075);const g=new THREE.Group();g.add(d);place(g,BXP[i],TOP+.004,-.036,0);reg(g,k);bottles[k]=g;
+ const bb=box(g);const rad=(bb.max.x-bb.min.x)/2*1.06;const cv=document.createElement('canvas');cv.width=512;cv.height=96;const cx=cv.getContext('2d');cx.fillStyle=LABC[k][0];cx.fillRect(0,0,512,96);cx.fillStyle='#fff';cx.font='800 46px Inter,sans-serif';cx.textAlign='center';cx.textBaseline='middle';[128,384].forEach(x=>cx.fillText(LABC[k][1],x,50));
+ const st=new THREE.CanvasTexture(cv);st.colorSpace=THREE.SRGBColorSpace;const band=new THREE.Mesh(new THREE.CylinderGeometry(rad,rad,.017,32,1,true),new THREE.MeshStandardMaterial({map:st,roughness:.45}));band.position.set((bb.min.x+bb.max.x)/2,TOP+.022,(bb.min.z+bb.max.z)/2);band.rotation.y=Math.PI;S.add(band);g.attach(band)});
+// water bath
+fitMax(bath,.19*1.101);place(bath,.397,TOP,-.004,-.2);reg(bath,'bath');const bathB=box(bath);const bathTop=new THREE.Vector3((bathB.min.x+bathB.max.x)/2,bathB.max.y,(bathB.min.z+bathB.max.z)/2);tag('Water bath 80 °C',bathTop.x,bathTop.y+.05,bathTop.z,'#e0f2fe');
+// wash bottle = water
+fitMax(wash,.13*1.331);const wg=new THREE.Group();wg.add(wash);place(wg,.288,TOP,.227,0);reg(wg,'water');tag('Water',.288,TOP+.19,.227,'#e0f2fe');
+// work stand
+const stand=new THREE.Mesh(new THREE.CylinderGeometry(.03,.034,.03,32),M(0xf8fafc,{roughness:.5}));stand.position.set(.039,TOP+.015,.199);stand.castShadow=true;S.add(stand);const WORK=new THREE.Vector3(.039,TOP+.012,.199);
+tag('Test tube',.06,TOP+.17,.14,'#ffffff',.85).visible=false;
+// safety kit: goggles + glove box
+fitMax(gogM,.13);const gogG=new THREE.Group();gogG.add(gogM);place(gogG,-.184,TOP,.252,.25);reg(gogG,'goggles');const gogTag=tag('Goggles',-.184,TOP+.07,.252,'#fde68a');
+const gboxG=new THREE.Group();{const fr=tex(512,160,(g,w,h)=>{g.fillStyle='#f8fafc';g.fillRect(0,0,w,h);g.fillStyle='#2563eb';g.fillRect(0,h*.52,w,h*.48);g.fillStyle='#0f172a';g.font='800 46px Inter,sans-serif';g.textAlign='center';g.fillText('NITRILE GLOVES',w/2,h*.4);g.fillStyle='#fff';g.font='700 34px Inter,sans-serif';g.fillText('Powder-free · Size M',w/2,h*.83)});
+ const tp=tex(512,256,(g,w,h)=>{g.fillStyle='#f8fafc';g.fillRect(0,0,w,h);g.fillStyle='#cbd5e1';g.beginPath();g.ellipse(w/2,h/2,w*.32,h*.28,0,0,7);g.fill();g.fillStyle='#1e293b';g.beginPath();g.ellipse(w/2,h/2,w*.29,h*.22,0,0,7);g.fill()});
+ const pl=M(0xf8fafc,{roughness:.55});const bm=new THREE.Mesh(new THREE.BoxGeometry(.2,.075,.105),[pl,pl,new THREE.MeshStandardMaterial({map:tp}),pl,new THREE.MeshStandardMaterial({map:fr}),pl]);bm.position.y=.0375;bm.castShadow=true;gboxG.add(bm);
+ const tuft=glove.clone(true);fitMax(tuft,.11);tuft.scale.z*=.35;tuft.traverse(o=>{if(o.isMesh){o.material=o.material.clone();o.material.side=THREE.DoubleSide}});const tw=new THREE.Group();tw.add(tuft);tuft.position.y=.04;tw.position.set(0,.071,-.005);tw.rotation.set(1.25,0,.08);gboxG.add(tw)}
+gboxG.position.set(.038,TOP+.43,-.161);gboxG.rotation.y=.12;S.add(reg(gboxG,'gloves'));
+{const e=eyeW.clone(true);const g=new THREE.Group();g.add(e);place(g,1.546,0,-.053,0)}
+[[dHeart,.24,-.604,TOP+.43,-.232,0],[dSalt,.091,-.453,TOP+.43,-.157,-1.047],[dDna,.292,1.045,TOP+.43,-.184,0],[dGlu,.22,.696,TOP+.43,-.169,.262],[dSkel,1.63,2.6,0,.942,-1.571]].forEach(([m,sz,x,y,z,ry])=>{fitMax(m,sz);const g=new THREE.Group();g.add(m);place(g,x,y,z,ry)});
+const coatG=new THREE.Group();{const c=coatM.clone(true);fitMax(c,.95*1.21);coatG.add(c);place(coatG,2.099,TOP-.34,-.55,0);reg(coatG,'coat')}const coatTag=tag('Lab coat',2.099,TOP+.78,-.5,'#fde68a');
+// gloved hands (hidden until gloves on)
+const hand=side=>{const g=glove.clone(true);fitMax(g,.2);const p=new THREE.Group();p.add(g);g.rotation.x=-Math.PI/2;g.rotation.y=Math.PI*side;if(side<0)g.scale.x*=-1;g.traverse(o=>{if(o.isMesh){o.material=o.material.clone();o.material.side=THREE.DoubleSide;o.castShadow=true}});const coat=new THREE.MeshStandardMaterial({color:0xf8fafc,roughness:.8});const skin=new THREE.MeshStandardMaterial({color:0x8fb4ea,roughness:.5});
+ const cuff=new THREE.Mesh(new THREE.CylinderGeometry(.032,.036,.08,24),skin);cuff.rotation.x=Math.PI/2;cuff.position.set(0,-.004,.11);p.add(cuff);
+ const sl=new THREE.Mesh(new THREE.CylinderGeometry(.045,.06,.5,24),coat);sl.rotation.x=Math.PI/2;sl.position.set(0,-.01,.38);p.add(sl);
+ const hem=new THREE.Mesh(new THREE.TorusGeometry(.046,.006,8,24),new THREE.MeshStandardMaterial({color:0xe2e8f0,roughness:.7}));hem.position.set(0,-.01,.135);p.add(hem);
+ p.visible=false;C.add(p);return p};
+const RH=hand(1),LH=hand(-1);const HOME_R=new THREE.Vector3(.15,-.095,-.43),HOME_L=new THREE.Vector3(-.15,-.095,-.43);
+RH.position.copy(HOME_R);RH.rotation.set(.45,.35,.15);LH.position.copy(HOME_L);LH.rotation.set(.45,-.35,-.15);
+// hint arrow
+let arrow=tag('▼ here',0,0,0,'#ffd60a',1.1);arrow.visible=false;const setArrow=t=>{if(arrow.userData.t===t)return;const v=arrow.visible;S.remove(arrow);arrow=tag(t,0,0,0,'#ffd60a',1.1);arrow.userData.t=t;arrow.visible=v};
+// ---------- camera framing ----------
+let yaw=0,pitch=0;const P0=new THREE.Vector3();const VIEWS={Close:[.42,.5,55],Standing:[.5,.78,58],Wide:[.78,1.2,60]};let view='Standing';const frame=()=>{const narrow=innerWidth<700,port=innerWidth<innerHeight,V=VIEWS[view];C.aspect=innerWidth/innerHeight;C.fov=narrow?(port?76:62):V[2];P0.set(0,TOP+(port?V[0]+.1:V[0]),port?V[1]+.05:V[1]);C.position.copy(P0);pitch=Math.max(.15,Math.min(1.25,pitch));yaw=Math.max(-1.2,Math.min(1.2,yaw));
+ C.rotation.set(0,0,0);C.rotation.order='YXZ';C.rotation.y=yaw;C.rotation.x=-pitch;C.updateProjectionMatrix();R.setSize(innerWidth,innerHeight)};
+const homeView=()=>{pitch=Math.atan2(P0.y-TOP,P0.z+.02)||.7;yaw=0};
+frame();homeView();frame();addEventListener('resize',frame);
+// ---------- tweens ----------
+const tw=[];const tween=(dur,fn)=>new Promise(r=>tw.push({t0:performance.now(),dur,fn,r}));
+const ease=t=>t<.5?2*t*t:1-(-2*t+2)**2/2;
+const moveTo=(o,to,dur=600,lift=.08)=>{const from=o.position.clone();return tween(dur,t=>{const e=ease(t);o.position.lerpVectors(from,to,e);o.position.y+=Math.sin(Math.PI*e)*lift})};
+const colorTo=(m,c,dur=1200,op)=>{const a=m.color.clone(),b=new THREE.Color(c),oa=m.opacity;return tween(dur,t=>{m.color.lerpColors(a,b,t);if(op!=null)m.opacity=oa+(op-oa)*t})};
+const reach=async obj=>{if(!RH.visible)return;const p=box(obj).getCenter(new THREE.Vector3());const local=C.worldToLocal(p.clone());const tgt=local.add(new THREE.Vector3(.02,-.04,.12));const from=RH.position.clone();await tween(350,t=>RH.position.lerpVectors(from,tgt,ease(t)));tween(400,t=>RH.position.lerpVectors(tgt,HOME_R,ease(t)))};
+// ---------- UI ----------
+const toast=t=>{const e=$('toast');e.textContent=word(t);e.classList.add('on');clearTimeout(toast.h);toast.h=setTimeout(()=>e.classList.remove('on'),2200)};
+const nres=()=>Object.keys(st.res).length;
+const pointAt=id=>{setArrow(LABC[id]?'▼ '+REAG[id][0]:id==='bath'?'▼ Water bath':id==='water'?'▼ Water':id==='coat'?'▼ Lab coat':id==='gloves'?'▼ Gloves':id==='goggles'?'▼ Goggles':'▼ here');let o=id==='work'?work:id.startsWith('s')&&id.length===2?rackTubes[id[1]]:clickable.find(c=>c.userData.id===id);if(!o){arrow.visible=false;return}const b=box(o);arrow.position.set((b.min.x+b.max.x)/2,b.max.y+.03,(b.min.z+b.max.z)/2);arrow.userData.y=arrow.position.y;arrow.visible=true;C.updateMatrixWorld();const fr=new THREE.Frustum().setFromProjectionMatrix(new THREE.Matrix4().multiplyMatrices(C.projectionMatrix,C.matrixWorldInverse));if(!fr.containsPoint(arrow.position)||innerWidth<innerHeight){const fy=yaw,fp=pitch,dx=arrow.position.x-P0.x,dz=arrow.position.z-P0.z,dy=arrow.position.y-.05-P0.y;const ty=Math.atan2(-dx,-dz),tp=Math.atan2(-dy,Math.hypot(dx,dz));const goB=Math.abs(ty-fy)>.05||Math.abs(tp-fp)>.05;if(goB)tween(700,t=>{yaw=fy+(ty-fy)*ease(t);pitch=fp+(tp-fp)*ease(t);frame()})}};
+let work=null;
+const ui=()=>{['coat','gog','glo'].forEach(k=>$('c-'+(k==='coat'?'coat':k)).classList.toggle('ok',!!st[k]));$('c-res').textContent=nres()+' / 30 results';$('c-res').classList.toggle('ok',nres()>=30);
+ const acts=$('acts');let html='';$('why').textContent='';
+ if(!st.coat){$('step').innerHTML='Safety first. Tap the <b>lab coat</b> hanging on the wall to put it on.';html=`<button class="go" data-a="coat">Put on lab coat</button>`;pointAt('coat')}
+ else if(!st.glo){$('step').innerHTML='Tap the <b>glove box</b> to put on nitrile gloves.';html=`<button class="go" data-a="gloves">Put on gloves</button>`;pointAt('gloves')}
+ else if(!st.gog){$('step').innerHTML='Tap the <b>safety goggles</b> on the bench to put them on.';html=`<button class="go" data-a="goggles">Put on goggles</button>`;pointAt('goggles')}
+ else if(!st.test){$('step').innerHTML='Choose a <b>test</b> to run. You have six mystery samples, A to F.';html=Object.entries(TESTS).map(([k,t])=>`<button data-t="${k}">${t.short}</button>`).join('');arrow.visible=false}
+ else if(!st.sample){const t=TESTS[st.test];$('step').innerHTML=`<b>${t.name} test.</b> Tap a <b>sample tube</b> in the rack, or pick one here.`;html=SAMPLES.map(s=>`<button data-s="${s}"${st.res[st.test+s]?' style="opacity:.6"':''}>${s}${st.res[st.test+s]?' ✓':''}</button>`).join('')+`<button data-a="back">Change test</button>`;pointAt('sA')}
+ else{const t=TESTS[st.test],sp=t.steps[st.step];if(sp){$('step').innerHTML=`Sample ${st.sample} · step ${st.step+1} of ${t.steps.length}. ${sp[2]}`;const lbl=sp[0]==='heat'?'Use water bath':sp[0]==='shake'?'Shake tube':sp[1]==='water'?'Pour into water':'Add '+REAG[sp[1]][0];html=`<button class="go" data-a="do">${lbl}</button>`;pointAt(sp[1])}
+  else{const r=st.res[st.test+st.sample];$('step').innerHTML=`Result for <b>${st.sample}</b>: <span class="sw" style="background:#${r[1].toString(16).padStart(6,'0')}"></span><b>${r[0]}</b>`;$('why').textContent=t.why;html=`<button class="go" data-a="next">Next sample</button><button data-a="back">Different test</button>`;arrow.visible=false}}
+ acts.innerHTML=html;$('step').innerHTML=word($('step').innerHTML)};
+// ---------- actions ----------
+const act=async(id)=>{if(st.busy)return;st.busy=1;try{
+ if(id==='coat'){if(!st.coat){await moveTo(coatG,C.position.clone().add(new THREE.Vector3(0,-.6,0)),800,.05);coatG.visible=false;coatTag.visible=false;st.coat=1;toast('Lab coat on and buttoned up')}}
+ else if(id==='goggles'){if(!st.glo){toast('Gloves before goggles!')}else if(!st.gog){await moveTo(gogG,C.position.clone().add(new THREE.Vector3(0,-.05,-.1)),700,.05);gogG.visible=false;gogTag.visible=false;$('vig').classList.add('on');st.gog=1;toast('Goggles on. You are ready!');goHome()}}
+ else if(id==='gloves'){if(!st.coat){toast('Lab coat first!')}else if(!st.glo){st.glo=1;[RH,LH].forEach(h=>{h.visible=true;const to=h.position.clone();h.position.y-=.3;moveTo(h,to,700,0)});toast('Gloves on')}}
+ else if(id.length===2&&id[0]==='s'&&st.test&&!st.sample){const s=id[1];st.sample=s;st.step=0;await reach(rackTubes[s]);work=makeTube(...BASE[s]);work.position.copy(rackTubes[s].position);S.add(reg(work,'work'));await moveTo(work,WORK,700,.12)}
+ else if(st.test&&st.sample){const sp=TESTS[st.test].steps[st.step];if(!sp||id!==sp[1]){if(sp)toast('Not that one. Look for the yellow arrow.');return}
+  const L=work.userData.liq,lm=work.userData.liqMesh;
+  if(sp[0]==='add'&&sp[1]!=='water'){await reach(bottles[sp[1]]);const b=bottles[sp[1]];const home=b.position.clone();const bc=box(b).getCenter(new THREE.Vector3());await moveTo(b,home.clone().add(new THREE.Vector3(WORK.x-bc.x-.015,.1,WORK.z-bc.z-.01)),500,.05);
+   await tween(400,t=>{lm.scale.y=1+t*.5;lm.position.y=.0175*(1+t*.5)});lm.scale.y=1.5;
+   if(sp[1]==='benedict')await colorTo(L,BLUE,600,.8);
+   if(sp[1]==='biuret'||sp[1]==='iodine'){const r=TESTS[st.test].res(st.sample);await colorTo(L,r[1],1200,.85)}
+   if(sp[1]==='bicarb'){const bub=[];for(let i=0;i<14;i++){const m=new THREE.Mesh(new THREE.SphereGeometry(.0016,8,6),glassM);m.position.set(WORK.x+(rnd()-.5)*.01,WORK.y+.01,WORK.z+(rnd()-.5)*.01);S.add(m);bub.push(m)}await tween(1600,t=>bub.forEach((m,i)=>{m.position.y=WORK.y+.01+((t*1.6+i/14)%1)*.045}));bub.forEach(m=>S.remove(m))}
+   moveTo(b,home,500,.05)}
+  else if(sp[0]==='heat'){await reach(bath);await moveTo(work,bathTop.clone().add(new THREE.Vector3(0,-.05,0)),800,.12);$('bar').style.display='block';const last=TESTS[st.test].steps.length-1===st.step;const r=TESTS[st.test].res(st.sample);const a=L.color.clone();
+   await tween(3000,t=>{$('bar').firstChild.style.width=(t*100)+'%';$('step').innerHTML=`Heating… <b>${Math.ceil(5-t*5)} min</b> left at 80 °C`;if(last){L.color.lerpColors(a,new THREE.Color(r[1]),Math.min(1,t*1.3));if(r[1]===BRICK)L.opacity=.8+.15*t}});$('bar').style.display='none';await moveTo(work,WORK,800,.12)}
+  else if(sp[0]==='shake'){await reach(work);await tween(1000,t=>{work.rotation.z=Math.sin(t*40)*.35*(1-t)});work.rotation.z=0}
+  else if(sp[1]==='water'){await reach(wg);const r=TESTS[st.test].res(st.sample);await colorTo(L,r[1],1200,st.sample==='E'?.95:.35)}
+  st.step++;if(st.step>=TESTS[st.test].steps.length){const r=TESTS[st.test].res(st.sample);st.res[st.test+st.sample]=r;toast(`${st.sample}: ${r[0]}`)}}
+ }finally{st.busy=0;ui()}};
+const clearWork=async()=>{if(work){const w=work;work=null;const i=clickable.indexOf(w);if(i>-1)clickable.splice(i,1);await tween(300,t=>w.scale.setScalar(1-t));S.remove(w)}};
+$('acts').addEventListener('click',async e=>{const b=e.target.closest('button');if(!b||st.busy)return;
+ if(b.dataset.t){st.test=b.dataset.t;st.sample=null;ui()}
+ else if(b.dataset.s)act('s'+b.dataset.s);
+ else if(b.dataset.a==='back'){st.busy=1;await clearWork();st.busy=0;st.test=null;st.sample=null;ui()}
+ else if(b.dataset.a==='next'){st.busy=1;await clearWork();st.busy=0;st.sample=null;ui()}
+ else if(b.dataset.a==='do'){const sp=TESTS[st.test].steps[st.step];act(sp[1])}
+ else act(b.dataset.a)});
+// raycast taps
+const ray=new THREE.Raycaster(),mv=new THREE.Vector2();
+let down=null;R.domElement.addEventListener('pointerdown',e=>{down={x:e.clientX,y:e.clientY,yaw,pitch,drag:false};R.domElement.setPointerCapture?.(e.pointerId)});
+R.domElement.addEventListener('pointermove',e=>{if(!down)return;const dx=e.clientX-down.x,dy=e.clientY-down.y;if(Math.hypot(dx,dy)>8)down.drag=true;if(down.drag){yaw=down.yaw+dx/innerWidth*2.2;pitch=down.pitch-dy/innerHeight*1.6;frame()}});
+R.domElement.addEventListener('pointerup',e=>{const d=down;down=null;if(!d||d.drag)return;mv.set(e.clientX/innerWidth*2-1,-(e.clientY/innerHeight)*2+1);ray.setFromCamera(mv,C);const hit=ray.intersectObjects(clickable,true)[0];if(!hit)return;let o=hit.object;while(o&&!o.userData.id)o=o.parent;if(!o)return;const id=o.userData.id;
+ if(id.length===2&&id[0]==='s'&&!st.test){toast('Choose a test first');return}
+ if(id==='work'&&!(st.test&&TESTS[st.test].steps[st.step]?.[1]==='work'))return;
+ act(id)});
+// results + identify
+const hex=c=>'#'+c.toString(16).padStart(6,'0');
+const drawRes=()=>{const ks=Object.keys(TESTS);$('rt').innerHTML='<tr><th>Sample</th>'+ks.map(k=>`<th>${TESTS[k].short}</th>`).join('')+'</tr>'+SAMPLES.map(s=>`<tr><th>${s}</th>`+ks.map(k=>{const r=st.res[k+s];return `<td>${r?`<span class="sw" style="background:${hex(r[1])}"></span>${r[0]}`:'<span style="color:#64748b">–</span>'}</td>`}).join('')+'</tr>').join('')};
+const goHome=()=>{const fy=yaw,fp=pitch;const ty=0,tp=Math.atan2(P0.y-TOP,P0.z+.02);tween(600,t=>{yaw=fy+(ty-fy)*ease(t);pitch=fp+(tp-fp)*ease(t);frame()})};$('b-view').onclick=goHome;$('b-cam').onclick=()=>{const ks=Object.keys(VIEWS);view=ks[(ks.indexOf(view)+1)%ks.length];$('b-cam').textContent='View: '+view;frame();goHome()};
+$('b-res').onclick=()=>{drawRes();$('ov-res').hidden=false};
+$('b-id').onclick=()=>{$('idl').innerHTML=SAMPLES.map(s=>`<div class="idrow"><b>Sample ${s}</b><select id="id-${s}"><option value="">Choose…</option>${Object.entries(NAMES).map(([k,v])=>`<option value="${k}">${v}</option>`).join('')}</select></div>`).join('');$('idmsg').textContent='';$('exam').innerHTML='';$('ov-id').hidden=false};
+document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>b.closest('.ov').hidden=true);
+const QS=[["Why must a water sample be tested as well?",["It acts as a negative control to show the reagents alone give no colour change","It makes the reagents work faster","It dilutes the samples"],0],
+ ["In the non-reducing sugar test, why is sodium hydrogencarbonate added?",["To neutralise the acid, because Benedict’s reagent only works in alkaline conditions","To hydrolyse the sucrose","To make the precipitate red"],0],
+ ["How could you make the Benedict’s test semi-quantitative?",["Filter, dry and weigh the precipitate, or use a colorimeter, keeping volumes and heating time the same","Add more Benedict’s until it turns red","Heat it for longer each time"],0]];
+$('b-check').onclick=()=>{let ok=0;SAMPLES.forEach(s=>{const el=$('id-'+s);const right=el.value===ANSWER[s];if(right)ok++;el.style.borderColor=el.value?(right?'#16a34a':'#dc2626'):'#2b4a6b'});
+ $('idmsg').textContent=ok===6?'6 / 6! Every sample identified. Now try the exam questions.':`${ok} / 6 correct. Red ones need another look at your results table.`;
+ if(ok===6)$('exam').innerHTML='<h2 style="margin-top:14px">Exam questions</h2>'+QS.map(([q,o,a],i)=>`<div class="q" data-q="${i}"><p>${i+1}. ${q}</p>${o.map((x,j)=>`<button data-j="${j}">${x}</button>`).join('')}</div>`).join('')};
+$('exam').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const q=b.closest('.q');const i=+q.dataset.q;q.querySelectorAll('button').forEach((x,j)=>{x.disabled=true;if(j===QS[i][2])x.classList.add('right')});if(+b.dataset.j!==QS[i][2])b.classList.add('wrong')});
+$('b-reset').onclick=async()=>{await clearWork();st={coat:0,gog:0,glo:0,res:{},test:null,sample:null,step:0,busy:0};gogG.visible=true;gogTag.visible=true;coatG.visible=true;coatTag.visible=true;place(coatG,2.099,TOP-.34,-.55,0);place(gogG,-.184,TOP,.252,.25);$('vig').classList.remove('on');RH.visible=LH.visible=false;ui()};
+// restore saved progress
+if(st.coat){coatG.visible=false;coatTag.visible=false}if(st.gog){gogG.visible=false;gogTag.visible=false;$('vig').classList.add('on')}if(st.glo){RH.visible=LH.visible=true}
+ui();$('load').hidden=true;window.READY=1;setTimeout(()=>toast(TOUCH?'Drag to look around the lab':'Click and drag to look around the lab'),700);
+// ---------- loop ----------
+(function f(now){requestAnimationFrame(f);now=performance.now();for(let i=tw.length-1;i>=0;i--){const w=tw[i];const t=Math.min(1,(now-w.t0)/w.dur);w.fn(t);if(t>=1){tw.splice(i,1);w.r()}}
+ if(arrow.visible)arrow.position.y=arrow.userData.y+Math.abs(Math.sin(now/300))*.012;R.render(S,C)})();
+document.querySelectorAll('.minb').forEach(b=>{const el=$(b.dataset.min);const set=m=>{el.classList.toggle('min',m);b.textContent=m?'+':'–';b.setAttribute('aria-label',m?'Show':'Minimise');try{localStorage.setItem('min-'+b.dataset.min,m?'1':'')}catch(e){}};try{if(localStorage.getItem('min-'+b.dataset.min))set(true)}catch(e){}b.onclick=()=>set(!el.classList.contains('min'))});
+window.LAB={look:(y,p)=>{yaw=y;pitch=p;frame()},act,st:()=>st,ui,bt:()=>bathTop.toArray(),bb:()=>box(bath).min.toArray().concat(box(bath).max.toArray())};
+</script>
