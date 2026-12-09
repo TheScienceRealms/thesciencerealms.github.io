@@ -48,7 +48,7 @@ input[type=color]{width:44px;height:32px;border:0;background:none;padding:0;curs
 <div id="toast"></div><div id="drop">Drop your .glb model to add it</div>
 <aside id="side">
 <h1>Lab Studio</h1><p class="s">Design the bench, then copy your layout code.</p>
-<h2>Practical</h2><select id="prac"><option value="food">1 · Biochemical tests</option><option disabled>More practicals added as they’re built</option></select>
+<h2>Practical</h2><select id="prac"><option value="food">1 · Biochemical tests</option><option value="heart">10 · Heart dissection</option><option disabled>More practicals added as they’re built</option></select>
 <h2>Selected item</h2>
 <div id="sel"><p class="s" id="selname">Nothing picked. Tap a piece of equipment.</p>
 <div id="selctl" hidden><div class="row" style="margin-top:8px"><button data-r="-1">⟲ Rotate</button><button data-r="1">⟳ Rotate</button><button data-y="1">▲ Up</button><button data-y="-1">▼ Down</button></div>
@@ -136,6 +136,7 @@ const LIB={
   const tp=mk(512,256,(x,w,h)=>{x.fillStyle='#f8fafc';x.fillRect(0,0,w,h);x.fillStyle='#1e293b';x.beginPath();x.ellipse(w/2,h/2,w*.29,h*.22,0,0,7);x.fill()});
   const pl=M(0xf8fafc,{roughness:.55});const bm=new THREE.Mesh(new THREE.BoxGeometry(.2,.075,.105),[pl,pl,new THREE.MeshStandardMaterial({map:tp}),pl,new THREE.MeshStandardMaterial({map:fr}),pl]);bm.position.y=.0375;bm.castShadow=true;g.add(bm);
   const tu=glove.clone(true);fitMax(tu,.11);tu.scale.z*=.35;tu.traverse(o=>{if(o.isMesh){o.material=o.material.clone();o.material.side=THREE.DoubleSide}});const tw=new THREE.Group();tw.add(tu);tu.position.y=.04;tw.position.set(0,.071,-.005);tw.rotation.set(1.25,0,.08);g.add(tw);return g},
+ dboard:()=>{const g=new THREE.Group();const b=new THREE.Mesh(new THREE.BoxGeometry(.3,.012,.2),M(0xf4f6f8,{roughness:.7}));b.position.y=.006;b.castShadow=b.receiveShadow=true;g.add(b);return g},
  beaker:()=>{const g=new THREE.Group();const b=new THREE.Mesh(new THREE.CylinderGeometry(.035,.032,.09,32,1,true),glassM());b.position.y=.045;g.add(b);const w=new THREE.Mesh(new THREE.CylinderGeometry(.031,.031,.05,32),new THREE.MeshStandardMaterial({color:0xbfe3ff,transparent:true,opacity:.35}));w.position.y=.025;g.add(w);return g},
  tile:()=>{const g=new THREE.Group();const t=new THREE.Mesh(new THREE.BoxGeometry(.16,.012,.11),M(0xffffff,{roughness:.3}));t.position.y=.006;t.castShadow=true;g.add(t);for(let i=0;i<6;i++){const w=new THREE.Mesh(new THREE.CircleGeometry(.012,24),M(0xe5e7eb));w.rotation.x=-Math.PI/2;w.position.set(-.05+(i%3)*.05,.0125,-.025+Math.floor(i/3)*.05);g.add(w)}return g}};
 const XLIB={
@@ -143,19 +144,21 @@ const XLIB={
  'Decor & models':[['anatomical-human-heart','Anatomical heart model',.24],['salt-crystal-lattice-model','Salt crystal lattice',.1],['dna-double-helix-model','DNA double helix',.29],['glucose-molecule-model','Glucose molecule',.22],['hanging-classroom-skeleton','Full skeleton',1.63,{x:2.4,z:.6,lift:0}]],
  'Trays & boards':[['s-plastic-tray','Plastic sorting tray',.35],['s-metal-tray','Metal dissection tray',.36],['s-board','Cutting board',.3]],
  'Hearts & organs':[['s-cow-heart','Real dissected cow heart',.17],['s-sheep-heart','Sheep heart',.13],['m-heart-cross-section-model','Heart cross-section model',.2],['small-intestine-villi-model','Ileum villi block',.3],['human-intestines-model','Intestines model',.3]],
- 'Dissection tools':[['m-surgical-scalpel','Scalpel',.14],['m-medical-tweezers','Forceps',.12],['m-surgical-scissors','Scissors',.14],['m-magnifying-glass','Hand lens',.15]],
+ 'Dissection tools':[['m-surgical-scalpel','Scalpel',.14,{flat:1}],['m-medical-tweezers','Forceps',.12,{flat:1}],['m-surgical-scissors','Scissors',.14,{flat:1}],['m-magnifying-glass','Hand lens',.15,{flat:1}]],
  'Glassware':[['s-beaker','Glass beaker',.12],['v-beaker-set','Beaker set',.18],['m-glass-graduated-cylinder','Measuring cylinder',.2],['m-conical-centrifuge-tube','Centrifuge tube',.11],['s-utube','U-tube',.2],['v-test-tube-rack','Test tube rack (blue)',.21],['m-laboratory-pipette','Pipette',.15],['m-plastic-medical-syringe','Syringe',.12]],
  'Equipment':[['v-microscope','Microscope',.32],['v-bunsen-burner','Bunsen burner & tripod',.3],['v-retort-stand','Retort stand',.5],['m-benchtop-lab-centrifuge','Centrifuge',.28],['m-digital-lab-scale','Digital balance',.16],['m-glass-lab-thermometer','Thermometer',.2],['m-stopwatch','Stopwatch',.07],['m-porcelain-mortar-and-pestle','Mortar & pestle',.12],['m-laboratory-spatula','Spatula',.15]],
  'Specimens & fieldwork':[['s-potato','Potato',.11],['s-onion','Red onion',.09],['s-beetroot','Beetroot',.09],['s-daisy','Daisy',.25],['s-jar','Bug pot (jar)',.12],['s-net','Sweep net',.9]]};
 const XBY={};Object.values(XLIB).flat().forEach(([f,n,z,sp])=>XBY['x:'+f]=[f,n,z,sp]);
-const makeX=async k=>{const [f,n,z]=XBY[k];const base=await loadX(f);const c=base.clone(true);fitMax(c,z);return centre(c)};
-const LIBNAMES={bottle:'Dropper bottle',bath:'Water bath',wash:'Wash bottle',goggles:'Safety goggles',stand:'Test tube stand',rack:'Test tube rack',glovebox:'Glove box',beaker:'Beaker of water',tile:'Spotting tile'};
+const makeX=async k=>{const [f,n,z,sp]=XBY[k];const base=await loadX(f);const c=base.clone(true);if(sp&&sp.flat){const q=size(c);if(q.x<=q.y&&q.x<=q.z)c.rotation.z=Math.PI/2;else if(q.z<=q.y&&q.z<=q.x)c.rotation.x=Math.PI/2;c.updateMatrixWorld(true)}fitMax(c,z);return centre(c)};
+const LIBNAMES={dboard:'Dissection board',bottle:'Dropper bottle',bath:'Water bath',wash:'Wash bottle',goggles:'Safety goggles',stand:'Test tube stand',rack:'Test tube rack',glovebox:'Glove box',beaker:'Beaker of water',tile:'Spotting tile'};
 $('lib').innerHTML='<optgroup label="Basics">'+Object.entries(LIBNAMES).map(([k,v])=>`<option value="${k}">${v}</option>`).join('')+'</optgroup>'+Object.entries(XLIB).map(([g,a])=>`<optgroup label="${g}">`+a.map(([f,n])=>`<option value="x:${f}">${n}</option>`).join('')+'</optgroup>').join('');
-const PRACS={food:[['glovebox','Glove box',-.36,.17,.12],['goggles','Safety goggles',-.2,.2,.25],['rack','Sample rack (A–F)',-.24,-.04,0],
+const PRACS={heart:[['glovebox','Glove box',.038,-.161,.12,{lift:.43}],['goggles','Safety goggles',-.22,0,.25],['x:s-metal-tray','Metal dissection tray',0,.1,0,{s:1.167}],['dboard','Dissection board',0,.1,0,{lift:.006}],['x:s-sheep-heart','Sheep heart (to dissect)',0,.11,0,{lift:.018,s:1.46}],['x:m-surgical-scalpel','Scalpel',.27,.02,1.75],['x:m-medical-tweezers','Forceps',.29,.1,1.6],['x:m-surgical-scissors','Scissors',.27,.2,1.4,{s:.93}],['x:m-magnifying-glass','Hand lens',-.28,.18,.5,{s:.93}],['x:s-cow-heart','Real cow heart (shown at the end)',-.5,.1,0,{s:1.18}]],
+food:[['glovebox','Glove box',-.36,.17,.12],['goggles','Safety goggles',-.2,.2,.25],['rack','Sample rack (A–F)',-.24,-.04,0],
  ...["Benedict’s","Biuret","Iodine","Ethanol","Dilute HCl","NaHCO₃"].map((n,i)=>['bottle',n+' bottle',-.17+i*.07,-.22,0]),['bath','Water bath',.36,-.1,-.2],['wash','Water (wash bottle)',.24,.16,0],['stand','Test tube stand',.06,.14,0]]};
 const items=[];let sel=null;let nAdd=0;
 const addItem=(kind,name,x,z,ry,id,extra)=>{const g=LIB[kind]?LIB[kind]():extra;g.position.set(x,TOP,z);g.rotation.y=ry;g.userData={id,kind,name,home:{x,z,ry,y:TOP,s:1},color:null,lift:0};S.add(g);items.push(g);return g};
-const loadPrac=p=>{items.splice(0).forEach(o=>S.remove(o));sel=null;showSel();PRACS[p].forEach(([k,n,x,z,ry],i)=>addItem(k,n,x,z,ry,p+'-'+i))};
+const loadPrac=async p=>{items.splice(0).forEach(o=>S.remove(o));sel=null;showSel();for(const [i,[k,n,x,z,ry,o]] of PRACS[p].entries()){let g;try{g=k.startsWith('x:')?addItem(k,n,x,z,ry,p+'-'+i,await makeX(k)):addItem(k,n,x,z,ry,p+'-'+i)}catch(e){continue}
+ if(o&&o.s){g.scale.setScalar(o.s);g.userData.home.s=o.s}if(o&&o.lift){g.userData.lift=o.lift;g.position.y=TOP+o.lift;g.userData.home.lift=o.lift}}};
 // ---------- camera ----------
 const OC=new OrbitControls(C,R.domElement);OC.target.set(0,TOP+.05,0);C.position.set(0,TOP+.85,1.15);OC.minDistance=.3;OC.maxDistance=4;OC.maxPolarAngle=Math.PI*.49;OC.enableDamping=true;OC.update();
 const size2=()=>{const narrow=innerWidth<700;const w=innerWidth,h=innerHeight;R.setSize(w,h);C.aspect=w/h;C.fov=narrow?70:50;C.updateProjectionMatrix();C.setViewOffset(w,h,narrow?0:160,narrow?h*.2:0,w,h)};size2();addEventListener('resize',size2);
@@ -165,7 +168,6 @@ const ray=new THREE.Raycaster(),mv=new THREE.Vector2(),plane=new THREE.Plane(new
 const pick=e=>{const r=R.domElement.getBoundingClientRect();mv.set((e.clientX-r.left)/r.width*2-1,-((e.clientY-r.top)/r.height)*2+1);ray.setFromCamera(mv,C);const h=ray.intersectObjects(items,true)[0];if(!h)return null;let o=h.object;while(o&&!items.includes(o))o=o.parent;return o};
 const setLift=v=>{if(!sel)return;sel.userData.lift=Math.round(v*1000)/1000;sel.position.y=TOP+sel.userData.lift;$('hgt').value=sel.userData.lift*100;$('hval').textContent=(sel.userData.lift*100).toFixed(1)+' cm';outline.setFromObject(sel);save()};
 const showSel=()=>{$('selctl').hidden=!sel;$('selname').textContent=sel?sel.userData.name:'Nothing picked. Tap a piece of equipment.';outline.visible=!!sel;if(sel){outline.setFromObject(sel);$('selcol').value=sel.userData.color||'#ffffff';$('hgt').value=(sel.userData.lift||0)*100;$('hval').textContent=((sel.userData.lift||0)*100).toFixed(1)+' cm'}};
-loadPrac('food');
 let drag=null;
 R.domElement.addEventListener('pointerdown',e=>{const o=pick(e);if(o){sel=o;showSel();OC.enabled=false;ray.ray.intersectPlane(plane,hitP);drag={o,off:o.position.clone().sub(hitP)};R.domElement.setPointerCapture?.(e.pointerId)}});
 R.domElement.addEventListener('pointermove',e=>{if(!drag)return;const r=R.domElement.getBoundingClientRect();mv.set((e.clientX-r.left)/r.width*2-1,-((e.clientY-r.top)/r.height)*2+1);ray.setFromCamera(mv,C);if(ray.ray.intersectPlane(plane,hitP)){const p=hitP.add(drag.off);drag.o.position.x=Math.max(-2.6,Math.min(2.6,p.x));drag.o.position.z=Math.max(-.55,Math.min(1.6,p.z));outline.setFromObject(drag.o)}});
@@ -176,7 +178,7 @@ document.querySelector('#selctl').addEventListener('click',e=>{const b=e.target.
 const tint=(o,hex)=>o.traverse(m=>{if(!m.isMesh)return;const mats=Array.isArray(m.material)?m.material:[m.material];m.material=mats.map(x=>{const c=x.userData.orig?x:x.clone();if(!c.userData.orig)c.userData.orig=x.color.getHex();c.color.setHex(hex==null?c.userData.orig:new THREE.Color(hex).getHex());return c});if(m.material.length===1)m.material=m.material[0]});
 $('selcol').oninput=e=>{if(!sel)return;sel.userData.color=e.target.value;tint(sel,e.target.value);save()};
 $('b-hide').onclick=()=>{if(!sel)return;sel.visible=false;sel.userData.hidden=1;sel=null;showSel();save();toast('Hidden. Reset everything to bring it back.')};
-$('b-selreset').onclick=()=>{if(!sel)return;const h=sel.userData.home;sel.position.set(h.x,TOP,h.z);sel.rotation.y=h.ry;sel.scale.setScalar(1);sel.userData.lift=0;sel.userData.color=null;tint(sel,null);outline.setFromObject(sel);save()};
+$('b-selreset').onclick=()=>{if(!sel)return;const h=sel.userData.home;sel.position.set(h.x,TOP+(h.lift||0),h.z);sel.rotation.y=h.ry;sel.scale.setScalar(h.s||1);sel.userData.lift=h.lift||0;sel.userData.color=null;tint(sel,null);outline.setFromObject(sel);save()};
 // ---------- room colour controls ----------
 $('presets').innerHTML=Object.keys(PRESETS).map(k=>`<span class="chip" data-p="${k}">${k}</span>`).join('');
 const roomUI=()=>{$('roomcols').innerHTML=Object.entries(LABELS).map(([k,v])=>`<div class="sw"><span>${v}</span><input type="color" data-c="${k}" value="${room[k]}"></div>`).join('')};roomUI();
@@ -192,14 +194,16 @@ addEventListener('drop',e=>{e.preventDefault();$('drop').style.display='none';ad
 // ---------- layout code ----------
 const r3=v=>Math.round(v*1000)/1000;
 const layout=()=>({v:1,prac:$('prac').value,room,items:items.map(o=>({id:o.userData.id,k:o.userData.kind,n:o.userData.name,x:r3(o.position.x),z:r3(o.position.z),y:r3(o.userData.lift),ry:r3(o.rotation.y),s:r3(o.scale.x),c:o.userData.color||undefined,h:o.userData.hidden||undefined,f:o.userData.file||undefined}))});
-const save=()=>{try{localStorage.setItem('labStudio',JSON.stringify(layout()))}catch(e){}};
+const save=()=>{try{localStorage.setItem('labStudio:'+$('prac').value,JSON.stringify(layout()))}catch(e){}};
 const apply=async L2=>{if(!L2||!L2.items)return false;room={...room,...L2.room};drawRoom();roomUI();
  L2.items.forEach(it=>{const m=/-(\d+)$/.exec(it.id||'');if(m&&/^(add|file)/.test(it.id))nAdd=Math.max(nAdd,+m[1]+1)});
  for(const it of L2.items){let o=items.find(x=>x.userData.id===it.id);if(!o&&LIB[it.k])o=addItem(it.k,it.n,it.x,it.z,it.ry,it.id);if(!o&&XBY[it.k]){try{o=addItem(it.k,it.n,it.x,it.z,it.ry,it.id,await makeX(it.k))}catch(e){}}if(!o)continue;o.position.set(it.x,TOP+(it.y||0),it.z);o.userData.lift=it.y||0;o.rotation.y=it.ry;o.scale.setScalar(it.s||1);if(it.c){o.userData.color=it.c;tint(o,it.c)}if(it.h){o.visible=false;o.userData.hidden=1}}return true};
 $('b-save').onclick=()=>{const code=JSON.stringify(layout());$('code').value=code;$('code').select();try{navigator.clipboard.writeText(code).then(()=>toast('Copied! Paste it to Claude.'),()=>toast('Code ready: select it and copy'))}catch(e){toast('Code ready: select it and copy')}const files=items.filter(o=>o.userData.file).length;if(files)setTimeout(()=>toast('Send your .glb files to Claude too'),2200)};
 $('b-load').onclick=async()=>{try{if(await apply(JSON.parse($('paste').value)))toast('Layout loaded');else toast('That code did not look right')}catch(e){toast('That code did not look right')}};
-$('b-resetall').onclick=()=>{room={...PRESETS['Warm lab']};drawRoom();roomUI();loadPrac($('prac').value);try{localStorage.removeItem('labStudio')}catch(e){}toast('Back to the original layout')};
-try{const s=JSON.parse(localStorage.getItem('labStudio')||'null');if(s)apply(s)}catch(e){}
+$('b-resetall').onclick=async()=>{room={...PRESETS['Warm lab']};drawRoom();roomUI();await loadPrac($('prac').value);try{localStorage.removeItem('labStudio:'+$('prac').value);localStorage.removeItem('labStudio')}catch(e){}toast('Back to the original layout')};
+const openPrac=async p=>{$('lp').textContent='';await loadPrac(p);let s=null;try{s=JSON.parse(localStorage.getItem('labStudio:'+p)||(p==='food'?localStorage.getItem('labStudio'):'null')||'null')}catch(e){}if(s&&s.prac===p)await apply(s)};
+$('prac').onchange=async e=>{toast('Loading practical…');await openPrac(e.target.value);toast('Ready')};
+await openPrac('food');
 $('load').hidden=true;window.READY=1;window.STUDIO={layout,items,pick,C,OC};
 (function f(){requestAnimationFrame(f);OC.update();R.render(S,C)})();
 </script>
