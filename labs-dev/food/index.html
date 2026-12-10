@@ -282,6 +282,8 @@ document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>b.closest('.o
 const QS=[["Why must a water sample be tested as well?",["It acts as a negative control to show the reagents alone give no colour change","It makes the reagents work faster","It dilutes the samples"],0],
  ["In the non-reducing sugar test, why is sodium hydrogencarbonate added?",["To neutralise the acid, because Benedict’s reagent only works in alkaline conditions","To hydrolyse the sucrose","To make the precipitate red"],0],
  ["How could you make the Benedict’s test semi-quantitative?",["Filter, dry and weigh the precipitate, or use a colorimeter, keeping volumes and heating time the same","Add more Benedict’s until it turns red","Heat it for longer each time"],0]];
+QS.forEach(q=>{const right=q[1][q[2]],o=[...q[1]];for(let i=o.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[o[i],o[j]]=[o[j],o[i]]}q[1]=o;q[2]=o.indexOf(right)});// shuffle answer order each visit
+
 $('b-check').onclick=()=>{let ok=0;SAMPLES.forEach(s=>{const el=$('id-'+s);const right=el.value===ANSWER[s];if(right)ok++;el.style.borderColor=el.value?(right?'#16a34a':'#dc2626'):'#2b4a6b'});
  $('idmsg').textContent=ok===6?'6 / 6! Every sample identified. Now try the exam questions.':`${ok} / 6 correct. Red ones need another look at your results table.`;
  if(ok===6)$('exam').innerHTML='<h2 style="margin-top:14px">Exam questions</h2>'+QS.map(([q,o,a],i)=>`<div class="q" data-q="${i}"><p>${i+1}. ${q}</p>${o.map((x,j)=>`<button data-j="${j}">${x}</button>`).join('')}</div>`).join('')};

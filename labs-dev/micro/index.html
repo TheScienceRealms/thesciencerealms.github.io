@@ -108,6 +108,7 @@ const QS=[["Why is iodine solution added to the onion epidermis?",["To stain the
  ["Why must the eyepiece graticule be calibrated again for each objective lens?",["The graticule stays the same size, but each objective magnifies the specimen by a different amount, so 1 eyepiece unit is worth a different length","The graticule moves when you change lens","The stage micrometer only works at one magnification"],0],
  ["A drawing of a cell is 40 mm long. The real cell is 160 µm long. What is the magnification of the drawing?",["×250","×4","×2500"],0],
  ["Why should you start with the lowest-power objective?",["It has the largest field of view, so the specimen is easiest to find and focus, and it is far from the slide","It gives the highest resolution","It uses less light"],0]];
+QS.forEach(q=>{const right=q[1][q[2]],o=[...q[1]];for(let i=o.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[o[i],o[j]]=[o[j],o[i]]}q[1]=o;q[2]=o.indexOf(right)});// shuffle answer order each visit
 // ---------- state ----------
 let st={coat:0,gog:0,glo:0,phase:'safety',p:0,m:0,done:{},busy:0};
 const saved=window.claude?.hot?.data;if(saved&&saved.phase)Object.assign(st,saved,{busy:0});

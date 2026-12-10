@@ -109,6 +109,7 @@ const QS=[["Why is the wall of the left ventricle thicker than the right?",["It 
  ["What do the semilunar valves do?",["Stop blood flowing back from the arteries into the ventricles","Stop blood flowing from the ventricles into the atria","Let blood flow from the atria to the ventricles"],0],
  ["Which vessel carries oxygenated blood from the lungs to the heart?",["Pulmonary vein","Pulmonary artery","Vena cava"],0],
  ["Give one safety or hygiene step for a heart dissection.",["Cut away from yourself on a board, and wash your hands after handling the heart","Use a blunt scalpel so it cannot slip","Rinse the heart in the sink with your bare hands"],0]];
+QS.forEach(q=>{const right=q[1][q[2]],o=[...q[1]];for(let i=o.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[o[i],o[j]]=[o[j],o[i]]}q[1]=o;q[2]=o.indexOf(right)});// shuffle answer order each visit
 // ---------- state ----------
 let st={coat:0,gog:0,glo:0,phase:'safety',i:0,found:{},busy:0};
 const saved=window.claude?.hot?.data;if(saved&&saved.phase)Object.assign(st,saved,{busy:0});
@@ -197,7 +198,7 @@ RH.position.copy(HOME_R);RH.rotation.set(.45,.35,.15);LH.position.copy(HOME_L);L
 // hint arrow
 let arrow=tag('▼ here',0,0,0,'#ffd60a',1.1);arrow.visible=false;const setArrow=t=>{if(arrow.userData.t===t)return;const v=arrow.visible;S.remove(arrow);arrow=tag(t,0,0,0,'#ffd60a',1.1);arrow.userData.t=t;arrow.visible=v};
 // ---------- camera framing ----------
-let yaw=0,pitch=0;const P0=new THREE.Vector3();const VIEWS={Close:[.36,.42,55],Standing:[.5,.78,58],Wide:[.78,1.2,60]};let view='Close';const frame=()=>{const narrow=innerWidth<700,port=innerWidth<innerHeight,V=VIEWS[view];C.aspect=innerWidth/innerHeight;C.fov=narrow?(port?76:62):V[2];P0.set(0,TOP+(port?V[0]+.1:V[0]),port?V[1]+.05:V[1]);C.position.copy(P0);pitch=Math.max(.15,Math.min(1.25,pitch));yaw=Math.max(-1.2,Math.min(1.2,yaw));
+let LEANK=0;const LEANT=new THREE.Vector3();let yaw=0,pitch=0;const P0=new THREE.Vector3();const VIEWS={Close:[.36,.42,55],Standing:[.5,.78,58],Wide:[.78,1.2,60]};let view='Close';const frame=()=>{const narrow=innerWidth<700,port=innerWidth<innerHeight,V=VIEWS[view];C.aspect=innerWidth/innerHeight;C.fov=narrow?(port?76:62):V[2];P0.set(0,TOP+(port?V[0]+.1:V[0]),port?V[1]+.05:V[1]);if(LEANK>0)P0.lerp(LEANT,LEANK);C.position.copy(P0);pitch=Math.max(.15,Math.min(1.25,pitch));yaw=Math.max(-1.2,Math.min(1.2,yaw));
  C.rotation.set(0,0,0);C.rotation.order='YXZ';C.rotation.y=yaw;C.rotation.x=-pitch;if(window.LENS)C.fov/=3.2;C.updateProjectionMatrix();R.setSize(innerWidth,innerHeight)};
 const homeView=()=>{pitch=Math.atan2(P0.y-TOP,P0.z+.02)||.7;yaw=0};
 frame();homeView();frame();addEventListener('resize',frame);
