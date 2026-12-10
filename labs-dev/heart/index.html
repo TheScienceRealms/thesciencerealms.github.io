@@ -69,11 +69,11 @@ select{font:15px Inter,system-ui,sans-serif;padding:8px;border-radius:10px;backg
 }
 </style>
 <div id="load"><div><b>Setting up the lab…</b><p id="lp">0%</p></div></div>
-<div id="vig"></div>
+<div id="vig"></div><div id="lens" hidden style="position:fixed;inset:0;pointer-events:none;background:radial-gradient(circle at 50% 50%,transparent 0 min(38vw,38vh),#2b2b2b min(38vw,38vh),#111 calc(min(38vw,38vh) + 14px),rgba(5,12,20,.9) calc(min(38vw,38vh) + 15px))"></div>
 <div id="hud" class="card"><button class="minb" data-min="hud" aria-label="Minimise">–</button><small>QUIZTOPLASM · 3D PRACTICAL 10 · CCEA 2.1.19</small><h1>Heart dissection</h1>
-<div class="chips"><span class="chip" id="c-coat">Lab coat</span><span class="chip" id="c-gog">Goggles</span><span class="chip" id="c-glo">Gloves</span><span class="chip" id="c-res">0 / 17 parts found</span></div></div>
+<div class="chips"><span class="chip" id="c-coat">Lab coat</span><span class="chip" id="c-gog">Goggles</span><span class="chip" id="c-glo">Gloves</span><span class="chip" id="c-res">0 / 21 parts found</span></div></div>
 <div id="panel" class="card"><button class="minb" data-min="panel" aria-label="Minimise">–</button><div id="step"></div><div id="why"></div><div id="bar"><i></i></div><div id="acts"></div>
-<div id="tools"><button id="b-res">Checklist</button><button id="b-id">Exam questions</button><button id="b-view">Recentre view</button><button id="b-cam">View: Standing</button><button id="b-reset">Start again</button></div></div>
+<div id="tools"><button id="b-res">Checklist</button><button id="b-id">Exam questions</button><button id="b-lens">🔍 Hand lens</button><button id="b-insp">✋ Pick up heart</button><button id="b-view">Recentre view</button><button id="b-cam">View: Standing</button><button id="b-reset">Start again</button></div></div>
 <div id="toast"></div>
 <div class="ov" id="ov-res" hidden><div class="card"><h2>Dissection checklist</h2><p style="color:var(--muted);margin:0 0 10px">Every part you find is ticked off here, with what it does.</p><div id="rt"></div><p style="margin-top:12px"><button class="go" data-close>Back to the bench</button></p></div></div>
 <div class="ov" id="ov-id" hidden><div class="card"><h2>Exam questions</h2><p style="color:var(--muted);margin:0 0 6px">AS-style questions on the heart. Choose an answer to see if you are right.</p><div id="exam"></div><p style="margin-top:12px"><button data-close>Back to the bench</button></p>
@@ -83,15 +83,19 @@ select{font:15px Inter,system-ui,sans-serif;padding:8px;border-radius:10px;backg
 import * as THREE from 'three';import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
 const $=id=>document.getElementById(id);const TOUCH=matchMedia('(pointer:coarse)').matches;const word=t=>TOUCH?t:t.replace(/\bTap\b/g,'Click').replace(/\btap\b/g,'click');
 // ---------- data ----------
-const EXT=[['aorta','Aorta',.55,.93,'The aorta is the widest, thickest-walled artery. It carries oxygenated blood from the left ventricle to the body at high pressure.'],
- ['fat','Coronary fat',.4,.53,'Fat fills the groove between the atria and the ventricles and cushions the coronary blood vessels.'],
- ['coronary','Coronary artery',.3,.36,'Coronary arteries supply the heart muscle itself with oxygen and glucose. If one is blocked, part of the muscle dies: a heart attack.'],
- ['atrium','Left atrium (auricle)',.7,.65,'The atria have thin walls. They only push blood a short distance, down into the ventricles.'],
- ['lv','Left ventricle',.66,.25,'The left ventricle makes up most of the pointed tip (apex) of the heart.']];
-const REAL=[['chordae','Chordae tendineae',.5,.47,'These tough white strings are the chordae tendineae. They hold the AV valve flaps so they cannot turn inside out when the ventricles contract.'],
- ['valve','Atrioventricular valve flap',.68,.5,'This pale, smooth flap is part of an AV valve. It shuts when the ventricle contracts so blood cannot flow back into the atrium.'],
- ['wall','Ventricle muscle wall',.82,.8,'The ventricle walls are thick cardiac muscle. Feel how much thicker this is than the atria.'],
- ['top','Atria and blood vessels',.22,.72,'At the top of the heart are the thin-walled atria and the openings of the big blood vessels.']];
+const EXT=[['aorta','Aorta',.40,.93,'The aorta is the widest, thickest-walled artery. It carries oxygenated blood from the left ventricle to the body at high pressure.'],
+ ['ra','Right atrium',.20,.68,'The right atrium receives deoxygenated blood from the body through the vena cava. Its wall is thin.'],
+ ['pa0','Pulmonary artery',.28,.64,'The pulmonary artery carries deoxygenated blood from the right ventricle to the lungs.'],
+ ['la0','Left atrium',.87,.61,'The left atrium receives oxygenated blood from the lungs through the pulmonary veins.'],
+ ['coronary','Coronary artery',.26,.38,'Coronary arteries supply the heart muscle itself with oxygen and glucose. A blockage causes a heart attack.'],
+ ['lv','Left ventricle',.77,.29,'The left ventricle has the thickest wall because it pumps blood all round the body.'],
+ ['rv0','Right ventricle',.24,.17,'The right ventricle pumps deoxygenated blood to the lungs, so its wall is thinner than the left.'],
+ ['apex','Apex',.54,.04,'The apex is the pointed bottom of the heart, made mostly of the left ventricle.']];
+const REAL=[['atr','Atrium',.14,.80,'The atria sit at the top. Their walls are thin because they only push blood down into the ventricles.'],
+ ['valve','Atrioventricular valve',.32,.40,'AV valves shut when the ventricles contract, so blood cannot flow back into the atria.'],
+ ['chordae','Chordae tendineae',.43,.44,'These tough white strings hold the AV valve flaps so they cannot turn inside out when the ventricles contract.'],
+ ['wall','Ventricle wall (cardiac muscle)',.58,.79,'The ventricle walls are thick cardiac muscle that contracts to pump blood out of the heart.'],
+ ['pap','Papillary muscle',.77,.36,'Papillary muscles contract to pull on the chordae tendineae and keep the valves shut.']];
 const INT=[['rv','Right ventricle',.28,.25,'Pumps deoxygenated blood to the lungs. The lungs are close and delicate, so the wall is thinner.'],
  ['lv2','Left ventricle',.7,.25,'Pumps oxygenated blood all round the body at high pressure, so it has the thickest muscular wall.'],
  ['septum','Septum',.47,.22,'The septum keeps oxygenated and deoxygenated blood apart so they never mix.'],
@@ -111,7 +115,7 @@ const saved=window.claude?.hot?.data;if(saved&&saved.phase)Object.assign(st,save
 window.claude?.hot?.snapshot?.(()=>({coat:st.coat,gog:st.gog,glo:st.glo,phase:st.phase,i:st.i,found:st.found}));
 
 // ---------- renderer ----------
-let R;try{R=new THREE.WebGLRenderer({antialias:true})}catch(e){$('load').hidden=false;$('load').innerHTML='<div style="max-width:420px;padding:20px"><b>3D isn’t switched on here</b><p>This lab needs WebGL (3D graphics). Try opening it in Chrome, Safari or Edge on a laptop or iPad, and check hardware acceleration is on.</p></div>';throw e}R.setPixelRatio(Math.min(devicePixelRatio,2));R.setSize(innerWidth,innerHeight);R.toneMapping=THREE.ACESFilmicToneMapping;R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;document.body.prepend(R.domElement);
+let R;try{R=new THREE.WebGLRenderer({antialias:true})}catch(e){$('load').hidden=false;$('load').innerHTML='<div style="max-width:420px;padding:20px"><b>3D isn’t switched on here</b><p>This lab needs WebGL (3D graphics). Try opening it in Chrome, Safari or Edge on a laptop or iPad, and check hardware acceleration is on.</p></div>';throw e}R.autoClear=false;R.setPixelRatio(Math.min(devicePixelRatio,2));R.setSize(innerWidth,innerHeight);R.toneMapping=THREE.ACESFilmicToneMapping;R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;document.body.prepend(R.domElement);
 const S=new THREE.Scene();S.background=new THREE.Color(0xdfe7ee);S.environment=new THREE.PMREMGenerator(R).fromScene(new RoomEnvironment(),.04).texture;
 const C=new THREE.PerspectiveCamera(52,innerWidth/innerHeight,.02,60);S.add(C);
 const M=(c,o={})=>new THREE.MeshStandardMaterial({color:c,roughness:.6,...o});
@@ -163,12 +167,13 @@ const board=new THREE.Mesh(new THREE.BoxGeometry(.3,.012,.2),M(0xf4f6f8,{roughne
 // hearts with hotspots computed by casting rays at their front faces
 const spotsOf=(model,list)=>{const g=new THREE.Group();g.add(model);g.updateMatrixWorld(true);const b=box(g),s=b.getSize(new THREE.Vector3());const out={};
  list.forEach(([id,,u,v])=>{const o=new THREE.Vector3(b.min.x+u*s.x,b.min.y+v*s.y,b.max.z+1);const h=new THREE.Raycaster(o,new THREE.Vector3(0,0,-1)).intersectObject(model,true)[0];const p=h?h.point:new THREE.Vector3(o.x,o.y,(b.min.z+b.max.z)/2);const m=new THREE.Object3D();m.position.copy(p);g.add(m);out[id]=m});return [g,out]};
-fitMax(sheep,.173);const [sheepG,EXS]=spotsOf(sheep,EXT);sheepG.rotation.x=-.55;place(sheepG,TX,BT,TZ+.01,.524);reg(sheepG,'heart');
+sheep.rotation.y=Math.PI;fitMax(sheep,.173);const [sheepG,EXS]=spotsOf(sheep,EXT);sheepG.rotation.x=-.55;place(sheepG,TX,BT,TZ+.01,.524);reg(sheepG,'heart');
 fitMax(cutH,.21);cutH.traverse(o=>{if(o.isMesh){o.material=o.material.clone();o.material.roughness=.35}});const [cutG,INS]=spotsOf(cutH,INT);cutG.rotation.x=-.25;place(cutG,-.36,TOP,-.12,.4);cutG.visible=false;reg(cutG,'cut');const modelTag=tag('Heart model',-.36,TOP+.25,-.12,'#e0f2fe');modelTag.visible=false;
-fitMax(cow,.2);const REALS={};const cowG=new THREE.Group();cowG.add(cow);cowG.updateMatrixWorld(true);{const b=box(cowG),z=b.getSize(new THREE.Vector3());REAL.forEach(([id,,u,v])=>{const o=new THREE.Vector3(b.min.x+u*z.x,b.max.y+1,b.max.z-v*z.z);const h=new THREE.Raycaster(o,new THREE.Vector3(0,-1,0)).intersectObject(cow,true)[0];const m=new THREE.Object3D();m.position.copy(h?h.point:new THREE.Vector3(o.x,b.max.y,o.z));cowG.add(m);REALS[id]=m})}
-place(cowG,TX,BT,TZ,Math.PI/2);cowG.visible=false;reg(cowG,'cow');
+fitMax(cow,.2);const REALS={};const cowG=new THREE.Group(),cowR=new THREE.Group();cowR.add(cow);cowR.updateMatrixWorld(true);{const b=box(cowR),z=b.getSize(new THREE.Vector3());REAL.forEach(([id,,u,v])=>{const o=new THREE.Vector3(b.min.x+u*z.x,b.max.y+1,b.max.z-v*z.z);const h=new THREE.Raycaster(o,new THREE.Vector3(0,-1,0)).intersectObject(cow,true)[0];const m=new THREE.Object3D();m.position.copy(h?h.point:new THREE.Vector3(o.x,b.max.y,o.z));cowR.add(m);REALS[id]=m})}
+cowR.rotation.set(-.55,-Math.PI/2,-Math.PI/2);cowG.add(cowR);
+place(cowG,TX,BT,TZ,.524);cowG.visible=false;reg(cowG,'cow');
 // tools on the right of the tray
-const scalG=layFlat(scal,.14,.27,.02,1.75);reg(scalG,'scalpel');layFlat(twz,.12,.29,.1,1.6);layFlat(sci,.13,.27,.2,1.4);const magG=layFlat(mag,.14,-.28,.18,.5);
+const scalG=layFlat(scal,.14,.27,.02,1.75);reg(scalG,'scalpel');layFlat(twz,.12,.29,.1,1.6);layFlat(sci,.13,.27,.2,1.4);const magG=layFlat(mag,.14,-.28,.18,.5);reg(magG,'lens');tag('Hand lens',-.28,TOP+.05,.18,'#e0f2fe',.8);
 tag('Scalpel',.27,TOP+.04,.02,'#e0f2fe',.8);
 
 // safety kit: goggles + glove box
@@ -187,13 +192,13 @@ const hand=side=>{const g=glove.clone(true);fitMax(g,.2);const p=new THREE.Group
  const sl=new THREE.Mesh(new THREE.CylinderGeometry(.045,.06,.5,24),coat);sl.rotation.x=Math.PI/2;sl.position.set(0,-.01,.38);p.add(sl);
  const hem=new THREE.Mesh(new THREE.TorusGeometry(.046,.006,8,24),new THREE.MeshStandardMaterial({color:0xe2e8f0,roughness:.7}));hem.position.set(0,-.01,.135);p.add(hem);
  p.visible=false;C.add(p);return p};
-const RH=hand(1),LH=hand(-1);const HOME_R=new THREE.Vector3(.15,-.095,-.43),HOME_L=new THREE.Vector3(-.15,-.095,-.43);
+const RH=hand(1),LH=hand(-1);const L1=o=>o.traverse(m=>m.layers.set(1));const L0=o=>o.traverse(m=>m.layers.set(0));L1(RH);L1(LH);S.traverse(o=>{if(o.isLight)o.layers.enableAll()});const HOME_R=new THREE.Vector3(.15,-.095,-.43),HOME_L=new THREE.Vector3(-.15,-.095,-.43);
 RH.position.copy(HOME_R);RH.rotation.set(.45,.35,.15);LH.position.copy(HOME_L);LH.rotation.set(.45,-.35,-.15);
 // hint arrow
 let arrow=tag('▼ here',0,0,0,'#ffd60a',1.1);arrow.visible=false;const setArrow=t=>{if(arrow.userData.t===t)return;const v=arrow.visible;S.remove(arrow);arrow=tag(t,0,0,0,'#ffd60a',1.1);arrow.userData.t=t;arrow.visible=v};
 // ---------- camera framing ----------
 let yaw=0,pitch=0;const P0=new THREE.Vector3();const VIEWS={Close:[.36,.42,55],Standing:[.5,.78,58],Wide:[.78,1.2,60]};let view='Close';const frame=()=>{const narrow=innerWidth<700,port=innerWidth<innerHeight,V=VIEWS[view];C.aspect=innerWidth/innerHeight;C.fov=narrow?(port?76:62):V[2];P0.set(0,TOP+(port?V[0]+.1:V[0]),port?V[1]+.05:V[1]);C.position.copy(P0);pitch=Math.max(.15,Math.min(1.25,pitch));yaw=Math.max(-1.2,Math.min(1.2,yaw));
- C.rotation.set(0,0,0);C.rotation.order='YXZ';C.rotation.y=yaw;C.rotation.x=-pitch;C.updateProjectionMatrix();R.setSize(innerWidth,innerHeight)};
+ C.rotation.set(0,0,0);C.rotation.order='YXZ';C.rotation.y=yaw;C.rotation.x=-pitch;if(window.LENS)C.fov/=3.2;C.updateProjectionMatrix();R.setSize(innerWidth,innerHeight)};
 const homeView=()=>{pitch=Math.atan2(P0.y-TOP,P0.z+.02)||.7;yaw=0};
 frame();homeView();frame();addEventListener('resize',frame);
 // ---------- tweens ----------
@@ -208,9 +213,23 @@ const nres=()=>Object.keys(st.found).length;
 const aim=(p,label)=>{setArrow(label);arrow.position.copy(p).add(new THREE.Vector3(0,.035,0));arrow.userData.y=arrow.position.y;arrow.visible=true;
  C.updateMatrixWorld();const fr=new THREE.Frustum().setFromProjectionMatrix(new THREE.Matrix4().multiplyMatrices(C.projectionMatrix,C.matrixWorldInverse));if(!fr.containsPoint(arrow.position)){const fy=yaw,fp=pitch,dx=p.x-P0.x,dz=p.z-P0.z,dy=p.y-.05-P0.y;const ty=Math.atan2(-dx,-dz),tp=Math.atan2(-dy,Math.hypot(dx,dz));tween(700,t=>{yaw=fy+(ty-fy)*ease(t);pitch=fp+(tp-fp)*ease(t);frame()})}};
 const pointAt=id=>{const o=clickable.find(c=>c.userData.id===id);if(!o){arrow.visible=false;return}const b=box(o);aim(new THREE.Vector3((b.min.x+b.max.x)/2,b.max.y,(b.min.z+b.max.z)/2),{coat:'▼ Lab coat',gloves:'▼ Gloves',goggles:'▼ Goggles',scalpel:'▼ Scalpel',heart:'▼ Heart'}[id]||'▼ here')};
+const curHeart=()=>cutG.visible&&['int','done'].includes(st.phase)?cutG:cowG.visible?cowG:sheepG;
+const lookAtObj=(o,ms=600)=>{const p=box(o).getCenter(new THREE.Vector3()),fy=yaw,fp=pitch,dx=p.x-P0.x,dz=p.z-P0.z,dy=p.y-P0.y;const ty=Math.atan2(-dx,-dz),tp=Math.atan2(-dy,Math.hypot(dx,dz));return tween(ms,t=>{yaw=fy+(ty-fy)*ease(t);pitch=fp+(tp-fp)*ease(t);frame()})};
+const toggleLens=()=>{window.LENS=!window.LENS;$('lens').hidden=!window.LENS;magG.visible=!window.LENS;$('b-lens').textContent=window.LENS?'Put down hand lens':'🔍 Hand lens';frame();if(window.LENS){lookAtObj(INSP?INSP.pivot:curHeart(),400);toast('Looking through the hand lens. Drag to look around.')}};
+let INSP=null;const pickUp=async()=>{if(INSP)return putBack();const o=curHeart();const c=box(o).getCenter(new THREE.Vector3());const pivot=new THREE.Group();pivot.position.copy(c);S.add(pivot);INSP={obj:o,pivot,pos:o.position.clone(),quat:o.quaternion.clone()};pivot.attach(o);RH.visible=LH.visible=false;$('b-insp').textContent='✋ Put heart down';await goHome();const to=C.localToWorld(new THREE.Vector3(0,.0,-.32));await tween(600,t=>pivot.position.lerpVectors(c,to,ease(t)));toast('Drag to turn the heart all the way round')};
+const putBack=(now)=>{if(!INSP)return;const {obj,pivot,pos,quat}=INSP;S.attach(obj);obj.position.copy(pos);obj.quaternion.copy(quat);S.remove(pivot);INSP=null;RH.visible=LH.visible=!!st.glo;$('b-insp').textContent='✋ Pick up heart'};
+let CUT=null;window.CUTDRAWN=false;const cutMat=new THREE.MeshStandardMaterial({color:0x4a0b0b,roughness:.4});
+const hitHeart=e=>{mv.set(e.clientX/innerWidth*2-1,-(e.clientY/innerHeight)*2+1);ray.setFromCamera(mv,C);return ray.intersectObject(sheepG,true)[0]};
+const onSurf=h=>h.point.clone().add(h.face.normal.clone().transformDirection(h.object.matrixWorld).multiplyScalar(.0015));
+const cutStart=e=>{const h=hitHeart(e);CUT={pts:h?[onSurf(h)]:[],mesh:null};return true};
+const cutMove=e=>{const h=hitHeart(e);if(!h||!CUT)return;const p=onSurf(h);if(CUT.pts.length&&p.distanceTo(CUT.pts[CUT.pts.length-1])<.003)return;CUT.pts.push(p);if(CUT.pts.length<2)return;if(CUT.mesh){S.remove(CUT.mesh);CUT.mesh.geometry.dispose()}
+ CUT.mesh=new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(CUT.pts),Math.max(8,CUT.pts.length*3),.0016,6),cutMat);S.add(CUT.mesh);
+ RH.position.lerp(C.worldToLocal(p.clone()).add(new THREE.Vector3(.025,.085,.07)),.5);
+ const ax=new THREE.Vector3(0,1,0).applyQuaternion(sheep.getWorldQuaternion(new THREE.Quaternion())),d=CUT.pts.map(q=>q.dot(ax));if((Math.max(...d)-Math.min(...d))/size(sheepG).y>.5){window.CUTDRAWN=true;down=null;act('heart')}};
+const cutEnd=()=>{if(!window.CUTDRAWN){toast('Keep going: drag from the top of the heart right down to the apex');const f1=RH.position.clone();tween(300,t=>RH.position.lerpVectors(f1,HOME_R,t))}};
 const LIST=()=>st.phase==='ext'?EXT:st.phase==='real'?REAL:INT, SPOTS=()=>st.phase==='ext'?EXS:st.phase==='real'?REALS:INS;
 const wp=m=>m.getWorldPosition(new THREE.Vector3());
-const ui=()=>{['coat','gog','glo'].forEach(k=>$('c-'+k).classList.toggle('ok',!!st[k]));$('c-res').textContent=nres()+' / 17 parts found';$('c-res').classList.toggle('ok',nres()>=17);
+const ui=()=>{['coat','gog','glo'].forEach(k=>$('c-'+k).classList.toggle('ok',!!st[k]));$('c-res').textContent=nres()+' / 21 parts found';$('c-res').classList.toggle('ok',nres()>=21);
  const acts=$('acts');let html='';$('why').textContent='';arrow.visible=false;
  if(!st.coat){$('step').innerHTML='Safety first. Tap the <b>lab coat</b> hanging on the wall to put it on.';html=`<button class="go" data-a="coat">Put on lab coat</button>`;pointAt('coat')}
  else if(!st.glo){$('step').innerHTML='Tap the <b>glove box</b> to put on nitrile gloves.';html=`<button class="go" data-a="gloves">Put on gloves</button>`;pointAt('gloves')}
@@ -220,7 +239,7 @@ const ui=()=>{['coat','gog','glo'].forEach(k=>$('c-'+k).classList.toggle('ok',!!
   $('step').innerHTML=`${st.phase==='ext'?'Outside of the heart':st.phase==='real'?'Inside the real heart':'Labelled heart model'} · ${st.i+1} of ${LIST().length}. Tap the <b>${it[1]}</b> on the ${st.phase==='int'?'heart model':'heart'}.`;html=`<button data-a="show">Show me</button><button data-a="skip">Skip</button>`}
  else if(st.phase==='squeeze'){$('step').innerHTML='Squeeze the heart gently on both sides. <b>Which ventricle feels firmer?</b>';html=`<button data-q="left">Left ventricle</button><button data-q="right">Right ventricle</button>`}
  else if(st.phase==='cut1'){$('step').innerHTML='Now open the heart. Tap the <b>scalpel</b> to pick it up.';html=`<button class="go" data-a="scalpel">Pick up scalpel</button>`;pointAt('scalpel')}
- else if(st.phase==='cut2'){$('step').innerHTML='Cut <b>down the middle of the heart</b> from the top to the apex, away from your body. Tap the heart to cut.';html=`<button class="go" data-a="heart">Cut the heart</button>`;pointAt('heart')}
+ else if(st.phase==='cut2'){$('step').innerHTML='Make your incision: <b>drag the scalpel down the heart</b> from the top to the apex, cutting away from your body.';html=`<button data-a="heart">Cut it for me</button>`;pointAt('heart')}
  else if(st.phase==='done'){$('step').innerHTML='Dissection complete. <b>Wash your hands</b>, then try the exam questions.';html=`<button class="go" data-a="exam">Exam questions</button><button data-a="checklist">Checklist</button>`}
  acts.innerHTML=html;$('step').innerHTML=word($('step').innerHTML)};
 const found=(id,name,why)=>{st.found[id]=[name,why];$('why').textContent=why;toast('✓ '+name)};
@@ -232,12 +251,13 @@ let showAfter=null;const act=async(id,hitP)=>{if(st.busy)return;st.busy=1;let ke
  else if((id==='heart'&&st.phase==='ext'||id==='cow'&&st.phase==='real'||id==='cut'&&st.phase==='int')&&hitP){const L2=LIST(),SP=SPOTS(),it=L2[st.i];await reach(id==='heart'?sheepG:id==='cow'?cowG:cutG);
   let best=null,bd=1e9;L2.forEach(x=>{const d=wp(SP[x[0]]).distanceTo(hitP);if(d<bd){bd=d;best=x}});
   if(best&&best[0]===it[0]&&bd<.03){found(it[0],it[1],it[4]);keepWhy=it[4];st.i++}else if(best&&bd<.03){toast(`That’s the ${best[1]}. Keep looking for the ${it[1]}.`)}else toast(`Not quite. Look for the ${it[1]}.`)}
+ else if(id==='lens'){toggleLens()}
  else if(id==='show'){showAfter=LIST()[st.i]}
  else if(id==='skip'){st.i++}
- else if(id==='scalpel'&&st.phase==='cut1'){await reach(scalG);await moveTo(scalG,new THREE.Vector3(TX+.06,BT+.12,TZ+.03),600,.06);st.phase='cut2'}
- else if(id==='heart'&&st.phase==='cut2'){const a=new THREE.Vector3(TX+.01,BT+.16,TZ-.03),b2=new THREE.Vector3(TX+.01,BT+.04,TZ+.07);await moveTo(scalG,a,400,0);await moveTo(scalG,b2,1200,0);
-  await tween(500,t=>{sheepG.scale.setScalar(1-t*.9)});sheepG.visible=false;cowG.visible=true;cowG.scale.setScalar(.1);await tween(700,t=>cowG.scale.setScalar(.1+.9*ease(t)));
-  place(scalG,.27,TOP,.02,1.75);st.phase='real';st.i=0;toast('The heart is open! Look how real the inside is.')}
+ else if(id==='scalpel'&&st.phase==='cut1'){if(INSP)putBack();if(window.LENS)toggleLens();await reach(scalG);RH.attach(scalG);L1(scalG);const fp=scalG.position.clone(),fq=scalG.quaternion.clone(),tq=new THREE.Quaternion().setFromEuler(new THREE.Euler(.2,-.3,.3));await tween(500,t=>{scalG.position.lerpVectors(fp,new THREE.Vector3(.0,-.035,-.03),ease(t));scalG.quaternion.slerpQuaternions(fq,tq,ease(t))});st.phase='cut2'}
+ else if(id==='heart'&&st.phase==='cut2'){if(INSP)putBack();if(window.LENS)toggleLens();if(!window.CUTDRAWN){const hb=box(sheepG),hc=hb.getCenter(new THREE.Vector3());const a=C.worldToLocal(new THREE.Vector3(hc.x,hb.max.y+.02,hc.z-.02)).add(new THREE.Vector3(.0,.03,.06)),b2=C.worldToLocal(new THREE.Vector3(hc.x,hb.min.y+.03,hc.z+.06)).add(new THREE.Vector3(.0,.03,.06));const f0=RH.position.clone();await tween(450,t=>RH.position.lerpVectors(f0,a,ease(t)));await tween(1300,t=>RH.position.lerpVectors(a,b2,t));tween(500,t=>RH.position.lerpVectors(b2,HOME_R,ease(t)))}else{const f1=RH.position.clone();tween(400,t=>RH.position.lerpVectors(f1,HOME_R,ease(t)))}
+  await tween(500,t=>{sheepG.scale.setScalar(1-t*.9)});sheepG.visible=false;if(CUT&&CUT.mesh)S.remove(CUT.mesh);CUT=null;window.CUTDRAWN=false;cowG.visible=true;cowG.scale.setScalar(.1);await tween(700,t=>cowG.scale.setScalar(.1+.9*ease(t)));
+  S.attach(scalG);L0(scalG);scalG.rotation.set(0,0,0);place(scalG,.27,TOP,.02,1.75);st.phase='real';st.i=0;toast('The heart is open! Look how real the inside is.')}
  else if(id==='__unused'){cowG.visible=true;await tween(500,t=>{cowG.position.x=TX-.5+.0*t});view='Close';const fy=yaw,fp=pitch;const p=box(cowG).getCenter(new THREE.Vector3());const dx=p.x-P0.x,dz=p.z-P0.z,dy=p.y-P0.y;const ty=Math.atan2(-dx,-dz),tp=Math.atan2(-dy,Math.hypot(dx,dz));await tween(800,t=>{yaw=fy+(ty-fy)*ease(t);pitch=fp+(tp-fp)*ease(t);frame()});
   keepWhy='This is a real cow heart that has been cut open. The left ventricle wall is the thick muscle on one side. Notice the fat on the outside and the stringy chordae tendineae inside.';st.phase='done'}
  else if(id==='exam'){drawExam();$('ov-id').hidden=false}
@@ -250,17 +270,18 @@ $('acts').addEventListener('click',e=>{const b=e.target.closest('button');if(!b|
  act(b.dataset.a)});
 // raycast taps
 const ray=new THREE.Raycaster(),mv=new THREE.Vector2();
-let down=null;R.domElement.addEventListener('pointerdown',e=>{down={x:e.clientX,y:e.clientY,yaw,pitch,drag:false};R.domElement.setPointerCapture?.(e.pointerId)});
-R.domElement.addEventListener('pointermove',e=>{if(!down)return;const dx=e.clientX-down.x,dy=e.clientY-down.y;if(Math.hypot(dx,dy)>8)down.drag=true;if(down.drag){yaw=down.yaw+dx/innerWidth*2.2;pitch=down.pitch-dy/innerHeight*1.6;frame()}});
-R.domElement.addEventListener('pointerup',e=>{const d=down;down=null;if(!d||d.drag)return;mv.set(e.clientX/innerWidth*2-1,-(e.clientY/innerHeight)*2+1);ray.setFromCamera(mv,C);const hit=ray.intersectObjects(clickable.filter(o=>o.visible),true)[0];if(!hit)return;let o=hit.object;while(o&&!o.userData.id)o=o.parent;if(!o)return;act(o.userData.id,hit.point)});
+let down=null;R.domElement.addEventListener('pointerdown',e=>{down={x:e.clientX,y:e.clientY,yaw,pitch,drag:false,cut:st.phase==='cut2'&&!st.busy&&!INSP&&cutStart(e)};R.domElement.setPointerCapture?.(e.pointerId)});
+R.domElement.addEventListener('pointermove',e=>{if(!down)return;if(down.cut){cutMove(e);return}const dx=e.clientX-down.x,dy=e.clientY-down.y;if(Math.hypot(dx,dy)>8)down.drag=true;if(down.drag){if(INSP){const ddx=e.clientX-(down.lx??down.x),ddy=e.clientY-(down.ly??down.y);down.lx=e.clientX;down.ly=e.clientY;INSP.pivot.rotateOnWorldAxis(new THREE.Vector3(0,1,0),ddx*.012);INSP.pivot.rotateOnWorldAxis(new THREE.Vector3(1,0,0).applyQuaternion(C.quaternion),ddy*.012)}else{yaw=down.yaw+dx/innerWidth*2.2;pitch=down.pitch-dy/innerHeight*1.6;frame()}}});
+R.domElement.addEventListener('pointerup',e=>{const d=down;down=null;if(d&&d.cut){cutEnd();return}if(!d||d.drag)return;mv.set(e.clientX/innerWidth*2-1,-(e.clientY/innerHeight)*2+1);ray.setFromCamera(mv,C);const hit=ray.intersectObjects(clickable.filter(o=>o.visible),true)[0];if(!hit)return;let o=hit.object;while(o&&!o.userData.id)o=o.parent;if(!o)return;act(o.userData.id,hit.point)});
 // checklist + exam
 const drawRes=()=>{const rows=[...EXT,['squeeze','Firmer left ventricle'],...REAL,...INT];$('rt').innerHTML='<div class="scroll"><table><tr><th></th><th>Part</th><th>What it does</th></tr>'+rows.map(r=>{const f=st.found[r[0]];return `<tr><td>${f?'✅':'⬜'}</td><td>${r[1]}</td><td>${f?f[1]:'<span style="color:#64748b">Not found yet</span>'}</td></tr>`}).join('')+'</table></div>'};
 const drawExam=()=>{$('exam').innerHTML=QS.map(([q,o],i)=>`<div class="q" data-q="${i}"><p>${i+1}. ${q}</p>${o.map((x,j)=>`<button data-j="${j}">${x}</button>`).join('')}</div>`).join('')};
+$('b-lens').onclick=toggleLens;$('b-insp').onclick=()=>{if(st.phase==='safety'||!st.gog){toast('Finish the safety steps first');return}pickUp()};
 $('b-res').onclick=()=>{drawRes();$('ov-res').hidden=false};$('b-id').onclick=()=>{drawExam();$('ov-id').hidden=false};
 document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>b.closest('.ov').hidden=true);
 $('exam').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const q=b.closest('.q');const i=+q.dataset.q;q.querySelectorAll('button').forEach((x,j)=>{x.disabled=true;if(j===QS[i][2])x.classList.add('right')});if(+b.dataset.j!==QS[i][2])b.classList.add('wrong')});
-const goHome=()=>{const fy=yaw,fp=pitch;const ty=0,tp=Math.atan2(P0.y-TOP,P0.z+.02);tween(600,t=>{yaw=fy+(ty-fy)*ease(t);pitch=fp+(tp-fp)*ease(t);frame()})};$('b-view').onclick=goHome;$('b-cam').textContent='View: '+view;$('b-cam').onclick=()=>{const ks=Object.keys(VIEWS);view=ks[(ks.indexOf(view)+1)%ks.length];$('b-cam').textContent='View: '+view;frame();goHome()};
-const resetAll=()=>{st={coat:0,gog:0,glo:0,phase:'safety',i:0,found:{},busy:0};gogG.visible=true;gogTag.visible=true;coatG.visible=true;coatTag.visible=true;place(coatG,2.099,TOP-.34,-.55,0);place(gogG,-.257,TOP,.015,.25);$('vig').classList.remove('on');RH.visible=LH.visible=false;sheepG.visible=true;sheepG.scale.setScalar(1);cutG.visible=false;modelTag.visible=false;cowG.visible=false;cowG.scale.setScalar(1);place(scalG,.27,TOP,.02,1.75);ui()};
+const goHome=()=>{const fy=yaw,fp=pitch;const ty=0,tp=Math.atan2(P0.y-TOP,P0.z+.02);return tween(600,t=>{yaw=fy+(ty-fy)*ease(t);pitch=fp+(tp-fp)*ease(t);frame()})};$('b-view').onclick=goHome;$('b-cam').textContent='View: '+view;$('b-cam').onclick=()=>{const ks=Object.keys(VIEWS);view=ks[(ks.indexOf(view)+1)%ks.length];$('b-cam').textContent='View: '+view;frame();goHome()};
+const resetAll=()=>{st={coat:0,gog:0,glo:0,phase:'safety',i:0,found:{},busy:0};gogG.visible=true;gogTag.visible=true;coatG.visible=true;coatTag.visible=true;place(coatG,2.099,TOP-.34,-.55,0);place(gogG,-.257,TOP,.015,.25);$('vig').classList.remove('on');RH.visible=LH.visible=false;sheepG.visible=true;sheepG.scale.setScalar(1);cutG.visible=false;modelTag.visible=false;cowG.visible=false;cowG.scale.setScalar(1);if(scalG.parent!==S){S.attach(scalG);L0(scalG)}scalG.rotation.set(0,0,0);place(scalG,.27,TOP,.02,1.75);if(INSP)putBack(true);if(window.LENS)toggleLens();if(CUT&&CUT.mesh)S.remove(CUT.mesh);CUT=null;window.CUTDRAWN=false;ui()};
 $('b-reset').onclick=resetAll;
 // restore saved progress
 if(st.coat){coatG.visible=false;coatTag.visible=false}if(st.gog){gogG.visible=false;gogTag.visible=false;$('vig').classList.add('on')}if(st.glo){RH.visible=LH.visible=true}
@@ -269,7 +290,7 @@ ui();$('load').hidden=true;window.READY=1;setTimeout(()=>toast(TOUCH?'Drag to lo
 
 // ---------- loop ----------
 (function f(now){requestAnimationFrame(f);now=performance.now();for(let i=tw.length-1;i>=0;i--){const w=tw[i];const t=Math.min(1,(now-w.t0)/w.dur);w.fn(t);if(t>=1){tw.splice(i,1);w.r()}}
- if(arrow.visible)arrow.position.y=arrow.userData.y+Math.abs(Math.sin(now/300))*.012;R.render(S,C)})();
+ if(arrow.visible)arrow.position.y=arrow.userData.y+Math.abs(Math.sin(now/300))*.012;R.clear();C.layers.set(0);R.render(S,C);if(!window.LENS){R.clearDepth();const bg=S.background;S.background=null;C.layers.set(1);R.render(S,C);S.background=bg;C.layers.set(0)}})();
 document.querySelectorAll('.minb').forEach(b=>{const el=$(b.dataset.min);const set=m=>{el.classList.toggle('min',m);b.textContent=m?'+':'–';b.setAttribute('aria-label',m?'Show':'Minimise');try{localStorage.setItem('min-'+b.dataset.min,m?'1':'')}catch(e){}};try{if(localStorage.getItem('min-'+b.dataset.min))set(true)}catch(e){}b.onclick=()=>set(!el.classList.contains('min'))});
-window.LAB={look:(y,p)=>{yaw=y;pitch=p;frame()},act,st:()=>st,ui,spot:(ph,id)=>{const m=(ph==='ext'?EXS:ph==='real'?REALS:INS)[id];return wp(m)}};
+window.LAB={scr:k=>{const b=box(sheepG),c=b.getCenter(new THREE.Vector3());const v=new THREE.Vector3(c.x,k?b.max.y-.02:b.min.y+.03,k?c.z-.01:c.z+.03).project(C);return [(v.x+1)/2*innerWidth,(1-v.y)/2*innerHeight]},showAll:ph=>{const L2=ph==='ext'?EXT:ph==='real'?REAL:INT,SP=ph==='ext'?EXS:ph==='real'?REALS:INS;L2.forEach(x=>{const p=wp(SP[x[0]]);const d=new THREE.Mesh(new THREE.SphereGeometry(.004,12,8),new THREE.MeshBasicMaterial({color:0xffd60a,depthTest:false}));d.renderOrder=10;d.position.copy(p);S.add(d);tag(x[1],p.x,p.y+.018,p.z,'#fde68a',.75)})},pick:()=>pickUp(),lens:()=>toggleLens(),look:(y,p)=>{yaw=y;pitch=p;frame()},act,st:()=>st,ui,spot:(ph,id)=>{const m=(ph==='ext'?EXS:ph==='real'?REALS:INS)[id];return wp(m)}};
 </script>
