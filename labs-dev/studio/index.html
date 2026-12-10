@@ -51,9 +51,9 @@ input[type=color]{width:44px;height:32px;border:0;background:none;padding:0;curs
 <h2>Practical</h2><select id="prac"><option value="food">1 · Biochemical tests</option><option value="micro">5 · Microscopy</option><option value="heart">10 · Heart dissection</option><option disabled>More practicals added as they’re built</option></select>
 <h2>Selected item</h2>
 <div id="sel"><p class="s" id="selname">Nothing picked. Tap a piece of equipment.</p>
-<div id="selctl" hidden><div class="row" style="margin-top:8px"><button data-r="-1">⟲ Rotate</button><button data-r="1">⟳ Rotate</button><button data-y="1">▲ Up</button><button data-y="-1">▼ Down</button></div>
+<button id="b-undo" hidden style="margin-top:8px">↶ Undo delete</button><div id="selctl" hidden><div class="row" style="margin-top:8px"><button data-r="-1">⟲ Rotate</button><button data-r="1">⟳ Rotate</button><button data-y="1">▲ Up</button><button data-y="-1">▼ Down</button></div>
 <div style="margin-top:8px"><div class="sw" style="margin:0"><span>Height <b id="hval">0 cm</b></span><span></span></div><input type="range" id="hgt" min="-89" max="160" step="0.5" style="width:100%"><div class="row" style="margin-top:4px"><button data-fy="-1">−1 cm</button><button data-fy="1">+1 cm</button><button data-snap="floor">Floor</button><button data-snap="bench">Bench</button><button data-snap="s1">Shelf 1</button><button data-snap="s2">Shelf 2</button></div></div>
-<div class="row" style="margin-top:6px"><button data-sc="1.1">Bigger</button><button data-sc="0.91">Smaller</button><button id="b-hide">Hide</button></div>
+<div class="row" style="margin-top:6px"><button data-sc="1.1">Bigger</button><button data-sc="0.91">Smaller</button><button id="b-hide" style="background:#7f1d1d">🗑 Delete</button></div><p class="s keyhelp" style="margin:6px 0 0;font-size:12px;opacity:.8">Keys: arrows move 1 cm (hold Alt for 2 mm) · Shift + ↑/↓ height · Q / E rotate · Delete removes</p>
 <div class="sw"><span>Item colour</span><input type="color" id="selcol" value="#ffffff"></div><button id="b-selreset">Reset this item</button></div></div>
 <h2>Room colours</h2>
 <div class="chips" id="presets"></div>
@@ -179,7 +179,13 @@ document.querySelector('#selctl').addEventListener('click',e=>{const b=e.target.
  if(b.dataset.r)sel.rotation.y+=b.dataset.r*Math.PI/12;if(b.dataset.y){sel.userData.lift=Math.max(-TOP,sel.userData.lift+b.dataset.y*.03);sel.position.y=TOP+sel.userData.lift}if(b.dataset.sc)sel.scale.multiplyScalar(+b.dataset.sc);outline.setFromObject(sel);save()});
 const tint=(o,hex)=>o.traverse(m=>{if(!m.isMesh)return;const mats=Array.isArray(m.material)?m.material:[m.material];m.material=mats.map(x=>{const c=x.userData.orig?x:x.clone();if(!c.userData.orig)c.userData.orig=x.color.getHex();c.color.setHex(hex==null?c.userData.orig:new THREE.Color(hex).getHex());return c});if(m.material.length===1)m.material=m.material[0]});
 $('selcol').oninput=e=>{if(!sel)return;sel.userData.color=e.target.value;tint(sel,e.target.value);save()};
-$('b-hide').onclick=()=>{if(!sel)return;sel.visible=false;sel.userData.hidden=1;sel=null;showSel();save();toast('Hidden. Reset everything to bring it back.')};
+let lastDel=null;const delSel=()=>{if(!sel)return;sel.visible=false;sel.userData.hidden=1;lastDel=sel;sel=null;showSel();save();$('b-undo').hidden=false;toast('Deleted. Press Undo to bring it back.')};
+const undoDel=()=>{if(!lastDel)return;lastDel.visible=true;lastDel.userData.hidden=0;sel=lastDel;lastDel=null;showSel();save();$('b-undo').hidden=true;toast('Brought back')};
+$('b-hide').onclick=delSel;$('b-undo').onclick=undoDel;
+addEventListener('keydown',e=>{if(/INPUT|SELECT|TEXTAREA/.test(document.activeElement?.tagName||''))return;if(sel&&/^Arrow/.test(e.key)){e.preventDefault();if(e.shiftKey&&(e.key==='ArrowUp'||e.key==='ArrowDown')){const d=(e.key==='ArrowUp'?1:-1)*(e.altKey?.002:.005);sel.userData.lift=Math.max(-TOP,(sel.userData.lift||0)+d);sel.position.y=TOP+sel.userData.lift}
+ else{const f=new THREE.Vector3();C.getWorldDirection(f);f.y=0;f.normalize();const r=new THREE.Vector3(-f.z,0,f.x);const st=e.altKey?.002:.01;const m={ArrowUp:f,ArrowDown:f.clone().negate(),ArrowRight:r,ArrowLeft:r.clone().negate()}[e.key];sel.position.addScaledVector(m,st)}
+ showSel();save();return}
+ if(sel&&(e.key==='q'||e.key==='Q'||e.key==='e'||e.key==='E')){sel.rotation.y+=(e.key.toLowerCase()==='q'?1:-1)*(e.shiftKey?Math.PI/36:Math.PI/12);showSel();save();return}if((e.key==='Delete'||e.key==='Backspace')&&sel){e.preventDefault();delSel()}else if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='z'&&lastDel){e.preventDefault();undoDel()}});
 $('b-selreset').onclick=()=>{if(!sel)return;const h=sel.userData.home;sel.position.set(h.x,TOP+(h.lift||0),h.z);sel.rotation.y=h.ry;sel.scale.setScalar(h.s||1);sel.userData.lift=h.lift||0;sel.userData.color=null;tint(sel,null);outline.setFromObject(sel);save()};
 // ---------- room colour controls ----------
 $('presets').innerHTML=Object.keys(PRESETS).map(k=>`<span class="chip" data-p="${k}">${k}</span>`).join('');
@@ -206,6 +212,6 @@ $('b-resetall').onclick=async()=>{room={...PRESETS['Warm lab']};drawRoom();roomU
 const openPrac=async p=>{$('lp').textContent='';await loadPrac(p);let s=null;try{s=JSON.parse(localStorage.getItem('labStudio:'+p)||(p==='food'?localStorage.getItem('labStudio'):'null')||'null')}catch(e){}if(s&&s.prac===p)await apply(s)};
 $('prac').onchange=async e=>{toast('Loading practical…');await openPrac(e.target.value);toast('Ready')};
 await openPrac('food');
-$('load').hidden=true;window.READY=1;window.STUDIO={layout,items,pick,C,OC};
+$('load').hidden=true;window.READY=1;window.STUDIO={layout,items,pick,C,OC,sel:()=>sel};
 (function f(){requestAnimationFrame(f);OC.update();R.render(S,C)})();
 </script>
