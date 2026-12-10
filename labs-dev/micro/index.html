@@ -129,7 +129,7 @@ const wallT=tex(512,820,(g,w,h)=>{const sp=h*(1-1.15/3.2);g.fillStyle='#f6e7b0';
 const wall=(w,h,x,z,ry)=>{const m=new THREE.Mesh(new THREE.PlaneGeometry(w,h),new THREE.MeshStandardMaterial({map:wallT,roughness:.85}));m.position.set(x,h/2,z);m.rotation.y=ry;S.add(m)};
 wall(14,3.2,0,-.62,0);wall(14,3.2,-3.2,3,Math.PI/2);wall(14,3.2,3.4,3,-Math.PI/2);
 // loading
-const L=new GLTFLoader();let nDone=0;const NMOD=17;
+const L=new GLTFLoader();let nDone=0;const NMOD=19;
 L.register(parser=>{parser.loadImageSource=function(si){const src=this.json.images[si];return this.getDependency('bufferView',src.bufferView).then(bv=>createImageBitmap(new Blob([bv],{type:src.mimeType}),{premultiplyAlpha:'none',colorSpaceConversion:'none'})).then(b=>{const t=new THREE.Texture(b);t.needsUpdate=true;return t})};return {name:'inlineImages'}});
 const toGLB=j=>{const b64=j.buffers[0].uri.split(',')[1];const bin=Uint8Array.from(atob(b64),c=>c.charCodeAt(0));delete j.buffers[0].uri;j.buffers[0].byteLength=bin.length;
  const enc=new TextEncoder().encode(JSON.stringify(j));const jl=Math.ceil(enc.length/4)*4,bl=Math.ceil(bin.length/4)*4;const buf=new ArrayBuffer(28+jl+bl);const dv=new DataView(buf),u8=new Uint8Array(buf);
@@ -140,8 +140,8 @@ const box=o=>new THREE.Box3().setFromObject(o);const size=o=>box(o).getSize(new 
 const fitMax=(o,len)=>{const z=size(o);o.scale.multiplyScalar(len/Math.max(z.x,z.y,z.z));return o};
 const place=(o,x,y,z,ry=0)=>{o.rotation.y=ry;o.updateMatrixWorld(true);const b=box(o);o.position.x+=x-(b.min.x+b.max.x)/2;o.position.z+=z-(b.min.z+b.max.z)/2;o.position.y+=y-b.min.y;S.add(o);return o};
 const tag=(t,x,y,z,bg='#ffd60a',sc=1)=>{const cv=document.createElement('canvas');cv.height=72;const g0=cv.getContext('2d');g0.font='800 34px Inter,system-ui,sans-serif';cv.width=Math.max(120,Math.ceil(g0.measureText(t).width)+44);const g=cv.getContext('2d');g.fillStyle=bg;g.beginPath();g.roundRect(4,4,cv.width-8,64,32);g.fill();g.fillStyle='#0b1622';g.font='800 34px Inter,system-ui,sans-serif';g.textAlign='center';g.textBaseline='middle';g.fillText(t,cv.width/2,38);const sp=new THREE.Sprite(new THREE.SpriteMaterial({map:new THREE.CanvasTexture(cv),depthTest:false,toneMapped:false}));sp.scale.set(.075*cv.width/256*sc,.021*sc,1);sp.position.set(x,y,z);sp.renderOrder=9;S.add(sp);return sp};
-let bench,glove,gogM,hood,fridge,eyeW,coatM,dHeart,dSalt,dDna,dGlu,dSkel,micro,onion,drop,twz,mneedle;
-try{[bench,glove,gogM,hood,fridge,eyeW,coatM,dHeart,dSalt,dDna,dGlu,dSkel,micro,onion,drop,twz,mneedle]=await Promise.all(['v-lab-bench','m-disposable-nitrile-glove','m-lab-safety-goggles','v-fume-hood','v-lab-fridge','v-eyewash-station','m-white-lab-coat','anatomical-human-heart','salt-crystal-lattice-model','dna-double-helix-model','glucose-molecule-model','hanging-classroom-skeleton','v-microscope','s-onion','s-amber-dropper','m-medical-tweezers','s-mounted-needle'].map(load))}catch(e){$('load').innerHTML='<div><b>The lab could not load.</b><p>Check your connection and refresh.</p><p style="font-size:12px">'+String(e&&e.message||e).slice(0,120).replace(/[<>&]/g,'')+'</p></div>';throw e}
+let bench,glove,gogM,hood,fridge,eyeW,coatM,dHeart,dSalt,dDna,dGlu,dSkel,micro,onion,drop,twz,mneedle,cboard,bscal;
+try{[bench,glove,gogM,hood,fridge,eyeW,coatM,dHeart,dSalt,dDna,dGlu,dSkel,micro,onion,drop,twz,mneedle,cboard,bscal]=await Promise.all(['v-lab-bench','m-disposable-nitrile-glove','m-lab-safety-goggles','v-fume-hood','v-lab-fridge','v-eyewash-station','m-white-lab-coat','anatomical-human-heart','salt-crystal-lattice-model','dna-double-helix-model','glucose-molecule-model','hanging-classroom-skeleton','v-microscope','s-onion','s-amber-dropper','m-medical-tweezers','s-mounted-needle','s-board','s-scalpel-blue'].map(load))}catch(e){$('load').innerHTML='<div><b>The lab could not load.</b><p>Check your connection and refresh.</p><p style="font-size:12px">'+String(e&&e.message||e).slice(0,120).replace(/[<>&]/g,'')+'</p></div>';throw e}
 S.add(bench);bench.updateMatrixWorld(true);
 const TOP=(()=>{const h=new THREE.Raycaster(new THREE.Vector3(-.3,1.2,.2),new THREE.Vector3(0,-1,0)).intersectObject(bench,true)[0];return h?h.point.y:.89})();
 place(hood,-2.35,0,-.2);place(fridge,2.75,0,.1,-Math.PI/2);
@@ -173,9 +173,9 @@ const coverG=new THREE.Group();{const c=new THREE.Mesh(new THREE.BoxGeometry(.02
 // stage micrometer (drawn scale)
 const smT=tex(512,160,(g,w,h)=>{g.fillStyle='#f8fafc';g.fillRect(0,0,w,h);g.fillStyle='#111';g.font='bold 30px sans-serif';g.fillText('STAGE MICROMETER  1 mm/100',16,52);for(let i=0;i<=50;i++)g.fillRect(130+i*5,86,1.5,i%10?20:40)});
 const smG=new THREE.Group();{const sl=new THREE.Mesh(new THREE.BoxGeometry(.075,.0015,.025),[glassS,glassS,new THREE.MeshStandardMaterial({map:smT,roughness:.3}),glassS,glassS,glassS]);sl.position.y=.00075;sl.castShadow=true;smG.add(sl)}
-const SMX=.19,SMZ=.24;smG.position.set(SMX,TOP,SMZ);smG.rotation.y=-.15;S.add(reg(smG,'micrometer'));const smTag=tag('Stage micrometer',SMX,TOP+.035,SMZ,'#e0f2fe',.8);
+const SMX=.33,SMZ=.22;smG.position.set(SMX,TOP,SMZ);smG.rotation.y=-.15;S.add(reg(smG,'micrometer'));const smTag=tag('Stage micrometer',SMX,TOP+.035,SMZ,'#e0f2fe',.8);
 // iodine dropper with sticker
-const dropG=new THREE.Group();let pipG,bulb,tubeIn,tipY0;{const d=drop;fitMax(d,.085);dropG.add(d);place(dropG,-.16,TOP,.02,0);reg(dropG,'iodine');dropG.updateMatrixWorld(true);
+const dropG=new THREE.Group();let pipG,bulb,tubeIn,tipY0;{const d=drop;fitMax(d,.0907);dropG.add(d);place(dropG,-.126,TOP,.012,0);reg(dropG,'iodine');dropG.updateMatrixWorld(true);
  const parts={};d.traverse(o=>{if(o.isMesh){o.material=o.material.clone();parts[o.name]=o}});
  const P2=k=>Object.values(parts).find(o=>o.name.startsWith(k));
  const bot=P2('Bottle'),liq=P2('liquid'),glass=P2('sucker-glass');bulb=P2('sucker');const cap=P2('rubber');
@@ -188,18 +188,19 @@ const dropG=new THREE.Group();let pipG,bulb,tubeIn,tipY0;{const d=drop;fitMax(d,
  const bb=box(bot);const rad=(bb.max.x-bb.min.x)/2*1.04;const st2=tex(512,96,(cx,w,h)=>{cx.fillStyle='#1e293b';cx.fillRect(0,0,w,h);cx.fillStyle='#fff';cx.font='800 46px Inter,sans-serif';cx.textAlign='center';cx.textBaseline='middle';[128,384].forEach(x=>cx.fillText('IODINE',x,50))});st2.wrapS=THREE.ClampToEdgeWrapping;
  const band=new THREE.Mesh(new THREE.CylinderGeometry(rad,rad,.016,32,1,true),new THREE.MeshStandardMaterial({map:st2,roughness:.45}));band.position.set((bb.min.x+bb.max.x)/2,bb.min.y+(bb.max.y-bb.min.y)*.45,(bb.min.z+bb.max.z)/2);band.rotation.y=Math.PI;S.add(band);dropG.attach(band)}
 const dropletM=new THREE.MeshStandardMaterial({color:0x9a5208,roughness:.05,transparent:true,opacity:.85});
-const dropHome=dropG.position.clone();tag('Iodine solution',-.16,TOP+.11,.02,'#fef3c7',.8);
+const dropHome=dropG.position.clone();tag('Iodine solution',-.126,TOP+.115,.012,'#fef3c7',.8);
 // onion on a white tile
-const tile=new THREE.Mesh(new THREE.BoxGeometry(.15,.008,.15),M(0xf4f6f8,{roughness:.35}));tile.position.set(-.31,TOP+.004,.13);tile.receiveShadow=true;tile.castShadow=true;S.add(tile);
-const onionG=new THREE.Group();fitMax(onion,.085);onionG.add(onion);place(onionG,-.31,TOP+.008,.13,0);reg(onionG,'onion');tag('Onion',-.31,TOP+.12,.13,'#fef3c7',.8);
+{const g=new THREE.Group();fitMax(cboard,.226);g.add(cboard);place(g,-.293,TOP,.141,0)}
+const bscalG=layFlat(bscal,.14,-.241,.145,3.927);
+const onionG=new THREE.Group();fitMax(onion,.0825);onionG.add(onion);place(onionG,-.301,TOP-.01,.136,2.185);reg(onionG,'onion');tag('Onion',-.301,TOP+.11,.136,'#fef3c7',.8);
 // mounted needle: tip at the group origin, handle along +x
-const NDL=new THREE.Group();{mneedle.scale.multiplyScalar(.12/size(mneedle).x);NDL.add(mneedle)}const NDLH=new THREE.Vector3(.17,TOP+.0006,.06);NDL.position.copy(NDLH);NDL.rotation.z=.12;S.add(reg(NDL,'needle'));const ndlTag=tag('Mounted needle',.23,TOP+.035,.06,'#e0f2fe',.75);
+const NDL=new THREE.Group();{mneedle.scale.multiplyScalar(.1133/size(mneedle).x);NDL.add(mneedle)}const NRY=.523,NDLH=new THREE.Vector3(.222-.0567*Math.cos(NRY),TOP+.0006,.209+.0567*Math.sin(NRY));NDL.position.copy(NDLH);NDL.rotation.set(0,NRY,.12);S.add(reg(NDL,'needle'));const ndlTag=tag('Mounted needle',.222,TOP+.035,.209,'#e0f2fe',.75);
 // forceps + lens tissue
-const twzG=layFlat(twz,.11,.11,.13,1.4);const twzHome=twzG.position.clone();tag('Forceps',.11,TOP+.03,.13,'#e0f2fe',.75);
-const tissue=new THREE.Mesh(new THREE.BoxGeometry(.1,.002,.08),M(0xffffff,{roughness:1}));tissue.position.set(.33,TOP+.001,-.04);tissue.rotation.y=.2;S.add(tissue);tag('Lens tissue',.33,TOP+.03,-.04,'#f1f5f9',.75);
+const twzG=layFlat(twz,.11,.188,.095,1.138);const twzHome=twzG.position.clone();tag('Forceps',.188,TOP+.03,.095,'#e0f2fe',.75);
+const tissue=new THREE.Mesh(new THREE.BoxGeometry(.1,.002,.08),M(0xffffff,{roughness:1}));tissue.position.set(.41,TOP+.001,.07);tissue.rotation.y=.2;S.add(tissue);tag('Lens tissue',.41,TOP+.03,.07,'#f1f5f9',.75);
 
 // safety kit: goggles + glove box
-fitMax(gogM,.13);const gogG=new THREE.Group();gogG.add(gogM);place(gogG,.33,TOP,.2,.25);reg(gogG,'goggles');const gogTag=tag('Goggles',.33,TOP+.07,.2,'#fde68a');
+fitMax(gogM,.13);const gogG=new THREE.Group();gogG.add(gogM);place(gogG,.254,TOP,-.052,-.535);reg(gogG,'goggles');const gogTag=tag('Goggles',.254,TOP+.07,-.052,'#fde68a');
 const gboxG=new THREE.Group();{const fr=tex(512,160,(g,w,h)=>{g.fillStyle='#f8fafc';g.fillRect(0,0,w,h);g.fillStyle='#2563eb';g.fillRect(0,h*.52,w,h*.48);g.fillStyle='#0f172a';g.font='800 46px Inter,sans-serif';g.textAlign='center';g.fillText('NITRILE GLOVES',w/2,h*.4);g.fillStyle='#fff';g.font='700 34px Inter,sans-serif';g.fillText('Powder-free · Size M',w/2,h*.83)});
  const tp=tex(512,256,(g,w,h)=>{g.fillStyle='#f8fafc';g.fillRect(0,0,w,h);g.fillStyle='#cbd5e1';g.beginPath();g.ellipse(w/2,h/2,w*.32,h*.28,0,0,7);g.fill();g.fillStyle='#1e293b';g.beginPath();g.ellipse(w/2,h/2,w*.29,h*.22,0,0,7);g.fill()});
  const pl=M(0xf8fafc,{roughness:.55});const bm=new THREE.Mesh(new THREE.BoxGeometry(.2,.075,.105),[pl,pl,new THREE.MeshStandardMaterial({map:tp}),pl,new THREE.MeshStandardMaterial({map:fr}),pl]);bm.position.y=.0375;bm.castShadow=true;gboxG.add(bm);
@@ -301,12 +302,12 @@ const lowerCover=async()=>{coverTag.visible=false;slideTag.visible=false;ndlTag.
  arrow.visible=false;const look=to.clone().add(new THREE.Vector3(.03,0,0));const c0=coverG.position.clone();leanTo(look,true,900);await tween(900,t=>{const e=ease(t);coverG.position.lerpVectors(c0,to,e);coverG.position.y+=Math.sin(Math.PI*e)*.02;coverG.rotation.z=.6*e});
  // pick up the mounted needle and support the raised edge
  const n0=NDL.position.clone(),r0=NDL.rotation.z;const h0=RH.position.clone();await tween(400,t=>RH.position.lerpVectors(h0,C.worldToLocal(ndlHandle()).add(RHOFF),ease(t)));
- await tween(800,t=>{const e=ease(t);NDL.position.lerpVectors(n0,E(.6),e);NDL.position.y+=Math.sin(Math.PI*e)*.03;NDL.rotation.z=r0+(.55-r0)*e;handTo(ndlHandle(),RHOFF,RH)});
+ await tween(800,t=>{const e=ease(t);NDL.position.lerpVectors(n0,E(.6),e);NDL.position.y+=Math.sin(Math.PI*e)*.03;NDL.rotation.z=r0+(.55-r0)*e;NDL.rotation.y=NRY*(1-e);handTo(ndlHandle(),RHOFF,RH)});
  // lower it slowly so the air is pushed out
  await tween(1700,t=>{const a=.6*(1-t);coverG.rotation.z=a;NDL.position.copy(E(a));NDL.rotation.z=.55-.25*t;handTo(ndlHandle(),RHOFF,RH)});
  const p1=NDL.position.clone();await tween(400,t=>{NDL.position.copy(p1).add(new THREE.Vector3(.03*t,.006*t,0));handTo(ndlHandle(),RHOFF,RH)});
  // put the needle back and stand up
- const p2=NDL.position.clone(),r2=NDL.rotation.z;leanTo(look,false,900);await tween(900,t=>{const e=ease(t);NDL.position.lerpVectors(p2,NDLH,e);NDL.position.y+=Math.sin(Math.PI*e)*.03;NDL.rotation.z=r2+(.12-r2)*e;handTo(ndlHandle(),RHOFF,RH)});
+ const p2=NDL.position.clone(),r2=NDL.rotation.z;leanTo(look,false,900);await tween(900,t=>{const e=ease(t);NDL.position.lerpVectors(p2,NDLH,e);NDL.position.y+=Math.sin(Math.PI*e)*.03;NDL.rotation.z=r2+(.12-r2)*e;NDL.rotation.y=NRY*e;handTo(ndlHandle(),RHOFF,RH)});
  ndlTag.visible=true;slideTag.visible=true;const f1=RH.position.clone();tween(400,t=>RH.position.lerpVectors(f1,HOME_R,ease(t)));ZOOM=1;await goHome()};
 const bulbW=()=>box(bulb).getCenter(new THREE.Vector3());
 const iodineDrop=async()=>{arrow.visible=false;slideTag.visible=false;coverTag.visible=false;{const f0=LH.position.clone();const t0=C.worldToLocal(bulbW()).add(new THREE.Vector3(-.06,.003,.1));await tween(450,t=>LH.position.lerpVectors(f0,t0,ease(t)))}const home=pipG.position.clone();const tip0=pipG.userData.tip.clone();
@@ -386,7 +387,7 @@ const setVis=()=>{const p=st.phase,pi=['safety','prep'].includes(p)?(p==='prep'?
  else{if(coverG.parent!==S)S.attach(coverG);coverG.rotation.set(0,0,0);coverG.position.set(CVX-.011,TOP+.0003,CVZ);coverTag.visible=true}
  if(pi>=4){onStage(slideG);slideTag.visible=false}else{slideG.rotation.y=0;slideG.position.set(SLX,TOP,SLZ);slideTag.visible=true}
  slideG.visible=true;smG.visible=true;place(smG,SMX,TOP,SMZ,-.15);smTag.visible=true;MS.slide='onion';MS.obj=p==='focus'?[40,100,400][st.m]:p==='safety'||p==='prep'?40:400;MS.f=p==='focus'&&st.m===0||p==='safety'||p==='prep'?40:p==='focus'?3:0;MS.sx=60;MS.sy=40;st.calQ=0};
-const resetAll=()=>{openEye(false);st={coat:0,gog:0,glo:0,phase:'safety',p:0,m:0,done:{},busy:0};gogG.visible=true;gogTag.visible=true;coatG.visible=true;coatTag.visible=true;place(coatG,2.099,TOP-.34,-.55,0);place(gogG,.33,TOP,.2,.25);$('vig').classList.remove('on');RH.visible=LH.visible=false;setVis();ui()};
+const resetAll=()=>{openEye(false);st={coat:0,gog:0,glo:0,phase:'safety',p:0,m:0,done:{},busy:0};gogG.visible=true;gogTag.visible=true;coatG.visible=true;coatTag.visible=true;place(coatG,2.099,TOP-.34,-.55,0);place(gogG,.254,TOP,-.052,-.535);$('vig').classList.remove('on');RH.visible=LH.visible=false;setVis();ui()};
 $('b-reset').onclick=resetAll;
 // restore saved progress
 if(st.coat){coatG.visible=false;coatTag.visible=false}if(st.gog){gogG.visible=false;gogTag.visible=false;$('vig').classList.add('on')}if(st.glo){RH.visible=LH.visible=true}
