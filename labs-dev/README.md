@@ -3,6 +3,7 @@
 Not linked from the site yet. Pages carry `noindex`.
 
 - `food/` Practical 1, Biochemical tests (CCEA 1.1.8), playable.
+- `micro/` Practical 5, Microscopy (CCEA 1.4.7), playable.
 - `heart/` Practical 10, Heart dissection (CCEA 2.1.19), playable.
 - `studio/` Lab Studio: move, recolour and add models, then copy a layout code.
 - `models/` 3D models as glTF JSON with embedded data (one copy, shared by both pages).
