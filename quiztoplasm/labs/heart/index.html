@@ -1,7 +1,8 @@
 <!doctype html>
 <meta charset="utf-8">
-<meta name="robots" content="noindex,nofollow">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="A playable 3D school lab where you stand at a bench in gloves and dissect a heart for AS Biology. Find the outside features of a real sheep heart, squeeze the ventricles, cut it open with a scalpel, find the chambers, valves and blood vessels inside, compare with a real dissected cow heart and answer exam questions. A first-person dissection simulator.">
+<script data-goatcounter="https://thesciencerealms.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <title>Heart Dissection Lab</title>
 <meta name="claude:search" content="A playable 3D school lab where you stand at a bench in gloves and dissect a heart for AS Biology. Find the outside features of a real sheep heart, squeeze the ventricles, cut it open with a scalpel, find the chambers, valves and blood vessels inside, compare with a real dissected cow heart and answer exam questions. A first-person dissection simulator.">
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -60,7 +61,7 @@ select{font:15px Inter,system-ui,sans-serif;padding:8px;border-radius:10px;backg
 #load{position:fixed;inset:0;display:grid;place-items:center;background:#0b1622;z-index:9}
 #load div{text-align:center}#load b{font-size:20px}
 #load p{color:var(--muted);margin:6px 0 0}
-.credit{font-size:11px;color:var(--muted);margin-top:12px}
+.qback{display:block;width:max-content;font-size:12px;font-weight:800;color:#9fd3ff;text-decoration:none;margin-bottom:4px}.qback:hover{text-decoration:underline}.credit{font-size:11px;color:var(--muted);margin-top:12px}
 @media(max-width:700px){
 #hud{max-width:calc(100vw - 32px)}#hud h1{font-size:16px}
 #panel{top:auto;bottom:calc(10px + env(safe-area-inset-bottom,0px));right:16px;left:16px;width:auto}
@@ -70,14 +71,14 @@ select{font:15px Inter,system-ui,sans-serif;padding:8px;border-radius:10px;backg
 </style>
 <div id="load"><div><b>Setting up the lab…</b><p id="lp">0%</p></div></div>
 <div id="vig"></div><div id="lens" hidden style="position:fixed;inset:0;pointer-events:none;background:radial-gradient(circle at 50% 50%,transparent 0 min(38vw,38vh),#2b2b2b min(38vw,38vh),#111 calc(min(38vw,38vh) + 14px),rgba(5,12,20,.9) calc(min(38vw,38vh) + 15px))"></div>
-<div id="hud" class="card"><button class="minb" data-min="hud" aria-label="Minimise">–</button><small>QUIZTOPLASM · 3D PRACTICAL 10 · CCEA 2.1.19</small><h1>Heart dissection</h1>
+<div id="hud" class="card"><button class="minb" data-min="hud" aria-label="Minimise">–</button><a class="qback" href="../../">← Quiztoplasm</a><small>QUIZTOPLASM · 3D PRACTICAL 10 · CCEA 2.1.19</small><h1>Heart dissection</h1>
 <div class="chips"><span class="chip" id="c-coat">Lab coat</span><span class="chip" id="c-gog">Goggles</span><span class="chip" id="c-glo">Gloves</span><span class="chip" id="c-res">0 / 21 parts found</span></div></div>
 <div id="panel" class="card"><button class="minb" data-min="panel" aria-label="Minimise">–</button><div id="step"></div><div id="why"></div><div id="bar"><i></i></div><div id="acts"></div>
 <div id="tools"><button id="b-res">Checklist</button><button id="b-id">Exam questions</button><button id="b-lens">🔍 Hand lens</button><button id="b-insp">✋ Pick up heart</button><button id="b-view">Recentre view</button><button id="b-cam">View: Standing</button><button id="b-reset">Start again</button></div></div>
 <div id="toast"></div>
 <div class="ov" id="ov-res" hidden><div class="card"><h2>Dissection checklist</h2><p style="color:var(--muted);margin:0 0 10px">Every part you find is ticked off here, with what it does.</p><div id="rt"></div><p style="margin-top:12px"><button class="go" data-close>Back to the bench</button></p></div></div>
 <div class="ov" id="ov-id" hidden><div class="card"><h2>Exam questions</h2><p style="color:var(--muted);margin:0 0 6px">AS-style questions on the heart. Choose an answer to see if you are right.</p><div id="exam"></div><p style="margin-top:12px"><button data-close>Back to the bench</button></p>
-<p class="credit">3D models: real sheep heart by mtaesiri and the real opened heart by robstoll (Sketchfab, CC BY 4.0); metal tray by silvershieldassets (Sketchfab, CC BY 4.0); lab bench, fume hood, fridge, eye wash, skeleton, DNA and glucose by vinish.dev (CC BY 4.0); scalpel by Judith Solomon (Sketchfab, CC BY 4.0); heart section, forceps, scissors, hand lens, gloves, goggles, lab coat and salt lattice from mint.gg (CC0).</p></div></div>
+<p class="credit">3D models: real sheep heart by mtaesiri and the real opened heart by robstoll (Sketchfab, CC BY 4.0); metal tray by silvershieldassets (Sketchfab, CC BY 4.0); lab bench, fume hood, fridge, eye wash, skeleton, DNA and glucose by vinish.dev (CC BY 4.0); scalpel by Judith Solomon (Sketchfab, CC BY 4.0); heart section, forceps, scissors, hand lens, gloves, goggles, lab coat and salt lattice from mint.gg (CC0).<br>An educational project by Adrianna Kelly · 2026 · Independent project, not affiliated with CCEA or WJEC · Anonymous visit stats, no cookies</p></div></div>
 <script type="importmap">{"imports":{"three":"../vendor/three.module.min.js","three/addons/":"../vendor/addons/"}}</script>
 <script type="module">
 import * as THREE from 'three';import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';

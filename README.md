@@ -8,6 +8,7 @@ Free interactive AS revision for **Biology**, **Chemistry** and **Psychology**, 
 |---|---|---|
 | The Science Realms | Home | `index.html` |
 | Quiztoplasm | AS Biology (CCEA style) | `quiztoplasm/index.html` |
+| Quiztoplasm 3D labs | Biochemical tests, microscopy, heart dissection | `quiztoplasm/labs/` |
 | ChemQuest | AS Chemistry (CCEA style) | `chemquest/index.html` |
 | The Psycheverse | AS Psychology (WJEC style) | `psycheverse/index.html` |
 
@@ -23,6 +24,7 @@ Each realm is one self-contained HTML page (no server needed). The `src/` folder
 - `src/build/` – Quiztoplasm lab and game modules (`sims*.js`, `*.css`), patch scripts and Playwright play-through tests (`t*.js`).
 - `src/cq/` – ChemQuest modules; `build.py` assembles them.
 - `src/psy/` – Psycheverse data, notes and app; `build.py` assembles them.
+- `src/labs/` – 3D practical lab sources, build scripts and tests (see `quiztoplasm/labs/README.md`).
 - `src/realms/` – the Science Realms home page.
 - `src/artifact-versions/` – the pages as published on claude.ai before moving here.
 

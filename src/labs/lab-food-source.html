@@ -1,7 +1,4 @@
-<!doctype html>
 <meta charset="utf-8">
-<meta name="robots" content="noindex,nofollow">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Food Tests Lab</title>
 <meta name="claude:search" content="A playable 3D school science lab where you stand at a bench in gloves and run the AS Biology food tests: Benedict's, non-reducing sugar, iodine, biuret and the emulsion test on six mystery samples. Tap the bottles, water bath and tubes to do each step, record colour changes in a results table, then identify every sample and answer exam questions. Looks like a first-person lab simulator.">
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -78,7 +75,7 @@ select{font:15px Inter,system-ui,sans-serif;padding:8px;border-radius:10px;backg
 <div class="ov" id="ov-res" hidden><div class="card"><h2>Results table</h2><p style="color:var(--muted);margin:0 0 10px">Colour seen after each test. Run a test on a sample to fill its box.</p><div class="scroll"><table id="rt"></table></div><p style="margin-top:12px"><button class="go" data-close>Back to the bench</button></p></div></div>
 <div class="ov" id="ov-id" hidden><div class="card"><h2>Identify the samples</h2><p style="color:var(--muted);margin:0 0 6px">Use your results to name each mystery sample.</p><div id="idl"></div><div id="idmsg" style="margin:10px 0;font-weight:700"></div><p><button class="go" id="b-check">Check my answers</button> <button data-close>Back to the bench</button></p><div id="exam"></div>
 <p class="credit">3D models: lab bench, fume hood and fridge by vinish.dev (CC BY 4.0); gloves, goggles, water bath, wash bottle, lab coat from mint.gg (CC0); amber dropper bottles by 1catalogue on Sketchfab (CC BY 4.0); eye wash station by vinish.dev (CC BY 4.0); anatomical heart and full skeleton by vinish.dev (CC BY 4.0); DNA and glucose models by vinish.dev (CC BY 4.0); salt lattice from mint.gg (CC0); plastic tray by Aullwen on Sketchfab (CC BY 4.0).</p></div></div>
-<script type="importmap">{"imports":{"three":"../vendor/three.module.min.js","three/addons/":"../vendor/addons/"}}</script>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js","three/addons/":"./vendor/addons/"}}</script>
 <script type="module">
 import * as THREE from 'three';import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
 const $=id=>document.getElementById(id);const TOUCH=matchMedia('(pointer:coarse)').matches;const word=t=>TOUCH?t:t.replace(/\bTap\b/g,'Click').replace(/\btap\b/g,'click');
@@ -126,7 +123,7 @@ L.register(parser=>{parser.loadImageSource=function(si){const src=this.json.imag
 const toGLB=j=>{const b64=j.buffers[0].uri.split(',')[1];const bin=Uint8Array.from(atob(b64),c=>c.charCodeAt(0));delete j.buffers[0].uri;j.buffers[0].byteLength=bin.length;
  const enc=new TextEncoder().encode(JSON.stringify(j));const jl=Math.ceil(enc.length/4)*4,bl=Math.ceil(bin.length/4)*4;const buf=new ArrayBuffer(28+jl+bl);const dv=new DataView(buf),u8=new Uint8Array(buf);
  dv.setUint32(0,0x46546C67,true);dv.setUint32(4,2,true);dv.setUint32(8,buf.byteLength,true);dv.setUint32(12,jl,true);dv.setUint32(16,0x4E4F534A,true);u8.fill(32,20,20+jl);u8.set(enc,20);dv.setUint32(20+jl,bl,true);dv.setUint32(24+jl,0x004E4942,true);u8.set(bin,28+jl);return buf};
-const load=async n=>{const r=await fetch('../models/'+n+'.json');if(!r.ok)throw new Error(n+' '+r.status);const j=JSON.parse(await r.text());const g=await new Promise((ok,no)=>L.parse(toGLB(j),'',ok,no));
+const load=async n=>{const r=await fetch('mj/'+n+'.json');if(!r.ok)throw new Error(n+' '+r.status);const j=JSON.parse(await r.text());const g=await new Promise((ok,no)=>L.parse(toGLB(j),'',ok,no));
  g.scene.traverse(o=>{if(o.isMesh){o.castShadow=true;o.receiveShadow=true}});nDone++;$('lp').textContent=Math.round(nDone/NMOD*100)+'%';return g.scene};
 const box=o=>new THREE.Box3().setFromObject(o);const size=o=>box(o).getSize(new THREE.Vector3());
 const fitMax=(o,len)=>{const z=size(o);o.scale.multiplyScalar(len/Math.max(z.x,z.y,z.z));return o};

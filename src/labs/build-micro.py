@@ -1,66 +1,20 @@
-<!doctype html>
-<meta charset="utf-8">
-<meta name="robots" content="noindex,nofollow">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Microscopy Lab</title>
-<meta name="claude:search" content="A playable 3D school lab for AS Biology microscopy. Make a slide of onion epidermis stained with iodine, lower the coverslip, focus a light microscope at x40, x100 and x400 with the coarse and fine focus, calibrate the eyepiece graticule against a stage micrometer and measure a cell in micrometres. A first-person microscope simulator with exam questions.">
-<meta name="claude:viewport-fit-sides" content="cover">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
-<style>
-/* VOICE everyday learning, playful but exact
-   IDEA a first-person school practical: you are at the bench, gloved, following the method card
-   PICTURE the 3D bench itself fills the screen; the method card and results float over it
-   COLOUR warm lab: granite, oak, butter-yellow walls; ink #0b1622; accent yellow #ffd60a; green ticks
-   TYPE Inter 800 for headings, Inter for text
-   LAYOUT laptop: title chip top-left, method card top-right; phone: title top, method card as bottom sheet */
-:root{color-scheme:dark;--ink:#eaf2f8;--panel:rgba(11,22,34,.88);--acc:#ffd60a;--ok:#16a34a;--muted:#9fb3c8}
-*{box-sizing:border-box;min-width:0}
-[hidden]{display:none!important}
-html,body{height:100%;margin:0;overflow:hidden;background:#0b1622;color:var(--ink);font:15px/1.45 Inter,system-ui,sans-serif}
-canvas{display:block;touch-action:none}
-#vig{position:fixed;inset:0;pointer-events:none;box-shadow:inset 0 0 120px 30px rgba(170,215,255,.28);border-radius:56px;outline:12px solid rgba(40,70,100,.2);opacity:0;transition:opacity .8s}
-#vig.on{opacity:1}
-.card{background:var(--panel);border-radius:16px;padding:12px 16px;backdrop-filter:blur(6px)}
-#hud{position:fixed;left:calc(16px + env(safe-area-inset-left,0px));top:calc(14px + env(safe-area-inset-top,0px));max-width:340px}
-#hud,#panel{transition:opacity .2s}.minb{position:absolute;top:6px;right:8px;min-height:26px;padding:2px 9px;font-size:13px;background:#0f2a44}#hud,#panel{position:fixed;padding-right:44px}#hud.min .chips,#hud.min h1{display:none}#hud.min{padding:8px 44px 8px 12px}#panel.min #why,#panel.min #acts,#panel.min #tools,#panel.min #bar{display:none}#panel.min{padding:8px 44px 8px 12px}#panel.min #step{font-size:13px;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}
-#hud small{color:var(--acc);font-weight:800;font-size:11px;letter-spacing:.05em}
-#hud h1{margin:2px 0 6px;font-size:18px;line-height:1.15}
-.chips{display:flex;flex-wrap:wrap;gap:6px}
-.chip{border-radius:999px;padding:3px 10px;font-size:12px;font-weight:700;background:#334155;color:#cbd5e1}
-.chip.ok{background:var(--ok);color:#fff}
-#panel{position:fixed;right:calc(16px + env(safe-area-inset-right,0px));top:calc(14px + env(safe-area-inset-top,0px));width:min(440px,calc(100vw - 32px))}
-#step{font-size:15px}
-#step b{color:var(--acc)}
-#why{margin-top:6px;font-size:13px;color:#cfe3f3}
-#acts{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
-button{font:700 13px Inter,system-ui,sans-serif;border:0;border-radius:999px;padding:8px 14px;background:#1e3a5f;color:#fff;cursor:pointer;min-height:36px}
-button:hover{filter:brightness(1.15)}
-button.go{background:var(--acc);color:#0b1622}
-button:disabled{opacity:.45;cursor:default}
-#bar{height:6px;border-radius:6px;background:#1e293b;margin-top:8px;overflow:hidden;display:none}
-#bar i{display:block;height:100%;width:0;background:var(--acc)}
-#tools{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;border-top:1px solid #24405e;padding-top:10px}
-#tools button{background:#0f2a44}
-.ov{position:fixed;inset:0;background:rgba(5,12,20,.72);display:grid;place-items:center;padding:16px}
-.ov .card{width:min(720px,100%);max-height:calc(100% - 32px);overflow:auto;padding:18px 20px}
-.ov h2{margin:0 0 4px;font-size:22px}
-.scroll{overflow-x:auto}
-table{border-collapse:collapse;width:100%;font-size:13px}
-th,td{padding:7px 6px;text-align:left;border-bottom:1px solid #24405e;vertical-align:middle}
-th{color:var(--muted);font-weight:600}
-.sw{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1px solid rgba(255,255,255,.4)}
-.idrow{display:grid;grid-template-columns:70px 1fr;gap:10px;align-items:center;margin:8px 0}
-select{font:15px Inter,system-ui,sans-serif;padding:8px;border-radius:10px;background:#0f2a44;color:#fff;border:1px solid #2b4a6b;width:100%}
-.q{margin:14px 0}
-.q p{margin:0 0 6px;font-weight:600}
-.q button{display:block;width:100%;text-align:left;border-radius:10px;margin:5px 0;background:#0f2a44}
-.q button.right{background:var(--ok)}.q button.wrong{background:#b91c1c}
-#toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:#0b1622;border:1px solid var(--acc);color:#fff;border-radius:999px;padding:8px 16px;font-weight:700;font-size:13px;opacity:0;transition:opacity .3s;pointer-events:none;max-width:calc(100vw - 32px);text-align:center}
-#toast.on{opacity:1}
-#load{position:fixed;inset:0;display:grid;place-items:center;background:#0b1622;z-index:9}
-#load div{text-align:center}#load b{font-size:20px}
-#load p{color:var(--muted);margin:6px 0 0}
-#hud,#panel{z-index:5}#toast{z-index:6}.ov{z-index:8}
+import re
+S='/tmp/claude-0/s/271588687082/scratchpad'
+src=open(S+'/lab-food/index.html').read()
+L=src.split('\n')
+def seg(a,b):
+    i=next(k for k,l in enumerate(L) if l.startswith(a)); j=next(k for k,l in enumerate(L) if k>i and l.startswith(b)); return '\n'.join(L[i:j])
+head='\n'.join(L[:next(k for k,l in enumerate(L) if l.startswith('// ---------- data'))])
+head=head.replace('<title>Food Tests Lab</title>','<title>Microscopy Lab</title>')
+head=re.sub(r'<meta name="claude:search" content="[^"]*">','<meta name="claude:search" content="A playable 3D school lab for AS Biology microscopy. Make a slide of onion epidermis stained with iodine, lower the coverslip, focus a light microscope at x40, x100 and x400 with the coarse and fine focus, calibrate the eyepiece graticule against a stage micrometer and measure a cell in micrometres. A first-person microscope simulator with exam questions.">',head)
+head=head.replace('QUIZTOPLASM · 3D PRACTICAL 1 · CCEA 1.1.8</small><h1>Biochemical tests</h1>','QUIZTOPLASM · 3D PRACTICAL 5 · CCEA 1.4.7</small><h1>Microscopy and calibration</h1>')
+head=head.replace('<span class="chip" id="c-res">0 / 30 results</span>','<span class="chip" id="c-res">0 / 10 steps</span>')
+head=head.replace('<button id="b-res">Results table</button><button id="b-id">Identify samples</button>','<button id="b-res">My results</button><button id="b-id">Exam questions</button>')
+head=re.sub(r'<div class="ov" id="ov-res".*?</div></div>\n','<div class="ov" id="ov-res" hidden><div class="card"><h2>My results</h2><p style="color:var(--muted);margin:0 0 10px">Each step you finish is ticked off here, with the reason it matters.</p><div id="rt"></div><p style="margin-top:12px"><button class="go" data-close>Back to the bench</button></p></div></div>\n',head,flags=re.S)
+head=re.sub(r'<div class="ov" id="ov-id".*?</div></div>\n','<div class="ov" id="ov-id" hidden><div class="card"><h2>Exam questions</h2><p style="color:var(--muted);margin:0 0 6px">AS-style questions on microscopy. Choose an answer to see if you are right.</p><div id="exam"></div><p style="margin-top:12px"><button data-close>Back to the bench</button></p>\n<p class="credit">3D models: microscope, lab bench, fume hood, fridge, eye wash, skeleton, anatomical heart, DNA and glucose by vinish.dev (CC BY 4.0); purple onion by mjkzz, amber dropper bottle by 1catalogue, mounted needle recoloured from an awl by mnardia1996mor (all Sketchfab, CC BY 4.0); gloves, goggles, forceps, lab coat and salt lattice from mint.gg (CC0). Slides, coverslip, graticule and stage micrometer drawn in code.</p></div></div>\n',head,flags=re.S)
+head=head.replace('#tools{display:flex;gap:6px;','#tools{display:flex;flex-wrap:wrap;gap:6px;')
+# eyepiece overlay
+css=r"""#hud,#panel{z-index:5}#toast{z-index:6}.ov{z-index:8}
 #eye{position:fixed;z-index:3;left:calc((100vw - 470px)/2);top:50%;width:min(70vh,calc(100vw - 520px),560px);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;overflow:hidden;background:#000;box-shadow:0 0 0 10px #10202f,0 0 0 13px #3b4b5b,0 0 0 100vmax rgba(5,12,20,.86);touch-action:none;cursor:grab}
 #eye canvas{position:absolute;inset:0;width:100%;height:100%}
 #eyecap{position:fixed;z-index:4;left:calc((100vw - 470px)/2);transform:translateX(-50%);top:calc(50% + min(35vh,calc(50vw - 260px),280px) + 18px);background:#0b1622;border:1px solid var(--acc);color:#fff;border-radius:999px;padding:5px 14px;font-weight:800;font-size:13px;white-space:nowrap}
@@ -69,29 +23,11 @@ select{font:15px Inter,system-ui,sans-serif;padding:8px;border-radius:10px;backg
 #acts input{width:84px;font:700 14px Inter,sans-serif;border-radius:10px;border:1px solid #3b5670;background:#0b1622;color:#fff;padding:7px 8px}
 #panel,#eye{user-select:none;-webkit-user-select:none}
 @media(max-width:700px){#eye{left:50%;top:calc(14px + env(safe-area-inset-top,0px));transform:translateX(-50%);width:min(84vw,42vh)}#eyecap{left:50%;top:calc(14px + env(safe-area-inset-top,0px) + min(84vw,42vh) + 12px)}body.eyeon #hud,body.eyeon #tools{display:none}body.eyeon #panel{max-height:calc(100vh - min(84vw,42vh) - 80px);overflow:auto}body.eyeon .mrow b{min-width:0}body.eyeon #toast{top:auto;bottom:calc(100vh - min(84vw,42vh) - 70px)}}
-.credit{font-size:11px;color:var(--muted);margin-top:12px}
-@media(max-width:700px){
-#hud{max-width:calc(100vw - 32px)}#hud h1{font-size:16px}
-#panel{top:auto;bottom:calc(10px + env(safe-area-inset-bottom,0px));right:16px;left:16px;width:auto}
-#step{font-size:14px}#why{font-size:12px}
-#toast{bottom:auto;top:calc(110px + env(safe-area-inset-top,0px))}
-}
-</style>
-<div id="load"><div><b>Setting up the lab…</b><p id="lp">0%</p></div></div>
-<div id="vig"></div><div id="eye" hidden><canvas id="ev-s" width="600" height="600"></canvas><canvas id="ev-g" width="600" height="600"></canvas></div><div id="eyecap" hidden></div>
-<div id="hud" class="card"><button class="minb" data-min="hud" aria-label="Minimise">–</button><small>QUIZTOPLASM · 3D PRACTICAL 5 · CCEA 1.4.7</small><h1>Microscopy and calibration</h1>
-<div class="chips"><span class="chip" id="c-coat">Lab coat</span><span class="chip" id="c-gog">Goggles</span><span class="chip" id="c-glo">Gloves</span><span class="chip" id="c-res">0 / 10 steps</span></div></div>
-<div id="panel" class="card"><button class="minb" data-min="panel" aria-label="Minimise">–</button><div id="step"></div><div id="why"></div><div id="bar"><i></i></div><div id="acts"></div>
-<div id="tools"><button id="b-res">My results</button><button id="b-id">Exam questions</button><button id="b-view">Recentre view</button><button id="b-cam">View: Standing</button><button id="b-reset">Start again</button></div></div>
-<div id="toast"></div>
-<div class="ov" id="ov-res" hidden><div class="card"><h2>My results</h2><p style="color:var(--muted);margin:0 0 10px">Each step you finish is ticked off here, with the reason it matters.</p><div id="rt"></div><p style="margin-top:12px"><button class="go" data-close>Back to the bench</button></p></div></div>
-<div class="ov" id="ov-id" hidden><div class="card"><h2>Exam questions</h2><p style="color:var(--muted);margin:0 0 6px">AS-style questions on microscopy. Choose an answer to see if you are right.</p><div id="exam"></div><p style="margin-top:12px"><button data-close>Back to the bench</button></p>
-<p class="credit">3D models: microscope, lab bench, fume hood, fridge, eye wash, skeleton, anatomical heart, DNA and glucose by vinish.dev (CC BY 4.0); purple onion by mjkzz, amber dropper bottle by 1catalogue, mounted needle recoloured from an awl by mnardia1996mor (all Sketchfab, CC BY 4.0); gloves, goggles, forceps, lab coat and salt lattice from mint.gg (CC0). Slides, coverslip, graticule and stage micrometer drawn in code.</p></div></div>
-<script type="importmap">{"imports":{"three":"../vendor/three.module.min.js","three/addons/":"../vendor/addons/"}}</script>
-<script type="module">
-import * as THREE from 'three';import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
-const $=id=>document.getElementById(id);const TOUCH=matchMedia('(pointer:coarse)').matches;const word=t=>TOUCH?t:t.replace(/\bTap\b/g,'Click').replace(/\btap\b/g,'click');
-// ---------- data ----------
+"""
+head=head.replace('.credit{',css+'.credit{',1)
+head=head.replace('<div id="vig"></div>','<div id="vig"></div><div id="eye" hidden><canvas id="ev-s" width="600" height="600"></canvas><canvas id="ev-g" width="600" height="600"></canvas></div><div id="eyecap" hidden></div>')
+
+data=r"""// ---------- data ----------
 const STEPS=[['drop','Drop of iodine on the slide','A drop of iodine solution holds the tissue flat and stains it. Iodine makes the nuclei and cell walls show up yellow-brown.'],
  ['peel','Thin onion epidermis','The epidermis is one cell thick, so light can pass through it and you see single cells, not layers on top of each other.'],
  ['cover','Coverslip lowered at an angle','Lowering it at an angle with a mounted needle pushes the air out, so no air bubbles are trapped. It also keeps the tissue flat and stops it drying out.'],
@@ -113,57 +49,24 @@ QS.forEach(q=>{const right=q[1][q[2]],o=[...q[1]];for(let i=o.length-1;i>0;i--){
 let st={coat:0,gog:0,glo:0,phase:'safety',p:0,m:0,done:{},busy:0};
 const saved=window.claude?.hot?.data;if(saved&&saved.phase)Object.assign(st,saved,{busy:0});
 window.claude?.hot?.snapshot?.(()=>({coat:st.coat,gog:st.gog,glo:st.glo,phase:st.phase,p:st.p,m:st.m,done:st.done}));
+"""
+render=seg('// ---------- renderer','// ---------- bench objects')
+render=re.sub(r"let bench,glove,.*?;\ntry\{\[bench.*?\]=await Promise\.all\(\[.*?\]\.map\(load\)\)\}",
+ "let bench,glove,gogM,hood,fridge,eyeW,coatM,dHeart,dSalt,dDna,dGlu,dSkel,micro,onion,drop,twz,mneedle,cboard,bscal;\ntry{[bench,glove,gogM,hood,fridge,eyeW,coatM,dHeart,dSalt,dDna,dGlu,dSkel,micro,onion,drop,twz,mneedle,cboard,bscal]=await Promise.all(['v-lab-bench','m-disposable-nitrile-glove','m-lab-safety-goggles','v-fume-hood','v-lab-fridge','v-eyewash-station','m-white-lab-coat','anatomical-human-heart','salt-crystal-lattice-model','dna-double-helix-model','glucose-molecule-model','hanging-classroom-skeleton','v-microscope','s-onion','s-amber-dropper','m-medical-tweezers','s-mounted-needle','s-board','s-scalpel-blue'].map(load))}",render,flags=re.S)
+assert 'v-microscope' in render
+render=render.replace("['Benedict’s: blue → green → yellow →','              orange → brick red','Biuret: blue → lilac','Iodine: yellow-brown → blue-black','Emulsion: clear → milky'].forEach((t,i)=>g.fillText(t,40,160+i*62));g.fillStyle='#dc2626';g.fillText('Always include a water control!',40,500)",
+ "['Magnification = image ÷ actual','1 mm = 1000 µm','Calibrate at EVERY objective','Lower the coverslip at an angle'].forEach((t,i)=>g.fillText(t,40,160+i*62));g.fillStyle='#dc2626';g.fillText('No coarse focus at ×400!',40,470)")
+render=render.replace("g.fillText('Food tests',40,80)","g.fillText('Microscopy',40,80)")
+assert 'Microscopy' in render and 'No coarse' in render
+render=render.replace('const NMOD=16;','const NMOD=19;')
+render=render.replace("R.setPixelRatio(Math.min(devicePixelRatio,2));","R.autoClear=false;R.setPixelRatio(Math.min(devicePixelRatio,2));",1)
 
-// ---------- renderer ----------
-let R;try{R=new THREE.WebGLRenderer({antialias:true})}catch(e){$('load').hidden=false;$('load').innerHTML='<div style="max-width:420px;padding:20px"><b>3D isn’t switched on here</b><p>This lab needs WebGL (3D graphics). Try opening it in Chrome, Safari or Edge on a laptop or iPad, and check hardware acceleration is on.</p></div>';throw e}R.autoClear=false;R.setPixelRatio(Math.min(devicePixelRatio,2));R.setSize(innerWidth,innerHeight);R.toneMapping=THREE.ACESFilmicToneMapping;R.shadowMap.enabled=true;R.shadowMap.type=THREE.PCFSoftShadowMap;document.body.prepend(R.domElement);
-const S=new THREE.Scene();S.background=new THREE.Color(0xdfe7ee);S.environment=new THREE.PMREMGenerator(R).fromScene(new RoomEnvironment(),.04).texture;
-const C=new THREE.PerspectiveCamera(52,innerWidth/innerHeight,.02,60);S.add(C);
-const M=(c,o={})=>new THREE.MeshStandardMaterial({color:c,roughness:.6,...o});
-S.add(new THREE.HemisphereLight(0xffffff,0x8a9aa8,.7));
-const sun=new THREE.DirectionalLight(0xfff6e8,1.2);sun.position.set(-1.5,4,1);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);Object.assign(sun.shadow.camera,{left:-2,right:2,top:2,bottom:-2,near:.5,far:10});sun.shadow.bias=-.0004;S.add(sun);
-let sd=11;const rnd=()=>(sd=(sd*16807)%2147483647)/2147483647;
-const tex=(w,h,draw,rep)=>{const c=document.createElement('canvas');c.width=w;c.height=h;draw(c.getContext('2d'),w,h);const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;t.wrapS=t.wrapT=THREE.RepeatWrapping;if(rep)t.repeat.set(rep[0],rep[1]);t.anisotropy=8;return t};
-// room
-const fl=tex(512,512,(g,w,h)=>{const t=w/2;[[0,0,'#a39d94'],[t,t,'#a39d94'],[t,0,'#857f77'],[0,t,'#857f77']].forEach(([x,y,c])=>{g.fillStyle=c;g.fillRect(x,y,t,t)});for(let i=0;i<2500;i++){g.fillStyle=['#7b8590','#eef1f4','#9aa3ad','#5f6873'][(rnd()*4)|0];g.globalAlpha=.5;g.fillRect(rnd()*w,rnd()*h,1+rnd()*3,1+rnd()*1.5)}g.globalAlpha=1;g.strokeStyle='#6b665f';g.lineWidth=2;for(const p of [0,t]){g.beginPath();g.moveTo(p,0);g.lineTo(p,h);g.moveTo(0,p);g.lineTo(w,p);g.stroke()}},[23,23]);
-const floor=new THREE.Mesh(new THREE.PlaneGeometry(14,14),new THREE.MeshStandardMaterial({map:fl,roughness:.3}));floor.rotation.x=-Math.PI/2;floor.receiveShadow=true;S.add(floor);
-const wallT=tex(512,820,(g,w,h)=>{const sp=h*(1-1.15/3.2);g.fillStyle='#f6e7b0';g.fillRect(0,0,w,sp);g.fillStyle='#c4ad8f';g.fillRect(0,sp,w,h-sp);g.strokeStyle='#9c8466';g.lineWidth=2;const th=12,tw=34;for(let y=sp,row=0;y<h;y+=th,row++){g.beginPath();g.moveTo(0,y);g.lineTo(w,y);g.stroke();for(let x=(row%2)*tw/2;x<w;x+=tw){g.beginPath();g.moveTo(x,y);g.lineTo(x,y+th);g.stroke()}}g.fillStyle='#a8743f';g.fillRect(0,sp-10,w,12)},[7,1]);
-const wall=(w,h,x,z,ry)=>{const m=new THREE.Mesh(new THREE.PlaneGeometry(w,h),new THREE.MeshStandardMaterial({map:wallT,roughness:.85}));m.position.set(x,h/2,z);m.rotation.y=ry;S.add(m)};
-wall(14,3.2,0,-.62,0);wall(14,3.2,-3.2,3,Math.PI/2);wall(14,3.2,3.4,3,-Math.PI/2);
-// loading
-const L=new GLTFLoader();let nDone=0;const NMOD=19;
-L.register(parser=>{parser.loadImageSource=function(si){const src=this.json.images[si];return this.getDependency('bufferView',src.bufferView).then(bv=>createImageBitmap(new Blob([bv],{type:src.mimeType}),{premultiplyAlpha:'none',colorSpaceConversion:'none'})).then(b=>{const t=new THREE.Texture(b);t.needsUpdate=true;return t})};return {name:'inlineImages'}});
-const toGLB=j=>{const b64=j.buffers[0].uri.split(',')[1];const bin=Uint8Array.from(atob(b64),c=>c.charCodeAt(0));delete j.buffers[0].uri;j.buffers[0].byteLength=bin.length;
- const enc=new TextEncoder().encode(JSON.stringify(j));const jl=Math.ceil(enc.length/4)*4,bl=Math.ceil(bin.length/4)*4;const buf=new ArrayBuffer(28+jl+bl);const dv=new DataView(buf),u8=new Uint8Array(buf);
- dv.setUint32(0,0x46546C67,true);dv.setUint32(4,2,true);dv.setUint32(8,buf.byteLength,true);dv.setUint32(12,jl,true);dv.setUint32(16,0x4E4F534A,true);u8.fill(32,20,20+jl);u8.set(enc,20);dv.setUint32(20+jl,bl,true);dv.setUint32(24+jl,0x004E4942,true);u8.set(bin,28+jl);return buf};
-const load=async n=>{const r=await fetch('../models/'+n+'.json');if(!r.ok)throw new Error(n+' '+r.status);const j=JSON.parse(await r.text());const g=await new Promise((ok,no)=>L.parse(toGLB(j),'',ok,no));
- g.scene.traverse(o=>{if(o.isMesh){o.castShadow=true;o.receiveShadow=true}});nDone++;$('lp').textContent=Math.round(nDone/NMOD*100)+'%';return g.scene};
-const box=o=>new THREE.Box3().setFromObject(o);const size=o=>box(o).getSize(new THREE.Vector3());
-const fitMax=(o,len)=>{const z=size(o);o.scale.multiplyScalar(len/Math.max(z.x,z.y,z.z));return o};
-const place=(o,x,y,z,ry=0)=>{o.rotation.y=ry;o.updateMatrixWorld(true);const b=box(o);o.position.x+=x-(b.min.x+b.max.x)/2;o.position.z+=z-(b.min.z+b.max.z)/2;o.position.y+=y-b.min.y;S.add(o);return o};
-const tag=(t,x,y,z,bg='#ffd60a',sc=1)=>{const cv=document.createElement('canvas');cv.height=72;const g0=cv.getContext('2d');g0.font='800 34px Inter,system-ui,sans-serif';cv.width=Math.max(120,Math.ceil(g0.measureText(t).width)+44);const g=cv.getContext('2d');g.fillStyle=bg;g.beginPath();g.roundRect(4,4,cv.width-8,64,32);g.fill();g.fillStyle='#0b1622';g.font='800 34px Inter,system-ui,sans-serif';g.textAlign='center';g.textBaseline='middle';g.fillText(t,cv.width/2,38);const sp=new THREE.Sprite(new THREE.SpriteMaterial({map:new THREE.CanvasTexture(cv),depthTest:false,toneMapped:false}));sp.scale.set(.075*cv.width/256*sc,.021*sc,1);sp.position.set(x,y,z);sp.renderOrder=9;S.add(sp);return sp};
-let bench,glove,gogM,hood,fridge,eyeW,coatM,dHeart,dSalt,dDna,dGlu,dSkel,micro,onion,drop,twz,mneedle,cboard,bscal;
-try{[bench,glove,gogM,hood,fridge,eyeW,coatM,dHeart,dSalt,dDna,dGlu,dSkel,micro,onion,drop,twz,mneedle,cboard,bscal]=await Promise.all(['v-lab-bench','m-disposable-nitrile-glove','m-lab-safety-goggles','v-fume-hood','v-lab-fridge','v-eyewash-station','m-white-lab-coat','anatomical-human-heart','salt-crystal-lattice-model','dna-double-helix-model','glucose-molecule-model','hanging-classroom-skeleton','v-microscope','s-onion','s-amber-dropper','m-medical-tweezers','s-mounted-needle','s-board','s-scalpel-blue'].map(load))}catch(e){$('load').innerHTML='<div><b>The lab could not load.</b><p>Check your connection and refresh.</p><p style="font-size:12px">'+String(e&&e.message||e).slice(0,120).replace(/[<>&]/g,'')+'</p></div>';throw e}
-S.add(bench);bench.updateMatrixWorld(true);
-const TOP=(()=>{const h=new THREE.Raycaster(new THREE.Vector3(-.3,1.2,.2),new THREE.Vector3(0,-1,0)).intersectObject(bench,true)[0];return h?h.point.y:.89})();
-place(hood,-2.35,0,-.2);place(fridge,2.75,0,.1,-Math.PI/2);
-// bench theme
-{const gran=tex(1024,1024,(g,w,h)=>{g.fillStyle='#2f2b28';g.fillRect(0,0,w,h);const cols=['#e8e1d3','#b9a68a','#8c7a68','#c79a5a','#5d5751','#1b1917'];for(let i=0;i<16000;i++){g.fillStyle=cols[(rnd()*cols.length)|0];g.globalAlpha=.3+rnd()*.5;g.beginPath();g.arc(rnd()*w,rnd()*h,rnd()<.03?2.5+rnd()*3:.5+rnd()*1.4,0,7);g.fill()}g.globalAlpha=1});
- const oak=tex(512,512,(g,w,h)=>{g.fillStyle='#d9b382';g.fillRect(0,0,w,h);for(let i=0;i<140;i++){const x=rnd()*w;g.strokeStyle=`rgba(${120+rnd()*40|0},${80+rnd()*30|0},${40+rnd()*20|0},${.15+rnd()*.25})`;g.lineWidth=.6+rnd()*2.2;g.beginPath();g.moveTo(x,0);for(let y=0;y<=h;y+=16)g.lineTo(x+Math.sin(y*.02+i)*6,y);g.stroke()}},[2,2]);
- const v=new THREE.Vector3();
- bench.traverse(o=>{if(!o.isMesh)return;const n=o.material.name;if(['Glass','Liquid_Red','Liquid_Purple'].includes(n)){o.visible=false;return}
-  const uv=(sx,a)=>{const g=o.geometry,p=g.attributes.position,u=new Float32Array(p.count*2);for(let i=0;i<p.count;i++){v.fromBufferAttribute(p,i).applyMatrix4(o.matrixWorld);u[i*2]=v[a[0]]*sx;u[i*2+1]=v[a[1]]*sx}g.setAttribute('uv',new THREE.BufferAttribute(u,2))};
-  if(n==='Epoxy_Black'){uv(3,['x','z']);o.material=new THREE.MeshStandardMaterial({map:gran,roughness:.32,envMapIntensity:.4})}
-  else if(n==='Cabinet'){uv(1.5,['x','y']);o.material=new THREE.MeshStandardMaterial({map:oak,roughness:.55})}
-  else if(n==='Paint_Grey'){o.material=new THREE.MeshStandardMaterial({color:0x3b3f45,roughness:.45})}
-  else o.material.envMapIntensity=.4});
- const wb=tex(1024,600,(g,w,h)=>{g.fillStyle='#fbfdff';g.fillRect(0,0,w,h);g.font='bold 54px "Comic Sans MS",Inter,sans-serif';g.fillStyle='#1d4ed8';g.fillText('Microscopy',40,80);g.font='36px "Comic Sans MS",Inter,sans-serif';g.fillStyle='#111827';['Magnification = image ÷ actual','1 mm = 1000 µm','Calibrate at EVERY objective','Lower the coverslip at an angle'].forEach((t,i)=>g.fillText(t,40,160+i*62));g.fillStyle='#dc2626';g.fillText('No coarse focus at ×400!',40,470)});
- const wbm=new THREE.Mesh(new THREE.BoxGeometry(1.7,1,.03),[M(0xffffff),M(0xffffff),M(0xffffff),M(0xffffff),new THREE.MeshStandardMaterial({map:wb,roughness:.25}),M(0xffffff)]);wbm.position.set(-3.18,1.55,.95);wbm.rotation.y=Math.PI/2;S.add(wbm)}
-// ---------- bench objects ----------
+bench=r"""// ---------- bench objects ----------
 const clickable=[];const reg=(o,id)=>{o.userData.id=id;clickable.push(o);return o};
 const layFlat=(o,len,x,z,ry)=>{let s=size(o);if(s.x<=s.y&&s.x<=s.z)o.rotation.z=Math.PI/2;else if(s.z<=s.y&&s.z<=s.x)o.rotation.x=Math.PI/2;o.updateMatrixWorld(true);s=size(o);o.scale.multiplyScalar(len/Math.max(s.x,s.z));o.traverse(m=>{if(m.isMesh)m.castShadow=true});const g=new THREE.Group();g.add(o);return place(g,x,TOP,z,ry)};
 // microscope
-const MX=.02,MZ=-.11,MRY=0;const microG=new THREE.Group();fitMax(micro,.34);microG.add(micro);place(microG,MX,TOP,MZ,MRY);reg(microG,'micro');const microTag=tag('Microscope',MX,TOP+.39,MZ,'#e0f2fe',.9);
-const STAGE=new THREE.Vector3(MX,TOP+.146,-.095);
+const MX=.02,MZ=-.11,MRY=MRY0;const microG=new THREE.Group();fitMax(micro,.34);microG.add(micro);place(microG,MX,TOP,MZ,MRY);reg(microG,'micro');const microTag=tag('Microscope',MX,TOP+.39,MZ,'#e0f2fe',.9);
+const STAGE=STAGE0;
 // glass slides + coverslip
 const glassS=new THREE.MeshStandardMaterial({color:0xe6f4fb,roughness:.05,transparent:true,opacity:.55});
 const mkSlide=()=>{const g=new THREE.Group();const sl=new THREE.Mesh(new THREE.BoxGeometry(.075,.0015,.025),glassS);sl.position.y=.00075;g.add(sl);const fr=new THREE.Mesh(new THREE.BoxGeometry(.02,.0017,.025),M(0xfafafa,{roughness:.8}));fr.position.set(-.0275,.0009,0);g.add(fr);g.traverse(o=>{if(o.isMesh)o.castShadow=true});return g};
@@ -199,39 +102,19 @@ const NDL=new THREE.Group();{mneedle.scale.multiplyScalar(.1133/size(mneedle).x)
 // forceps + lens tissue
 const twzG=layFlat(twz,.11,.188,.095,1.138);const twzHome=twzG.position.clone();tag('Forceps',.188,TOP+.03,.095,'#e0f2fe',.75);
 const tissue=new THREE.Mesh(new THREE.BoxGeometry(.1,.002,.08),M(0xffffff,{roughness:1}));tissue.position.set(.41,TOP+.001,.07);tissue.rotation.y=.2;S.add(tissue);tag('Lens tissue',.41,TOP+.03,.07,'#f1f5f9',.75);
+"""
+safety=seg('// safety kit: goggles','// ---------- camera framing')
+safety=safety.replace("place(gogG,-.184,TOP,.252,.25)","place(gogG,.254,TOP,-.052,-.535)").replace("tag('Goggles',-.184,TOP+.07,.252,'#fde68a')","tag('Goggles',.254,TOP+.07,-.052,'#fde68a')")
+assert '.254,TOP,-.052' in safety
+safety=safety.replace("const RH=hand(1),LH=hand(-1);","const RH=hand(1),LH=hand(-1);const L1=o=>o.traverse(m=>m.layers.set(1));L1(RH);L1(LH);S.traverse(o=>{if(o.isLight)o.layers.enableAll()});")
+camera=seg('// ---------- camera framing','// ---------- tweens')
+camera=camera.replace("let LEANK=0;const LEANT=new THREE.Vector3();","").replace("if(LEANK>0)P0.lerp(LEANT,LEANK);","")
+camera=camera.replace("let view='Standing';","let view='Close';let ZOOM=1;const LEANT=new THREE.Vector3();").replace("C.position.copy(P0);","if(ZOOM>1)P0.lerp(LEANT,(ZOOM-1)/2.6*.62);C.position.copy(P0);")
+assert 'ZOOM' in camera
+tweens=seg('// ---------- tweens','// ---------- UI')
+tweens=re.sub(r"const OFFR=.*?(?=const reach=)","",tweens,flags=re.S)
 
-// safety kit: goggles + glove box
-fitMax(gogM,.13);const gogG=new THREE.Group();gogG.add(gogM);place(gogG,.254,TOP,-.052,-.535);reg(gogG,'goggles');const gogTag=tag('Goggles',.254,TOP+.07,-.052,'#fde68a');
-const gboxG=new THREE.Group();{const fr=tex(512,160,(g,w,h)=>{g.fillStyle='#f8fafc';g.fillRect(0,0,w,h);g.fillStyle='#2563eb';g.fillRect(0,h*.52,w,h*.48);g.fillStyle='#0f172a';g.font='800 46px Inter,sans-serif';g.textAlign='center';g.fillText('NITRILE GLOVES',w/2,h*.4);g.fillStyle='#fff';g.font='700 34px Inter,sans-serif';g.fillText('Powder-free · Size M',w/2,h*.83)});
- const tp=tex(512,256,(g,w,h)=>{g.fillStyle='#f8fafc';g.fillRect(0,0,w,h);g.fillStyle='#cbd5e1';g.beginPath();g.ellipse(w/2,h/2,w*.32,h*.28,0,0,7);g.fill();g.fillStyle='#1e293b';g.beginPath();g.ellipse(w/2,h/2,w*.29,h*.22,0,0,7);g.fill()});
- const pl=M(0xf8fafc,{roughness:.55});const bm=new THREE.Mesh(new THREE.BoxGeometry(.2,.075,.105),[pl,pl,new THREE.MeshStandardMaterial({map:tp}),pl,new THREE.MeshStandardMaterial({map:fr}),pl]);bm.position.y=.0375;bm.castShadow=true;gboxG.add(bm);
- const tuft=glove.clone(true);fitMax(tuft,.11);tuft.scale.z*=.35;tuft.traverse(o=>{if(o.isMesh){o.material=o.material.clone();o.material.side=THREE.DoubleSide}});const tw=new THREE.Group();tw.add(tuft);tuft.position.y=.04;tw.position.set(0,.071,-.005);tw.rotation.set(1.25,0,.08);gboxG.add(tw)}
-gboxG.position.set(.038,TOP+.43,-.161);gboxG.rotation.y=.12;S.add(reg(gboxG,'gloves'));
-{const e=eyeW.clone(true);const g=new THREE.Group();g.add(e);place(g,1.546,0,-.053,0)}
-[[dHeart,.24,-.604,TOP+.43,-.232,0],[dSalt,.091,-.453,TOP+.43,-.157,-1.047],[dDna,.292,1.045,TOP+.43,-.184,0],[dGlu,.22,.696,TOP+.43,-.169,.262],[dSkel,1.63,2.6,0,.942,-1.571]].forEach(([m,sz,x,y,z,ry])=>{fitMax(m,sz);const g=new THREE.Group();g.add(m);place(g,x,y,z,ry)});
-const coatG=new THREE.Group();{const c=coatM.clone(true);fitMax(c,.95*1.21);coatG.add(c);place(coatG,2.099,TOP-.34,-.55,0);reg(coatG,'coat')}const coatTag=tag('Lab coat',2.099,TOP+.78,-.5,'#fde68a');
-// gloved hands (hidden until gloves on)
-const hand=side=>{const g=glove.clone(true);fitMax(g,.2);const p=new THREE.Group();p.add(g);g.rotation.x=-Math.PI/2;g.rotation.y=Math.PI*side;if(side<0)g.scale.x*=-1;g.traverse(o=>{if(o.isMesh){o.material=o.material.clone();o.material.side=THREE.DoubleSide;o.castShadow=true}});const coat=new THREE.MeshStandardMaterial({color:0xf8fafc,roughness:.8});const skin=new THREE.MeshStandardMaterial({color:0x8fb4ea,roughness:.5});
- const cuff=new THREE.Mesh(new THREE.CylinderGeometry(.032,.036,.08,24),skin);cuff.rotation.x=Math.PI/2;cuff.position.set(0,-.004,.11);p.add(cuff);
- const sl=new THREE.Mesh(new THREE.CylinderGeometry(.045,.06,.5,24),coat);sl.rotation.x=Math.PI/2;sl.position.set(0,-.01,.38);p.add(sl);
- const hem=new THREE.Mesh(new THREE.TorusGeometry(.046,.006,8,24),new THREE.MeshStandardMaterial({color:0xe2e8f0,roughness:.7}));hem.position.set(0,-.01,.135);p.add(hem);
- p.visible=false;C.add(p);return p};
-const RH=hand(1),LH=hand(-1);const L1=o=>o.traverse(m=>m.layers.set(1));L1(RH);L1(LH);S.traverse(o=>{if(o.isLight)o.layers.enableAll()});const HOME_R=new THREE.Vector3(.15,-.095,-.43),HOME_L=new THREE.Vector3(-.15,-.095,-.43);
-RH.position.copy(HOME_R);RH.rotation.set(.45,.35,.15);LH.position.copy(HOME_L);LH.rotation.set(.45,-.35,-.15);
-// hint arrow
-let arrow=tag('▼ here',0,0,0,'#ffd60a',1.1);arrow.visible=false;const setArrow=t=>{if(arrow.userData.t===t)return;const v=arrow.visible;S.remove(arrow);arrow=tag(t,0,0,0,'#ffd60a',1.1);arrow.userData.t=t;arrow.visible=v};
-// ---------- camera framing ----------
-let yaw=0,pitch=0;const P0=new THREE.Vector3();const VIEWS={Close:[.42,.5,55],Standing:[.5,.78,58],Wide:[.78,1.2,60]};let view='Close';let ZOOM=1;const LEANT=new THREE.Vector3();const frame=()=>{const narrow=innerWidth<700,port=innerWidth<innerHeight,V=VIEWS[view];C.aspect=innerWidth/innerHeight;C.fov=narrow?(port?76:62):V[2];P0.set(0,TOP+(port?V[0]+.1:V[0]),port?V[1]+.05:V[1]);if(ZOOM>1)P0.lerp(LEANT,(ZOOM-1)/2.6*.62);C.position.copy(P0);pitch=Math.max(.15,Math.min(1.25,pitch));yaw=Math.max(-1.2,Math.min(1.2,yaw));
- C.rotation.set(0,0,0);C.rotation.order='YXZ';C.rotation.y=yaw;C.rotation.x=-pitch;C.updateProjectionMatrix();R.setSize(innerWidth,innerHeight)};
-const homeView=()=>{pitch=Math.atan2(P0.y-TOP,P0.z+.02)||.7;yaw=0};
-frame();homeView();frame();addEventListener('resize',frame);
-// ---------- tweens ----------
-const tw=[];const tween=(dur,fn)=>new Promise(r=>tw.push({t0:performance.now(),dur,fn,r}));
-const ease=t=>t<.5?2*t*t:1-(-2*t+2)**2/2;
-const moveTo=(o,to,dur=600,lift=.08)=>{const from=o.position.clone();return tween(dur,t=>{const e=ease(t);o.position.lerpVectors(from,to,e);o.position.y+=Math.sin(Math.PI*e)*lift})};
-const colorTo=(m,c,dur=1200,op)=>{const a=m.color.clone(),b=new THREE.Color(c),oa=m.opacity;return tween(dur,t=>{m.color.lerpColors(a,b,t);if(op!=null)m.opacity=oa+(op-oa)*t})};
-
-// ---------- eyepiece view ----------
+ui=r"""// ---------- eyepiece view ----------
 const MS={obj:40,f:40,light:.7,sx:60,sy:40,slide:'onion',m0:200};
 const EV=$('ev-s'),EG=$('ev-g'),ev=EV.getContext('2d'),eg=EG.getContext('2d');
 const CELLS=[];{let s=7;const r=()=>(s=(s*16807)%2147483647)/2147483647;
@@ -394,10 +277,18 @@ $('b-reset').onclick=resetAll;
 if(st.coat){coatG.visible=false;coatTag.visible=false}if(st.gog){gogG.visible=false;gogTag.visible=false;$('vig').classList.add('on')}if(st.glo){RH.visible=LH.visible=true}
 if(['cal','meas'].includes(st.phase)){st.phase='cal'}setVis();if(st.phase==='cal'){delete st.done.cal;delete st.done.epu;delete st.done.len}
 ui();$('load').hidden=true;window.READY=1;setTimeout(()=>toast(TOUCH?'Drag to look around the lab':'Click and drag to look around the lab'),700);
-
-// ---------- loop ----------
-(function f(now){requestAnimationFrame(f);now=performance.now();for(let i=tw.length-1;i>=0;i--){const w=tw[i];const t=Math.min(1,(now-w.t0)/w.dur);w.fn(t);if(t>=1){tw.splice(i,1);w.r()}}
- if(arrow.visible)arrow.position.y=arrow.userData.y+Math.abs(Math.sin(now/300))*.012;R.clear();C.layers.set(0);R.render(S,C);if(!EYE){R.clearDepth();const bg=S.background;S.background=null;C.layers.set(1);R.render(S,C);S.background=bg;C.layers.set(0)}})();
-document.querySelectorAll('.minb').forEach(b=>{const el=$(b.dataset.min);const set=m=>{el.classList.toggle('min',m);b.textContent=m?'+':'–';b.setAttribute('aria-label',m?'Show':'Minimise');try{localStorage.setItem('min-'+b.dataset.min,m?'1':'')}catch(e){}};try{if(localStorage.getItem('min-'+b.dataset.min))set(true)}catch(e){}b.onclick=()=>set(!el.classList.contains('min'))});
-window.LAB={probe:()=>{const out=[];for(const h of [.10,.14,.18,.2])for(const z of [-.16,-.13,-.1,-.08,-.06]){const r=new THREE.Raycaster(new THREE.Vector3(MX,TOP+h,MZ+z+.11),new THREE.Vector3(0,-1,0));const x=r.intersectObject(microG,true)[0];out.push([h,z,x?+(x.point.y-TOP).toFixed(3):null])}return out},look:(y,p)=>{yaw=y;pitch=p;frame()},act,st:()=>st,ui,MS,drawEye,openEye,box:id=>{const o=clickable.find(c=>c.userData.id===id);const b=box(o);return [b.min.toArray(),b.max.toArray()]},click:id=>{const o=clickable.find(c=>c.userData.id===id);const c=box(o).getCenter(new THREE.Vector3()).project(C);return [(c.x+1)/2*innerWidth,(1-c.y)/2*innerHeight]}};
-</script>
+"""
+tail=seg('// ---------- loop','</script>')
+tail=tail.replace("R.render(S,C)})();","R.clear();C.layers.set(0);R.render(S,C);if(!EYE){R.clearDepth();const bg=S.background;S.background=null;C.layers.set(1);R.render(S,C);S.background=bg;C.layers.set(0)}})();")
+assert 'clearDepth' in tail
+tail=re.sub(r"window\.LAB=\{.*?\};","window.LAB={probe:()=>{const out=[];for(const h of [.10,.14,.18,.2])for(const z of [-.16,-.13,-.1,-.08,-.06]){const r=new THREE.Raycaster(new THREE.Vector3(MX,TOP+h,MZ+z+.11),new THREE.Vector3(0,-1,0));const x=r.intersectObject(microG,true)[0];out.push([h,z,x?+(x.point.y-TOP).toFixed(3):null])}return out},look:(y,p)=>{yaw=y;pitch=p;frame()},act,st:()=>st,ui,MS,drawEye,openEye,box:id=>{const o=clickable.find(c=>c.userData.id===id);const b=box(o);return [b.min.toArray(),b.max.toArray()]},click:id=>{const o=clickable.find(c=>c.userData.id===id);const c=box(o).getCenter(new THREE.Vector3()).project(C);return [(c.x+1)/2*innerWidth,(1-c.y)/2*innerHeight]}};",tail,flags=re.S)
+assert 'drawEye,openEye' in tail
+tweens=re.sub(r"const reach=async obj=>\{.*?HOME_R,ease\(t\)\)\)\};","",tweens)
+rest='\n'.join(L[next(k for k,l in enumerate(L) if l.startswith('</script>')):])
+import sys
+MRY0=sys.argv[1] if len(sys.argv)>1 else '0'
+STAGE0=sys.argv[2] if len(sys.argv)>2 else 'new THREE.Vector3(MX,TOP+.12,MZ+.03)'
+bench=bench.replace('MRY0',MRY0).replace('STAGE0',STAGE0)
+out='\n'.join([head,data,render,bench,safety,camera,tweens,ui,tail,rest])
+open(S+'/lab-micro/index.html','w').write(out)
+print(len(out))
