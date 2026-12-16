@@ -10,8 +10,7 @@ await p.click('[data-a=balance]');await W();await shot('2');await p.click('[data
 await p.click('[data-a=watch]');await W();await shot('4');await p.click('[data-a=balance]');await W();await shot('5');
 await p.click('#b-plot');await p.waitForTimeout(400);await p.evaluate(()=>LAB.gclick(.2));await p.waitForTimeout(200);await p.evaluate(()=>LAB.gclick(.31));await p.waitForTimeout(300);await shot('6');
 await p.click('[data-psi="about −1450 kPa"]');await p.click('[data-psi="about −890 kPa"]');await p.waitForTimeout(300);await shot('7');await p.click('#ov-g [data-close]');
-await p.click('[data-a=onion]');await W();await p.click('[data-a=micro]');await W();await p.evaluate(()=>LAB.mark(2,LAB.truth(2).slice(0,4)));await shot('8');
-await p.click('[data-a=count]');await W();await p.evaluate(()=>LAB.mark(2,LAB.truth(2)));await p.click('[data-a=count]');await W();await p.evaluate(()=>LAB.mark(3,LAB.truth(3)));await shot('9');await p.click('[data-a=count]');await W();
+await p.click('[data-a=onion]');await W();await p.click('[data-a=micro]');await W();await p.evaluate(()=>LAB.mark(2,7));await shot('8');await p.click('[data-a=count]');await W();await p.evaluate(()=>LAB.mark(3,5));await p.click('[data-a=count]');await W();await p.evaluate(()=>LAB.mark(3,17));await shot('9');await p.click('[data-a=count]');await W();
 await p.click('[data-inc="0.46"]');await p.waitForTimeout(200);await shot('10');await p.click('[data-psis="about −1300 kPa"]');await p.waitForTimeout(200);
 console.log('end',JSON.stringify(await p.evaluate(()=>[LAB.st().phase,Object.keys(LAB.st().done).length,Object.keys(LAB.st().done)])));
 await p.click('[data-a=results]');await p.waitForTimeout(300);await shot('11');

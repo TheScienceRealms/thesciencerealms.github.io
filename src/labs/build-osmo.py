@@ -11,7 +11,7 @@ head=head.replace('QUIZTOPLASM · 3D PRACTICAL 1 · CCEA 1.1.8</small><h1>Bioche
 head=head.replace('<span class="chip" id="c-res">0 / 30 results</span>','<span class="chip" id="c-res">0 / 12 steps</span>')
 head=head.replace('<button id="b-res">Results table</button><button id="b-id">Identify samples</button>','<button id="b-res">My results</button><button id="b-id">Exam questions</button>')
 head=re.sub(r'<div class="ov" id="ov-res".*?</div></div>\n','<div class="ov" id="ov-res" hidden><div class="card"><h2>My results</h2><div id="rt"></div><p style="margin-top:12px"><button class="go" data-close>Back to the bench</button></p></div></div>\n<div class="ov" id="ov-g" hidden><div class="card"><h2>Plot your results</h2><p id="gtxt" style="margin:0 0 8px"></p><canvas id="gcv" width="680" height="430" style="width:100%;max-width:680px;touch-action:none;cursor:crosshair;background:#fff;border-radius:10px;display:block"></canvas><div id="gacts" style="display:flex;flex-wrap:wrap;gap:6px;margin-top:10px"></div><div id="gtab"></div><p style="margin-top:12px"><button data-close>Back to the bench</button></p></div></div>\n',head,flags=re.S)
-head=re.sub(r'<div class="ov" id="ov-id".*?</div></div>\n','<div class="ov" id="ov-id" hidden><div class="card"><h2>Exam questions</h2><p style="color:var(--muted);margin:0 0 6px">AS-style questions on water potential. Choose an answer to see if you are right.</p><div id="exam"></div><p style="margin-top:12px"><button data-close>Back to the bench</button></p>\n<p class="credit">3D models: microscope, lab bench, fume hood, fridge, eye wash, skeleton, anatomical heart, DNA, glucose and test tube rack by vinish.dev (CC BY 4.0); potato by Blender3D, purple onion by mjkzz, cutting board by marcosramone25, scalpel by Judith Solomon (all Sketchfab, CC BY 4.0); gloves, goggles, digital balance, stopwatch, lab coat and salt lattice from mint.gg (CC0). Cork borer, ruler, boiling tubes, dishes and onion cells drawn in code.</p></div></div>\n',head,flags=re.S)
+head=re.sub(r'<div class="ov" id="ov-id".*?</div></div>\n','<div class="ov" id="ov-id" hidden><div class="card"><h2>Exam questions</h2><p style="color:var(--muted);margin:0 0 6px">AS-style questions on water potential. Choose an answer to see if you are right.</p><div id="exam"></div><p style="margin-top:12px"><button data-close>Back to the bench</button></p>\n<p class="credit">3D models: microscope, lab bench, fume hood, fridge, eye wash, skeleton, anatomical heart, DNA, glucose and test tube rack by vinish.dev (CC BY 4.0); potato by Blender3D, purple onion by mjkzz, cutting board by marcosramone25, scalpel by Judith Solomon (all Sketchfab, CC BY 4.0); gloves, goggles, digital balance, stopwatch, lab coat and salt lattice from mint.gg (CC0). Red onion plasmolysis photos: time-lapse by Gabe Classon (Wikimedia Commons, CC0). Cork borer, ruler, boiling tubes and dishes drawn in code.</p></div></div>\n',head,flags=re.S)
 head=head.replace('#tools{display:flex;gap:6px;','#tools{display:flex;flex-wrap:wrap;gap:6px;')
 css=r"""#hud,#panel{z-index:5}#toast{z-index:6}.ov{z-index:8}
 #eye{position:fixed;z-index:3;left:calc((100vw - 470px)/2);top:50%;width:min(70vh,calc(100vw - 520px),560px);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;overflow:hidden;background:#000;box-shadow:0 0 0 10px #10202f,0 0 0 13px #3b4b5b,0 0 0 100vmax rgba(5,12,20,.86);touch-action:none;cursor:pointer}
@@ -31,7 +31,6 @@ head=head.replace('<div id="vig"></div>','<div id="vig"></div><div id="eye" hidd
 data=r"""// ---------- data ----------
 const CONC=[0,.2,.4,.6,.8,1.0],M0=[.92,.88,.95,.90,.86,.93],PCT=[14.2,4.6,-3.8,-10.9,-15.8,-19.1];
 const M1=M0.map((m,i)=>+(m*(1+PCT[i]/100)).toFixed(2));const PC=M1.map((m,i)=>+((m-M0[i])/M0[i]*100).toFixed(1));
-const PLAS=[0,0,7,17,20,20];// plasmolysed cells out of 20 at each concentration
 const PSI=[[0.1,-260],[0.2,-540],[0.3,-860],[0.4,-1120],[0.5,-1450],[0.6,-1800],[0.8,-2580],[1.0,-3510]];
 const STEPS=[['bore','Potato cylinders cut with a cork borer','Using one cork borer gives every cylinder the same diameter, so they all have the same surface area for osmosis.'],
  ['trim','Trimmed to 30 mm, skin removed','Same length means the same surface area and volume. The skin is removed because it is waterproof and would slow osmosis.'],
@@ -83,11 +82,11 @@ const brass=M(0xb8892f,{metalness:.85,roughness:.3});const borer=new THREE.Group
 const BORH=new THREE.Vector3(-.19,BT+.006,.0);borer.position.copy(BORH);borer.rotation.set(0,0,Math.PI/2);S.add(reg(borer,'borer'));tag('Cork borer',-.19,TOP+.04,.0,'#e0f2fe',.75);
 {const rt=tex(512,64,(g,w,h)=>{g.fillStyle='#f8fafc';g.fillRect(0,0,w,h);g.fillStyle='#111';for(let i=0;i<=150;i++){const x=12+i*3.25;g.fillRect(x,0,1,i%10?10:i%5?15:22)}g.font='bold 14px sans-serif';for(let i=0;i<=15;i++)g.fillText(i,10+i*32.5,44)});const rm=new THREE.Mesh(new THREE.BoxGeometry(.16,.002,.025),[M(0xf8fafc),M(0xf8fafc),new THREE.MeshStandardMaterial({map:rt,roughness:.5}),M(0xf8fafc),M(0xf8fafc),M(0xf8fafc)]);rm.position.set(-.22,TOP+.001,.21);S.add(rm)}
 // potato cylinders (hidden until bored)
-const cylM=M(0xf1dfae,{roughness:.55});const CYL=[];for(let i=0;i<6;i++){const c=new THREE.Mesh(new THREE.CylinderGeometry(.0055,.0055,.03,18),cylM.clone());c.rotation.z=Math.PI/2;c.castShadow=true;c.visible=false;S.add(c);CYL.push(c)}
-const boardSpot=i=>new THREE.Vector3(-.275+i*.019,BT+.0055,.11);
+const cylM=M(0xf1dfae,{roughness:.55});const CYL=[];for(let i=0;i<6;i++){const c=new THREE.Mesh(new THREE.CylinderGeometry(.0055,.0055,.03,18),cylM.clone());c.rotation.x=Math.PI/2;c.castShadow=true;c.visible=false;S.add(c);CYL.push(c)}
+const boardSpot=i=>new THREE.Vector3(-.262+i*.016,BT+.0055,.105);
 // paper towel, balance, stopwatch
 const towel=new THREE.Mesh(new THREE.BoxGeometry(.11,.0015,.09),M(0xffffff,{roughness:1}));towel.position.set(.0,TOP+.001,.22);S.add(towel);tag('Paper towel',.0,TOP+.03,.22,'#f1f5f9',.75);
-const towelSpot=i=>new THREE.Vector3(-.038+i*.015,TOP+.007,.215);
+const towelSpot=i=>new THREE.Vector3(-.04+i*.016,TOP+.007,.215);
 const balG=G(scaleM,.15,.2,.06,-.25);reg(balG,'balance');const balB=box(balG);const PAN=new THREE.Vector3((balB.min.x+balB.max.x)/2,balB.max.y,(balB.min.z+balB.max.z)/2-.01);
 let massTag=null;const showMass=t=>{if(massTag)S.remove(massTag);massTag=tag(t,PAN.x+.03,PAN.y+.05,PAN.z,'#dcfce7',.9)};showMass('0.00 g');
 const watchG=G(watchM,.06,.17,-.17,-.3);reg(watchG,'watch');tag('Stopwatch',.17,TOP+.06,-.17,'#e0f2fe',.75);
@@ -120,19 +119,16 @@ tweens=re.sub(r"const reach=async obj=>\{.*?HOME_R,ease\(t\)\)\)\};","",tweens)
 
 ui=r"""// ---------- eyepiece: red onion cells ----------
 const EV=$('ev-s'),ev=EV.getContext('2d');let EYE=false;const ES={slide:2,marks:{}};
-const CELLS=(()=>{const out=[];let s=5;const r=()=>(s=(s*16807)%2147483647)/2147483647;for(let row=0;row<4;row++)for(let col=0;col<5;col++){const w=96,h=76;out.push({x:60+col*w+(r()-.5)*6,y:148+row*h+(r()-.5)*6,w,h,a:r(),b:r()})}return out})();
-const plasSet=n=>{let s=11+n;const r=()=>(s=(s*16807)%2147483647)/2147483647;const idx=CELLS.map((_,i)=>i).sort((x,y)=>r()-.5);return new Set(idx.slice(0,n))};
-const PSETS=PLAS.map(n=>plasSet(n));
-const drawEye=()=>{const k=ES.slide,set=PSETS[k],mk=ES.marks[k]||new Set();ev.setTransform(1,0,0,1,0,0);ev.fillStyle='#f4eef3';ev.fillRect(0,0,600,600);
- CELLS.forEach((c,i)=>{const pl=set.has(i);ev.fillStyle='rgba(255,250,252,1)';ev.fillRect(c.x,c.y,c.w,c.h);
-  if(pl){const sh=.55+c.a*.15;const cx=c.x+c.w/2+(c.b-.5)*10,cy=c.y+c.h/2;ev.fillStyle='rgba(150,30,120,.85)';ev.beginPath();ev.ellipse(cx,cy,c.w*sh/2,c.h*sh/2.2,0,0,7);ev.fill();ev.strokeStyle='rgba(110,20,90,.9)';ev.lineWidth=1.5;ev.stroke()}
-  else{ev.fillStyle='rgba(170,40,140,'+(.55+c.a*.2)+')';ev.fillRect(c.x+3,c.y+3,c.w-6,c.h-6)}
-  ev.strokeStyle='#5b3a52';ev.lineWidth=3;ev.strokeRect(c.x,c.y,c.w,c.h);
-  if(mk.has(i)){ev.fillStyle='#facc15';ev.beginPath();ev.arc(c.x+c.w-14,c.y+14,10,0,7);ev.fill();ev.fillStyle='#111';ev.font='bold 14px sans-serif';ev.textAlign='center';ev.textBaseline='middle';ev.fillText('✓',c.x+c.w-14,c.y+15);ev.textAlign='left';ev.textBaseline='alphabetic'}});
+// real photos: red onion epidermis plasmolysing (time-lapse frames by Gabe Classon, CC0)
+const IMGS=CONC.map((_,i)=>{const im=new Image();im.onload=()=>{if(EYE)drawEye()};im.src='img/plas'+i+'.jpg';return im});
+const CLASS=[0,0,35,85,100,100];const PLAS=CLASS;
+const drawEye=()=>{const k=ES.slide,mk=ES.marks[k]||[];ev.setTransform(1,0,0,1,0,0);ev.fillStyle='#000';ev.fillRect(0,0,600,600);
+ const im=IMGS[k];if(im.complete&&im.naturalWidth)ev.drawImage(im,0,0,600,600);
+ mk.forEach(([x,y])=>{ev.fillStyle='#facc15';ev.beginPath();ev.arc(x,y,11,0,7);ev.fill();ev.strokeStyle='#111';ev.lineWidth=2;ev.stroke();ev.fillStyle='#111';ev.font='bold 14px sans-serif';ev.textAlign='center';ev.textBaseline='middle';ev.fillText('✓',x,y+1);ev.textAlign='left';ev.textBaseline='alphabetic'});
  const gr=ev.createRadialGradient(300,300,240,300,300,300);gr.addColorStop(0,'rgba(0,0,0,0)');gr.addColorStop(1,'rgba(0,0,0,.65)');ev.fillStyle=gr;ev.fillRect(0,0,600,600);
- $('eyecap').textContent=`Red onion · ${CONC[k].toFixed(1)} mol dm⁻³ · ×100 · marked ${mk.size}`};
+ $('eyecap').textContent=`Red onion · ${CONC[k].toFixed(1)} mol dm⁻³ · ×400 · ticked ${mk.length}`};
 const openEye=v=>{EYE=v;document.body.classList.toggle('eyeon',v);$('eye').hidden=!v;$('eyecap').hidden=!v;if(v)drawEye();ui()};
-$('eye').addEventListener('click',e=>{const r=$('eye').getBoundingClientRect(),s=600/r.width,x=(e.clientX-r.left)*s,y=(e.clientY-r.top)*s;const i=CELLS.findIndex(c=>x>=c.x&&x<=c.x+c.w&&y>=c.y&&y<=c.y+c.h);if(i<0)return;const k=ES.slide;const m=ES.marks[k]||(ES.marks[k]=new Set());m.has(i)?m.delete(i):m.add(i);drawEye()});
+$('eye').addEventListener('click',e=>{const r=$('eye').getBoundingClientRect(),sc=600/r.width,x=(e.clientX-r.left)*sc,y=(e.clientY-r.top)*sc;if(Math.hypot(x-300,y-300)>285)return;const k=ES.slide;const m=ES.marks[k]||(ES.marks[k]=[]);const j=m.findIndex(([a,b])=>Math.hypot(a-x,b-y)<16);j>=0?m.splice(j,1):m.push([x,y]);drawEye();ui()});
 // ---------- graph ----------
 const GC=$('gcv'),gx=GC.getContext('2d');let GX=null;
 const gmap=(c,p)=>[70+c*580,215-p*7.5];
@@ -176,19 +172,22 @@ const ui=()=>{['coat','gog','glo'].forEach(k=>$('c-'+k).classList.toggle('ok',!!
  else if(st.phase==='A'){const P=ASTEP[st.a];S1.innerHTML=`Step ${st.a+1} of 8 · `+P[1];html=`<button class="go" data-a="${P[0]?P[0]:'graph'}">${P[2]}</button>`;if(P[0])pointAt(P[0])}
  else if(st.phase==='B'){if(st.b===0){S1.innerHTML='Part B · red onion. Tap the <b>red onion</b> to peel a strip of epidermis into each dish of sucrose solution, and leave them for 20 minutes.';html=`<button class="go" data-a="onion">Peel the onion</button>`;pointAt('onion')}
   else if(st.b===1){if(!EYE){S1.innerHTML='Tap the <b>microscope</b> to look at the onion strips.';html=`<button class="go" data-a="micro">Look down the microscope</button>`;pointAt('micro')}
-   else{const k=ES.slide,need=[2,3].filter(i=>st.cnt[i]==null);S1.innerHTML=(need.length?`Count the <b>plasmolysed</b> cells (protoplast pulled away from the wall) in the <b>${need.map(i=>CONC[i].toFixed(1)).join(' and ')} mol dm⁻³</b> slides. Tap each one to mark it.`:'Counting done. Look up from the microscope.')+(k===2||k===3?(st.cnt[k]!=null?` ✓ ${st.cnt[k]} of 20 counted here.`:''):' This slide is filled in for you.');
-    html=`<div class="mrow"><b>Slide</b>${CONC.map((c,i)=>`<button data-sl="${i}" class="${i===k?'on':''}">${c.toFixed(1)}</button>`).join('')}</div><div class="mrow">${(k===2||k===3)&&st.cnt[k]==null?`<button class="go" data-a="count">Done counting (${(ES.marks[k]||new Set()).size})</button><button data-a="clear">Clear marks</button>`:''}<button data-a="lookup">Look up from microscope</button></div>`}}
+   else{const k=ES.slide,need=[2,3].filter(i=>st.cnt[i]==null);S1.innerHTML=(need.length?`Look at <b>20 cells</b> in the <b>${need.map(i=>CONC[i].toFixed(1)).join(' and ')} mol dm⁻³</b> slides. Tap each cell that is <b>plasmolysed</b>: the purple protoplast has shrunk away from the cell wall, leaving a clear gap.`:'Counting done. Look up from the microscope.')+(k===2||k===3?(st.cnt[k]!=null?` ✓ You counted ${st.cnt[k]} of 20.`:''):' Compare this slide with the others.');
+    html=`<div class="mrow"><b>Slide</b>${CONC.map((c,i)=>`<button data-sl="${i}" class="${i===k?'on':''}">${c.toFixed(1)}</button>`).join('')}</div><div class="mrow">${(k===2||k===3)&&st.cnt[k]==null?`<button class="go" data-a="count">Done counting (${(ES.marks[k]||[]).length} of 20)</button><button data-a="clear">Clear marks</button>`:''}<button data-a="lookup">Look up from microscope</button></div>`}}
   else if(st.b===2){S1.innerHTML='Your table shows the <b>% of cells plasmolysed</b>. At what concentration are <b>50%</b> plasmolysed (incipient plasmolysis)?';html=['0.31','0.46','0.60','0.80'].map(x=>`<button data-inc="${x}">${x} mol dm⁻³</button>`).join('');$('why').innerHTML=plasTable()}
   else{S1.innerHTML='At incipient plasmolysis ψp = 0, so ψs of the cells = ψ of the solution. Use the table: what is the <b>solute potential</b> of the onion cells?';html=['about −1300 kPa','about −890 kPa','0 kPa','about +1300 kPa'].map(x=>`<button data-psis="${x}">${x}</button>`).join('');$('why').innerHTML=psiTable()}}
  else if(st.phase==='done'){S1.innerHTML='Practical complete! Wash the scalpel and cork borer, and wipe down the bench. Then try the exam questions.';html=`<button class="go" data-a="exam">Exam questions</button><button data-a="results">My results</button><button data-a="graph">Graph</button>`}
  acts.innerHTML=html;S1.innerHTML=word(S1.innerHTML)};
-const plasTable=()=>'<table style="width:100%;font-size:12px;border-collapse:collapse"><tr><th style="text-align:left">Sucrose</th>'+CONC.map(c=>`<td>${c.toFixed(1)}</td>`).join('')+'</tr><tr><th style="text-align:left">% plasmolysed</th>'+CONC.map((c,i)=>`<td>${Math.round(PLAS[i]/20*100)}</td>`).join('')+'</tr></table>';
+const plasTable=()=>'<table style="width:100%;font-size:12px;border-collapse:collapse"><tr><th style="text-align:left">Sucrose / mol dm⁻³</th>'+CONC.map(c=>`<td>${c.toFixed(1)}</td>`).join('')+'</tr><tr><th style="text-align:left">Class: % plasmolysed</th>'+CLASS.map(v=>`<td>${v}</td>`).join('')+'</tr>'+(st.cnt[2]!=null?'<tr><th style="text-align:left">Your count</th>'+CONC.map((c,i)=>`<td>${st.cnt[i]!=null?st.cnt[i]*5:'–'}</td>`).join('')+'</tr>':'')+'</table>';
 // ---------- actions ----------
 const RHOFF=new THREE.Vector3(.035,-.015,.1);const handTo=p=>{if(RH.visible)RH.position.copy(C.worldToLocal(p.clone()).add(RHOFF))};
 const reach=async obj=>{if(!RH.visible)return;const p=box(obj).getCenter(new THREE.Vector3());const local=C.worldToLocal(p.clone());const tgt=local.add(new THREE.Vector3(.02,-.04,.12));const from=RH.position.clone();await tween(350,t=>RH.position.lerpVectors(from,tgt,ease(t)));tween(400,t=>RH.position.lerpVectors(tgt,HOME_R,ease(t)))};
 const carry=(o,to,ms=600,lift=.05)=>{const from=o.position.clone();return tween(ms,t=>{const e=ease(t);o.position.lerpVectors(from,to,e);o.position.y+=Math.sin(Math.PI*e)*lift;handTo(o.position)})};
+const LHOFF=new THREE.Vector3(-.05,.004,.1);const lhTo=p=>{if(LH.visible)LH.position.copy(C.worldToLocal(p.clone()).add(LHOFF))};const lhHome=()=>{const f=LH.position.clone();return tween(350,t=>LH.position.lerpVectors(f,HOME_L,ease(t)))};
+const BOARDC=()=>new THREE.Vector3(BX,BT,BZ+.02);
+const leanTo=(tg,k,ms)=>{const fy=yaw,fp=pitch,k0=LEANK;LEANT.copy(tg).add(new THREE.Vector3(.03,.13,.15));return tween(ms,t=>{const e=ease(t);LEANK=k0+(k-k0)*e;frame();if(k>0){const d2=tg.clone().sub(P0);yaw=fy+(Math.atan2(-d2.x,-d2.z)-fy)*e;pitch=fp+(Math.atan2(-d2.y,Math.hypot(d2.x,d2.z))-fp)*e;frame()}})};
 const handHome=()=>{const f=RH.position.clone();return tween(350,t=>RH.position.lerpVectors(f,HOME_R,ease(t)))};
-const upright=(c,v)=>{c.rotation.set(v?0:0,0,v?0:Math.PI/2)};
+const upright=(c,v)=>{c.rotation.set(v?0:Math.PI/2,0,0)};
 const weighAll=async(fromTubes)=>{for(let i=0;i<6;i++){const c=CYL[i];if(fromTubes){await carry(c,inTube(i).add(new THREE.Vector3(0,.12,0)),400,.0);upright(c,false)}
   await carry(c,towelSpot(i),fromTubes?450:350,.03);await tween(150,()=>{});await carry(c,PAN.clone().add(new THREE.Vector3(0,.0045,0)),450,.04);showMass((fromTubes?M1:M0)[i].toFixed(2)+' g');await tween(260,()=>{});
   await carry(c,fromTubes?towelSpot(i):new THREE.Vector3(TUBE[i].position.x,TOP+.0055,TUBE[i].position.z+.07),400,.03)}await handHome();showMass('0.00 g')};
@@ -197,14 +196,14 @@ const act=async(id)=>{if(st.busy)return;st.busy=1;keepWhy='';try{
  else if(id==='gloves'){if(!st.coat){toast('Lab coat first!')}else if(!st.glo){st.glo=1;[RH,LH].forEach(h=>{h.visible=true;const to=h.position.clone();h.position.y-=.3;moveTo(h,to,700,0)});toast('Gloves on')}}
  else if(id==='goggles'){if(!st.glo){toast('Gloves before goggles!')}else if(!st.gog){await moveTo(gogG,C.position.clone().add(new THREE.Vector3(0,-.05,-.1)),700,.05);gogG.visible=false;gogTag.visible=false;$('vig').classList.add('on');st.gog=1;toast('Goggles on. Let’s cut some potato!');goHome()}}
  else if(!st.gog&&id!=='exam'&&id!=='results'){toast('Finish the safety steps first')}
- else if(st.phase==='A'&&st.a===0&&(id==='borer'||id==='potato')){await reach(borer);const pc=box(potG).getCenter(new THREE.Vector3());const h0=borer.position.clone(),r0=borer.rotation.z;
-  for(let i=0;i<6;i++){const top=pc.clone().add(new THREE.Vector3((i-2.5)*.01,.07,0));await tween(i?220:450,t=>{const e=ease(t);borer.position.lerpVectors(i?borer.position.clone():h0,top,e);borer.rotation.z=r0*(1-e);handTo(borer.position)});
-   const down=top.clone().add(new THREE.Vector3(0,-.04,0));await tween(260,t=>{borer.position.lerpVectors(top,down,ease(t));handTo(borer.position)});await tween(200,t=>{borer.position.lerpVectors(down,top,ease(t));handTo(borer.position)});
+ else if(st.phase==='A'&&st.a===0&&(id==='borer'||id==='potato')){arrow.visible=false;leanTo(BOARDC(),.55,700);{const f=LH.position.clone(),t0=C.worldToLocal(borer.position.clone()).add(LHOFF);await tween(500,t=>LH.position.lerpVectors(f,t0,ease(t)))}const pc=box(potG).getCenter(new THREE.Vector3());const h0=borer.position.clone(),r0=borer.rotation.z;
+  for(let i=0;i<6;i++){const top=pc.clone().add(new THREE.Vector3((i-2.5)*.01,.07,0));await tween(i?220:450,t=>{const e=ease(t);borer.position.lerpVectors(i?borer.position.clone():h0,top,e);borer.rotation.z=r0*(1-e);lhTo(borer.position)});
+   const down=top.clone().add(new THREE.Vector3(0,-.04,0));await tween(260,t=>{borer.position.lerpVectors(top,down,ease(t));lhTo(borer.position)});await tween(200,t=>{borer.position.lerpVectors(down,top,ease(t));lhTo(borer.position)});
    const c=CYL[i];c.visible=true;c.scale.setScalar(.2);c.position.copy(top);await tween(260,t=>{c.position.lerpVectors(top,boardSpot(i),ease(t));c.scale.setScalar(.2+.8*t)})}
-  const p1=borer.position.clone();await tween(450,t=>{const e=ease(t);borer.position.lerpVectors(p1,BORH,e);borer.rotation.z=r0*e;handTo(borer.position)});await handHome();done('bore');st.a=1}
- else if(st.phase==='A'&&st.a===1&&id==='scalpel'){await reach(scalG);const h0=scalG.position.clone();const a=boardSpot(0).add(new THREE.Vector3(-.01,.01,.016)),b2=boardSpot(5).add(new THREE.Vector3(.01,.01,.016));
-  await carry(scalG,a,450,.03);for(let k=0;k<2;k++){await tween(500,t=>{scalG.position.lerpVectors(a,b2,ease(t));handTo(scalG.position)});await tween(300,t=>{scalG.position.lerpVectors(b2,a,ease(t));handTo(scalG.position)})}
-  await carry(scalG,h0,450,.03);await handHome();done('trim');st.a=2}
+  const p1=borer.position.clone();await tween(450,t=>{const e=ease(t);borer.position.lerpVectors(p1,BORH,e);borer.rotation.z=r0*e;lhTo(borer.position)});await lhHome();await leanTo(BOARDC(),0,600);goHome();done('bore');st.a=1}
+ else if(st.phase==='A'&&st.a===1&&id==='scalpel'){arrow.visible=false;leanTo(BOARDC(),.55,700);{const f=LH.position.clone(),t0=C.worldToLocal(scalG.position.clone()).add(LHOFF);await tween(500,t=>LH.position.lerpVectors(f,t0,ease(t)))}const h0=scalG.position.clone();const a=boardSpot(0).add(new THREE.Vector3(-.012,.008,-.017)),b2=boardSpot(5).add(new THREE.Vector3(.012,.008,-.017));LHOFF.set(-.07,.03,.1);
+  await tween(450,(f=>t=>{const e=ease(t);scalG.position.lerpVectors(f,a,e);scalG.position.y+=Math.sin(Math.PI*e)*.03;lhTo(scalG.position)})(scalG.position.clone()));for(let k=0;k<2;k++){await tween(500,t=>{scalG.position.lerpVectors(a,b2,ease(t));lhTo(scalG.position)});await tween(300,t=>{scalG.position.lerpVectors(b2,a,ease(t));lhTo(scalG.position)})}
+  await tween(450,(f=>t=>{const e=ease(t);scalG.position.lerpVectors(f,h0,e);scalG.position.y+=Math.sin(Math.PI*e)*.03;lhTo(scalG.position)})(scalG.position.clone()));LHOFF.set(-.05,.004,.1);await lhHome();await leanTo(BOARDC(),0,600);goHome();done('trim');st.a=2}
  else if(st.phase==='A'&&st.a===2&&id==='balance'){await weighAll(false);done('weigh');st.a=3}
  else if(st.phase==='A'&&st.a===3&&id==='rack'){for(let i=0;i<6;i++){const c=CYL[i];await carry(c,inTube(i).add(new THREE.Vector3(0,.12,0)),450,.03);upright(c,true);const a=c.position.clone();await tween(350,t=>{c.position.lerpVectors(a,inTube(i),ease(t));handTo(c.position)})}await handHome();done('tubes');st.a=4}
  else if(st.phase==='A'&&st.a===4&&id==='watch'){await reach(watchG);$('wait').hidden=false;await tween(1300,t=>{CYL.forEach((c,i)=>{const k=1+PCT[i]/100*.9*t;c.scale.set(Math.cbrt(k),k,Math.cbrt(k))})});$('wait').hidden=true;
@@ -214,10 +213,10 @@ const act=async(id)=>{if(st.busy)return;st.busy=1;keepWhy='';try{
  else if(st.phase==='B'&&st.b===0&&id==='onion'){await reach(onionG);for(let i=0;i<6;i++){STRIP[i].visible=true;STRIP[i].scale.setScalar(.2);await tween(160,t=>STRIP[i].scale.setScalar(.2+.8*t))}done('peel');st.b=1;keepWhy=STEPS[8][2]}
  else if(st.phase==='B'&&st.b===1&&id==='micro'){await reach(microG);ES.slide=2;openEye(true);toast('Tap a cell to mark it as plasmolysed')}
  else if(id==='lookup'){openEye(false)}
- else if(id==='clear'){ES.marks[ES.slide]=new Set();drawEye()}
- else if(id==='count'){const k=ES.slide,n=(ES.marks[k]||new Set()).size,truth=PSETS[k],m=ES.marks[k]||new Set();const right=[...m].filter(i=>truth.has(i)).length;
-  if(n===PLAS[k]&&right===n){st.cnt[k]=n;toast(`✓ ${n} of 20 cells plasmolysed (${Math.round(n/20*100)}%)`);if(st.cnt[2]!=null&&st.cnt[3]!=null){done('count');st.b=2;openEye(false)}else{ES.slide=k===2?3:2;drawEye()}}
-  else if(right<n)toast('Some marked cells still have the purple protoplast filling the whole cell. Only mark cells where it has pulled away from the wall.');else toast(`You have marked ${n}. Look again: there are more plasmolysed cells.`)}
+ else if(id==='clear'){ES.marks[ES.slide]=[];drawEye()}
+ else if(id==='count'){const k=ES.slide,n=(ES.marks[k]||[]).length;
+  if(n>20)toast('Only count 20 cells in total');else if(k===3&&st.cnt[2]!=null&&n<=st.cnt[2])toast('Look again: more cells are plasmolysed in 0.6 than in 0.4 mol dm⁻³');else if(k===3&&n<8)toast('Look again: most cells here have a clear gap between the purple protoplast and the wall');
+  else{st.cnt[k]=n;toast(`✓ You counted ${n} of 20 plasmolysed (${n*5}%)`);if(st.cnt[2]!=null&&st.cnt[3]!=null){done('count');st.b=2;openEye(false);keepWhy=`Your counts: ${st.cnt[2]*5}% at 0.4 and ${st.cnt[3]*5}% at 0.6 mol dm⁻³. The class results (below) average everyone’s counts: 35% and 85%.`}else{ES.slide=k===2?3:2;drawEye()}}}
  else if(['borer','potato','scalpel','balance','rack','watch','onion','micro'].includes(id)){toast('Not yet: follow the method card')}
  else if(id==='exam'){drawExam();$('ov-id').hidden=false}
  else if(id==='results'){drawRes();$('ov-res').hidden=false}
@@ -234,7 +233,7 @@ R.domElement.addEventListener('pointermove',e=>{if(!down)return;const dx=e.clien
 R.domElement.addEventListener('pointerup',e=>{const d=down;down=null;if(!d||d.drag)return;mv.set(e.clientX/innerWidth*2-1,-(e.clientY/innerHeight)*2+1);ray.setFromCamera(mv,C);const hit=ray.intersectObjects(clickable.filter(o=>o.visible),true)[0];if(!hit)return;let o=hit.object;while(o&&!o.userData.id)o=o.parent;if(!o)return;act(o.userData.id)});
 // results + exam
 const drawRes=()=>{const hasA=st.done.weigh,hasB=st.done.reweigh;$('rt').innerHTML='<p style="color:var(--muted);margin:0 0 8px">Part A · potato cylinders</p><div class="scroll"><table><tr><th>Sucrose / mol dm⁻³</th><th>Start mass / g</th><th>End mass / g</th><th>% change</th></tr>'+CONC.map((c,i)=>`<tr><td>${c.toFixed(1)}</td><td>${hasA?M0[i].toFixed(2):'–'}</td><td>${hasB?M1[i].toFixed(2):'–'}</td><td>${hasB?(PC[i]>0?'+':'')+PC[i].toFixed(1):'–'}</td></tr>`).join('')+'</table></div>'
- +(st.done.peel?'<p style="color:var(--muted);margin:14px 0 8px">Part B · red onion (20 cells counted per slide)</p>'+plasTable():'')
+ +(st.done.peel?'<p style="color:var(--muted);margin:14px 0 8px">Part B · red onion (20 cells looked at per slide)</p>'+plasTable():'')
  +'<p style="color:var(--muted);margin:14px 0 6px">Steps</p><div class="scroll"><table>'+STEPS.map(r=>`<tr><td>${st.done[r[0]]?'✅':'⬜'}</td><td>${r[1]}</td></tr>`).join('')+'</table></div>'+(st.a>=6&&st.phase==='A'?'<p style="margin-top:10px"><button class="go" id="b-plot">Plot the graph →</button></p>':'');
  const bp=$('b-plot');if(bp)bp.onclick=()=>{$('ov-res').hidden=true;graphUI();$('ov-g').hidden=false}};
 const drawExam=()=>{$('exam').innerHTML=QS.map(([q,o],i)=>`<div class="q" data-q="${i}"><p>${i+1}. ${q}</p>${o.map((x,j)=>`<button data-j="${j}">${x}</button>`).join('')}</div>`).join('')};
@@ -256,7 +255,7 @@ ui();$('load').hidden=true;window.READY=1;setTimeout(()=>toast(TOUCH?'Drag to lo
 tail=seg('// ---------- loop','</script>')
 tail=tail.replace("R.render(S,C)})();","R.clear();C.layers.set(0);R.render(S,C);if(!EYE){R.clearDepth();const bg=S.background;S.background=null;C.layers.set(1);R.render(S,C);S.background=bg;C.layers.set(0)}})();")
 assert 'clearDepth' in tail
-tail=re.sub(r"window\.LAB=\{.*?\};","window.LAB={look:(y,p)=>{yaw=y;pitch=p;frame()},act,st:()=>st,ui,ES,drawEye,openEye,truth:k=>[...PSETS[k]],mark:(k,list)=>{ES.slide=k;ES.marks[k]=new Set(list);drawEye();ui()},gclick:c=>{const r=GC.getBoundingClientRect();const [x,y]=gmap(c,0);GC.dispatchEvent(new MouseEvent('click',{clientX:r.left+x*r.width/680,clientY:r.top+y*r.width/680,bubbles:true}))},box:id=>{const o=clickable.find(c=>c.userData.id===id);const b=box(o);return [b.min.toArray(),b.max.toArray()]}};",tail,flags=re.S)
+tail=re.sub(r"window\.LAB=\{.*?\};","window.LAB={look:(y,p)=>{yaw=y;pitch=p;frame()},act,st:()=>st,ui,ES,drawEye,openEye,mark:(k,n)=>{ES.slide=k;ES.marks[k]=Array.from({length:n},(_,i)=>[180+(i%5)*55,200+Math.floor(i/5)*55]);drawEye();ui()},gclick:c=>{const r=GC.getBoundingClientRect();const [x,y]=gmap(c,0);GC.dispatchEvent(new MouseEvent('click',{clientX:r.left+x*r.width/680,clientY:r.top+y*r.width/680,bubbles:true}))},box:id=>{const o=clickable.find(c=>c.userData.id===id);const b=box(o);return [b.min.toArray(),b.max.toArray()]}};",tail,flags=re.S)
 assert 'gclick' in tail
 rest='\n'.join(L[next(k for k,l in enumerate(L) if l.startswith('</script>')):])
 out='\n'.join([head,data,render,bench,safety,camera,tweens,ui,tail,rest])
