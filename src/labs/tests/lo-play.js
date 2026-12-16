@@ -1,0 +1,18 @@
+const {chromium}=require('playwright');const {spawn}=require('child_process');(async()=>{const srv=spawn('python3',['-m','http.server','8905','--bind','127.0.0.1'],{cwd:'/tmp/claude-0/s/271588687082/scratchpad/lab-osmo'});await new Promise(r=>setTimeout(r,1000));
+const b=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']});const D='/tmp/claude-0/s/271588687082/scratchpad/lo-shots/';
+const vp=process.argv[2]==='phone'?{width:390,height:844}:{width:1280,height:760};const pre=process.argv[2]==='phone'?'ph':'d';
+const p=await b.newPage({viewport:vp});const errs=[];p.on('pageerror',x=>errs.push(x.message));p.on('console',m=>{if(m.type()==='error')errs.push(m.text().slice(0,150))});
+await p.goto('http://127.0.0.1:8905/');await p.waitForFunction(()=>window.READY,null,{timeout:240000});
+const W=async()=>{await p.waitForFunction(()=>!LAB.st().busy,null,{timeout:120000});await p.waitForTimeout(300)};const shot=n=>p.screenshot({path:D+pre+n+'.png',timeout:120000});
+for(const a of ['coat','gloves','goggles']){await p.click(`[data-a=${a}]`);await W()}await p.waitForTimeout(700);await shot('0');
+for(const a of ['borer','scalpel']){await p.click(`[data-a=${a}]`);await W()}await shot('1');
+await p.click('[data-a=balance]');await W();await shot('2');await p.click('[data-a=rack]');await W();await shot('3');
+await p.click('[data-a=watch]');await W();await shot('4');await p.click('[data-a=balance]');await W();await shot('5');
+await p.click('#b-plot');await p.waitForTimeout(400);await p.evaluate(()=>LAB.gclick(.2));await p.waitForTimeout(200);await p.evaluate(()=>LAB.gclick(.31));await p.waitForTimeout(300);await shot('6');
+await p.click('[data-psi="about −1450 kPa"]');await p.click('[data-psi="about −890 kPa"]');await p.waitForTimeout(300);await shot('7');await p.click('#ov-g [data-close]');
+await p.click('[data-a=onion]');await W();await p.click('[data-a=micro]');await W();await p.evaluate(()=>LAB.mark(2,LAB.truth(2).slice(0,4)));await shot('8');
+await p.click('[data-a=count]');await W();await p.evaluate(()=>LAB.mark(2,LAB.truth(2)));await p.click('[data-a=count]');await W();await p.evaluate(()=>LAB.mark(3,LAB.truth(3)));await shot('9');await p.click('[data-a=count]');await W();
+await p.click('[data-inc="0.46"]');await p.waitForTimeout(200);await shot('10');await p.click('[data-psis="about −1300 kPa"]');await p.waitForTimeout(200);
+console.log('end',JSON.stringify(await p.evaluate(()=>[LAB.st().phase,Object.keys(LAB.st().done).length,Object.keys(LAB.st().done)])));
+await p.click('[data-a=results]');await p.waitForTimeout(300);await shot('11');
+console.log('errs',errs);await b.close();srv.kill()})().catch(e=>{console.log('ERR',e.message);process.exit(1)});
