@@ -57,7 +57,7 @@ window.claude?.hot?.snapshot?.(()=>({coat:st.coat,gog:st.gog,glo:st.glo,phase:st
 """
 render=seg('// ---------- renderer','// ---------- bench objects')
 render=re.sub(r"let bench,glove,.*?;\ntry\{\[bench.*?\]=await Promise\.all\(\[.*?\]\.map\(load\)\)\}",
- "let bench,glove,gogM,hood,fridge,eyeW,coatM,dHeart,dSalt,dDna,dGlu,dSkel,micro,onion,cboard,bscal,potato,scaleM,rackM,watchM;\ntry{[bench,glove,gogM,hood,fridge,eyeW,coatM,dHeart,dSalt,dDna,dGlu,dSkel,micro,onion,cboard,bscal,potato,scaleM,rackM,watchM]=await Promise.all(['v-lab-bench','m-disposable-nitrile-glove','m-lab-safety-goggles','v-fume-hood','v-lab-fridge','v-eyewash-station','m-white-lab-coat','anatomical-human-heart','salt-crystal-lattice-model','dna-double-helix-model','glucose-molecule-model','hanging-classroom-skeleton','v-microscope','s-onion','s-board','s-scalpel-blue','s-potato','m-digital-lab-scale','v-test-tube-rack','m-stopwatch'].map(load))}",render,flags=re.S)
+ "let bench,glove,gogM,hood,fridge,eyeW,coatM,dHeart,dSalt,dDna,dGlu,dSkel,micro,onion,cboard,bscal,potato,scaleM,rackM,watchM,trayM,twz,mneedle;\ntry{[bench,glove,gogM,hood,fridge,eyeW,coatM,dHeart,dSalt,dDna,dGlu,dSkel,micro,onion,cboard,bscal,potato,scaleM,rackM,watchM,trayM,twz,mneedle]=await Promise.all(['v-lab-bench','m-disposable-nitrile-glove','m-lab-safety-goggles','v-fume-hood','v-lab-fridge','v-eyewash-station','m-white-lab-coat','anatomical-human-heart','salt-crystal-lattice-model','dna-double-helix-model','glucose-molecule-model','hanging-classroom-skeleton','v-microscope','s-onion','s-board','s-scalpel-blue','s-potato','m-digital-lab-scale','v-test-tube-rack','m-stopwatch','s-plastic-tray','m-medical-tweezers','s-mounted-needle'].map(load))}",render,flags=re.S)
 assert 's-potato' in render
 # spec-gloss models (the potato): use their first texture
 a="const g=await new Promise((ok,no)=>L.parse(toGLB(j),'',ok,no));"
@@ -67,7 +67,7 @@ render=render.replace("['Benedict’s: blue → green → yellow →','         
  "['ψ = ψs + ψp','Water moves from higher ψ to lower ψ','% change = (final − initial) ÷ initial × 100','Incipient plasmolysis: ψp = 0, so ψ = ψs'].forEach((t,i)=>g.fillText(t,40,160+i*62));g.fillStyle='#dc2626';g.fillText('Blot every cylinder before weighing!',40,470)")
 render=render.replace("g.fillText('Food tests',40,80)","g.fillText('Water potential',40,80)")
 assert 'Water potential' in render
-render=render.replace('const NMOD=16;','const NMOD=20;')
+render=render.replace('const NMOD=16;','const NMOD=23;')
 render=render.replace("R.setPixelRatio(Math.min(devicePixelRatio,2));","R.autoClear=false;R.setPixelRatio(Math.min(devicePixelRatio,2));",1)
 
 bench=r"""// ---------- bench objects ----------
@@ -75,41 +75,43 @@ const clickable=[];const reg=(o,id)=>{o.userData.id=id;clickable.push(o);return 
 const layFlat=(o,len,x,z,ry)=>{let s=size(o);if(s.x<=s.y&&s.x<=s.z)o.rotation.z=Math.PI/2;else if(s.z<=s.y&&s.z<=s.x)o.rotation.x=Math.PI/2;o.updateMatrixWorld(true);s=size(o);o.scale.multiplyScalar(len/Math.max(s.x,s.z));o.traverse(m=>{if(m.isMesh)m.castShadow=true});const g=new THREE.Group();g.add(o);return place(g,x,TOP,z,ry)};
 const G=(m,len,x,z,ry=0,y=TOP)=>{fitMax(m,len);const g=new THREE.Group();g.add(m);return place(g,x,y,z,ry)};
 // cutting board, potato, scalpel, cork borer, ruler
-const BX=-.22,BZ=.075;G(cboard,.24,BX,BZ);const BT=TOP+.012;
-const potG=G(potato,.1,-.29,.035,.4,BT);reg(potG,'potato');tag('Potato',-.29,TOP+.09,.035,'#fef3c7',.8);
-const scalG=layFlat(bscal,.14,-.13,.15,.15);reg(scalG,'scalpel');tag('Scalpel',-.13,TOP+.03,.15,'#e0f2fe',.75);
+const BX=-.268,BZ=.18;G(cboard,.24,BX,BZ);const BT=TOP+.012;
+const potG=G(potato,.1,-.325,.142,.662,TOP+.002);reg(potG,'potato');tag('Potato',-.325,TOP+.09,.142,'#fef3c7',.8);
+const scalG=layFlat(bscal,.14,-.213,.135,.15);reg(scalG,'scalpel');tag('Scalpel',-.213,TOP+.03,.135,'#e0f2fe',.75);
 const brass=M(0xb8892f,{metalness:.85,roughness:.3});const borer=new THREE.Group();{const t=new THREE.Mesh(new THREE.CylinderGeometry(.0048,.0048,.075,20,1,true),brass);borer.add(t);const r=new THREE.Mesh(new THREE.TorusGeometry(.011,.0028,10,24),brass);r.position.y=.044;r.rotation.x=Math.PI/2;borer.add(r);borer.traverse(o=>{if(o.isMesh){o.castShadow=true;o.material.side=THREE.DoubleSide}})}
-const BORH=new THREE.Vector3(-.19,BT+.006,.0);borer.position.copy(BORH);borer.rotation.set(0,0,Math.PI/2);S.add(reg(borer,'borer'));tag('Cork borer',-.19,TOP+.04,.0,'#e0f2fe',.75);
-{const rt=tex(512,64,(g,w,h)=>{g.fillStyle='#f8fafc';g.fillRect(0,0,w,h);g.fillStyle='#111';for(let i=0;i<=150;i++){const x=12+i*3.25;g.fillRect(x,0,1,i%10?10:i%5?15:22)}g.font='bold 14px sans-serif';for(let i=0;i<=15;i++)g.fillText(i,10+i*32.5,44)});const rm=new THREE.Mesh(new THREE.BoxGeometry(.16,.002,.025),[M(0xf8fafc),M(0xf8fafc),new THREE.MeshStandardMaterial({map:rt,roughness:.5}),M(0xf8fafc),M(0xf8fafc),M(0xf8fafc)]);rm.position.set(-.22,TOP+.001,.21);S.add(rm)}
+const BORH=new THREE.Vector3(-.296,BT+.006,.236);borer.position.copy(BORH);borer.rotation.set(0,-.524,Math.PI/2);S.add(reg(borer,'borer'));tag('Cork borer',-.296,TOP+.04,.236,'#e0f2fe',.75);
+{const rt=tex(512,64,(g,w,h)=>{g.fillStyle='#f8fafc';g.fillRect(0,0,w,h);g.fillStyle='#111';for(let i=0;i<=150;i++){const x=12+i*3.25;g.fillRect(x,0,1,i%10?10:i%5?15:22)}g.font='bold 14px sans-serif';for(let i=0;i<=15;i++)g.fillText(i,10+i*32.5,44)});const rm=new THREE.Mesh(new THREE.BoxGeometry(.16,.002,.025),[M(0xf8fafc),M(0xf8fafc),new THREE.MeshStandardMaterial({map:rt,roughness:.5}),M(0xf8fafc),M(0xf8fafc),M(0xf8fafc)]);rm.position.set(-.107,TOP+.001,.214);rm.rotation.y=Math.PI/2;S.add(rm)}
 // potato cylinders (hidden until bored)
 const cylM=M(0xf1dfae,{roughness:.55});const CYL=[];for(let i=0;i<6;i++){const c=new THREE.Mesh(new THREE.CylinderGeometry(.0055,.0055,.03,18),cylM.clone());c.rotation.x=Math.PI/2;c.castShadow=true;c.visible=false;S.add(c);CYL.push(c)}
-const boardSpot=i=>new THREE.Vector3(-.262+i*.016,BT+.0055,.105);
+const boardSpot=i=>new THREE.Vector3(-.25+i*.016,BT+.0055,.195);
 // paper towel, balance, stopwatch
-const towel=new THREE.Mesh(new THREE.BoxGeometry(.11,.0015,.09),M(0xffffff,{roughness:1}));towel.position.set(.0,TOP+.001,.22);S.add(towel);tag('Paper towel',.0,TOP+.03,.22,'#f1f5f9',.75);
-const towelSpot=i=>new THREE.Vector3(-.04+i*.016,TOP+.007,.215);
-const balG=G(scaleM,.15,.2,.06,-.25);reg(balG,'balance');const balB=box(balG);const PAN=new THREE.Vector3((balB.min.x+balB.max.x)/2,balB.max.y,(balB.min.z+balB.max.z)/2-.01);
+const towel=new THREE.Mesh(new THREE.BoxGeometry(.121,.0015,.099),M(0xffffff,{roughness:1}));towel.position.set(.007,TOP+.001,.219);S.add(towel);tag('Paper towel',.007,TOP+.03,.219,'#f1f5f9',.75);
+const towelSpot=i=>new THREE.Vector3(-.033+i*.016,TOP+.007,.219);
+const balG=G(scaleM,.15,.356,.185,-.774);reg(balG,'balance');const balB=box(balG);const PAN=new THREE.Vector3((balB.min.x+balB.max.x)/2,balB.max.y,(balB.min.z+balB.max.z)/2-.01);
 let massTag=null;const showMass=t=>{if(massTag)S.remove(massTag);massTag=tag(t,PAN.x+.03,PAN.y+.05,PAN.z,'#dcfce7',.9)};showMass('0.00 g');
-const watchG=G(watchM,.06,.17,-.17,-.3);reg(watchG,'watch');tag('Stopwatch',.17,TOP+.06,-.17,'#e0f2fe',.75);
+const watchG=G(watchM,.06,.147,-.03,-.3);reg(watchG,'watch');tag('Stopwatch',.147,TOP+.06,-.03,'#e0f2fe',.75);
 // boiling tubes in the rack (the rack's own tubes are hidden)
-fitMax(rackM,.21);rackM.traverse(o=>{if(o.isMesh&&o.material&&/Glass|Liquid|Cork/.test(o.material.name))o.visible=false});const rackG=new THREE.Group();rackG.add(rackM);place(rackG,.02,TOP,-.07,0);reg(rackG,'rack');const rb=box(rackG);
+fitMax(rackM,.21);rackM.traverse(o=>{if(o.isMesh&&o.material&&/Glass|Liquid|Cork/.test(o.material.name))o.visible=false});const rackG=new THREE.Group();rackG.add(rackM);place(rackG,-.011,TOP,-.094,0);reg(rackG,'rack');const rb=box(rackG);
 const glassM=new THREE.MeshStandardMaterial({color:0xeaf6ff,roughness:.05,transparent:true,opacity:.3,side:THREE.DoubleSide,depthWrite:false});
 const TUBE=[];CONC.forEach((c,i)=>{const g=new THREE.Group();const t=new THREE.Mesh(new THREE.CylinderGeometry(.0095,.0095,.13,20,1,true),glassM);t.position.y=.065;g.add(t);const bt=new THREE.Mesh(new THREE.SphereGeometry(.0095,16,8,0,6.283,Math.PI/2,Math.PI/2),glassM);g.add(bt);
  const lq=new THREE.Mesh(new THREE.CylinderGeometry(.0088,.0088,.07,20),new THREE.MeshStandardMaterial({color:0xdbeafe,roughness:.1,transparent:true,opacity:.45,depthWrite:false}));lq.position.y=.035;g.add(lq);
  const x=rb.min.x+(rb.max.x-rb.min.x)*(.115+i*.154);g.position.set(x,TOP+.008,(rb.min.z+rb.max.z)/2+.012);S.add(g);TUBE.push(g);tag(c.toFixed(1),x,TOP+.16,g.position.z,'#fef9c3',.6)});
-tag('Sucrose (mol dm⁻³)',.02,TOP+.19,-.07,'#e0f2fe',.8);
+tag('Sucrose (mol dm⁻³)',-.011,TOP+.19,-.094,'#e0f2fe',.8);
 const inTube=i=>TUBE[i].position.clone().add(new THREE.Vector3(0,.022,0));
 // red onion and six dishes for part B
-const onionG=G(onion,.075,-.43,-.03,2.1);reg(onionG,'onion');tag('Red onion',-.43,TOP+.1,-.03,'#fef3c7',.8);
+{const tg=G(trayM,.241,-.258,-.14,-3.142);tg.traverse(o=>{if(o.isMesh){o.material=o.material.clone();o.material.color.set(0xe7e2cf)}})}
+const twzG=layFlat(twz,.109,-.234,-.162,-.262);const twzHome=twzG.position.clone();layFlat(mneedle,.109,-.239,-.113,0);
+const onionG=G(onion,.075,-.323,-.157,2.1,TOP-.005);reg(onionG,'onion');tag('Red onion',-.323,TOP+.1,-.157,'#fef3c7',.8);
 const dishM=new THREE.MeshStandardMaterial({color:0xeaf6ff,roughness:.05,transparent:true,opacity:.45});const STRIP=[];
-CONC.forEach((c,i)=>{const d=new THREE.Mesh(new THREE.CylinderGeometry(.019,.019,.008,24,1,true),dishM);const x=-.42+i*.045,z=.27-.0;d.position.set(x,TOP+.004,-.13);S.add(d);const base=new THREE.Mesh(new THREE.CylinderGeometry(.019,.019,.001,24),dishM);base.position.set(x,TOP+.0005,-.13);S.add(base);
- const sp=new THREE.Mesh(new THREE.BoxGeometry(.012,.0006,.009),M(0xa21caf,{roughness:.5}));sp.position.set(x,TOP+.0015,-.13);sp.visible=false;S.add(sp);STRIP.push(sp);tag(c.toFixed(1),x,TOP+.03,-.13,'#fce7f3',.55)});
-tag('Onion dishes',-.31,TOP+.06,-.13,'#fce7f3',.75);
+CONC.forEach((c,i)=>{const d=new THREE.Mesh(new THREE.CylinderGeometry(.019,.019,.008,24,1,true),dishM);const [x,z]=[[-.296,-.024],[-.204,-.025],[-.25,-.025],[-.25,.021],[-.295,.019],[-.204,.02]][i];d.position.set(x,TOP+.004,z);S.add(d);const base=new THREE.Mesh(new THREE.CylinderGeometry(.019,.019,.001,24),dishM);base.position.set(x,TOP+.0005,z);S.add(base);
+ const sp=new THREE.Mesh(new THREE.BoxGeometry(.012,.0006,.009),M(0xa21caf,{roughness:.5}));sp.position.set(x,TOP+.0015,z);sp.visible=false;S.add(sp);STRIP.push(sp);tag(c.toFixed(1),x,TOP+.03,z,'#fce7f3',.55)});
+tag('Onion dishes',-.25,TOP+.065,-.002,'#fce7f3',.75);
 // microscope
-const microG=G(micro,.3,.36,-.14,-.35);reg(microG,'micro');tag('Microscope',.36,TOP+.34,-.14,'#e0f2fe',.85);
+const microG=G(micro,.3,.29,-.066,-.35);reg(microG,'micro');tag('Microscope',.29,TOP+.34,-.066,'#e0f2fe',.85);
 """
 safety=seg('// safety kit: goggles','// ---------- camera framing')
-safety=safety.replace("place(gogG,-.184,TOP,.252,.25)","place(gogG,.36,TOP,.22,-.4)").replace("tag('Goggles',-.184,TOP+.07,.252,'#fde68a')","tag('Goggles',.36,TOP+.07,.22,'#fde68a')")
-assert '.36,TOP,.22' in safety
+safety=safety.replace("place(gogG,-.184,TOP,.252,.25)","place(gogG,.172,TOP,.127,-.4)").replace("tag('Goggles',-.184,TOP+.07,.252,'#fde68a')","tag('Goggles',.172,TOP+.07,.127,'#fde68a')")
+assert '.172,TOP,.127' in safety
 safety=safety.replace("const RH=hand(1),LH=hand(-1);","const RH=hand(1),LH=hand(-1);const L1=o=>o.traverse(m=>m.layers.set(1));L1(RH);L1(LH);S.traverse(o=>{if(o.isLight)o.layers.enableAll()});")
 camera=seg('// ---------- camera framing','// ---------- tweens')
 camera=camera.replace("let view='Standing';","let view='Close';")
@@ -210,7 +212,7 @@ const act=async(id)=>{if(st.busy)return;st.busy=1;keepWhy='';try{
   CYL.forEach((c,i)=>{c.material.color.set(PCT[i]>0?0xf6e7bb:0xe2cf98)});done('wait');st.a=5;keepWhy='The cylinders in water are firm and swollen. The ones in strong sucrose are soft and bendy: they have lost water by osmosis.'}
  else if(st.phase==='A'&&st.a===5&&id==='balance'){await weighAll(true);done('reweigh');st.a=6;drawRes();$('ov-res').hidden=false}
  else if(id==='graph'){graphUI();$('ov-g').hidden=false}
- else if(st.phase==='B'&&st.b===0&&id==='onion'){await reach(onionG);for(let i=0;i<6;i++){STRIP[i].visible=true;STRIP[i].scale.setScalar(.2);await tween(160,t=>STRIP[i].scale.setScalar(.2+.8*t))}done('peel');st.b=1;keepWhy=STEPS[8][2]}
+ else if(st.phase==='B'&&st.b===0&&id==='onion'){const op=onionG.position.clone().add(new THREE.Vector3(.02,.06,0));for(let i=0;i<6;i++){await carry(twzG,op,i?300:450,.02);const dp=STRIP[i].position.clone().add(new THREE.Vector3(0,.012,0));await carry(twzG,dp,380,.04);STRIP[i].visible=true;STRIP[i].scale.setScalar(.3);await tween(120,t=>STRIP[i].scale.setScalar(.3+.7*t))}await carry(twzG,twzHome,400,.03);await handHome();done('peel');st.b=1;keepWhy=STEPS[8][2]}
  else if(st.phase==='B'&&st.b===1&&id==='micro'){await reach(microG);ES.slide=2;openEye(true);toast('Tap a cell to mark it as plasmolysed')}
  else if(id==='lookup'){openEye(false)}
  else if(id==='clear'){ES.marks[ES.slide]=[];drawEye()}
@@ -244,8 +246,8 @@ const goHome=()=>{const fy=yaw,fp=pitch;const ty=0,tp=Math.atan2(P0.y-TOP,P0.z+.
 const setVis=()=>{const A=st.phase==='A'?st.a:st.phase==='safety'?0:8;CYL.forEach((c,i)=>{c.visible=A>=1;c.scale.setScalar(1);c.material.color.set(0xf1dfae);upright(c,false);
   if(A>=4&&A<6){upright(c,true);c.position.copy(inTube(i))}else if(A>=6)c.position.copy(towelSpot(i));else if(A===3)c.position.set(TUBE[i].position.x,TOP+.0055,TUBE[i].position.z+.07);else c.position.copy(boardSpot(i));
   if(A>=5){const k=1+PCT[i]/100*.9;c.scale.set(Math.cbrt(k),k,Math.cbrt(k));c.material.color.set(PCT[i]>0?0xf6e7bb:0xe2cf98)}});
- STRIP.forEach(s=>{s.visible=st.phase==='done'||st.phase==='B'&&st.b>=1;s.scale.setScalar(1)});borer.position.copy(BORH);borer.rotation.set(0,0,Math.PI/2)};
-const resetAll=()=>{openEye(false);$('ov-g').hidden=true;GX=null;ES.marks={};st={coat:0,gog:0,glo:0,phase:'safety',a:0,b:0,done:{},cnt:{},busy:0};gogG.visible=true;gogTag.visible=true;coatG.visible=true;coatTag.visible=true;place(coatG,2.099,TOP-.34,-.55,0);place(gogG,.36,TOP,.22,-.4);$('vig').classList.remove('on');RH.visible=LH.visible=false;setVis();ui()};
+ STRIP.forEach(s=>{s.visible=st.phase==='done'||st.phase==='B'&&st.b>=1;s.scale.setScalar(1)});borer.position.copy(BORH);borer.rotation.set(0,-.524,Math.PI/2)};
+const resetAll=()=>{openEye(false);$('ov-g').hidden=true;GX=null;ES.marks={};st={coat:0,gog:0,glo:0,phase:'safety',a:0,b:0,done:{},cnt:{},busy:0};gogG.visible=true;gogTag.visible=true;coatG.visible=true;coatTag.visible=true;place(coatG,2.099,TOP-.34,-.55,0);place(gogG,.172,TOP,.127,-.4);$('vig').classList.remove('on');RH.visible=LH.visible=false;setVis();ui()};
 $('b-reset').onclick=resetAll;
 // restore saved progress
 if(st.coat){coatG.visible=false;coatTag.visible=false}if(st.gog){gogG.visible=false;gogTag.visible=false;$('vig').classList.add('on')}if(st.glo){RH.visible=LH.visible=true}
