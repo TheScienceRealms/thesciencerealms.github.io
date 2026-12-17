@@ -8,4 +8,4 @@ let k=2;for(const a of ['pencil','cap','tank','tank','pencil','spray','oven','pe
 await p.fill('#in-f','8');await p.fill('#in-u1','2');await p.fill('#in-u2','6');await p.click('[data-a=measure]');await W();await shot('10');
 await p.fill('#in-r1','0.25');await p.fill('#in-r2','0.75');await p.click('[data-a=rf]');await W();
 await p.selectOption('#in-i1','glycine');await p.selectOption('#in-i2','leucine');await p.click('[data-a=ident]');await W();await shot('11');
-console.log('end',await p.evaluate(()=>[LAB.st().phase,Object.keys(LAB.st().done).length]));console.log('errs',errs);await b.close();srv.kill()})().catch(x=>{console.log('ERR',x.message);process.exit(1)});
+await p.click('#labx-calc');await p.waitForTimeout(300);await p.click('[data-a=exam]');await p.waitForTimeout(600);await shot('12');await p.click('#labx-hide');await p.waitForTimeout(400);await shot('13');console.log('end',await p.evaluate(()=>[LAB.st().phase,Object.keys(LAB.st().done).length]));console.log('errs',errs);await b.close();srv.kill()})().catch(x=>{console.log('ERR',x.message);process.exit(1)});

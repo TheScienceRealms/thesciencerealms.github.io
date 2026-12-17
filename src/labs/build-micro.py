@@ -233,8 +233,8 @@ const act=async(id)=>{if(st.busy)return;st.busy=1;keepWhy='';try{
  else if(id==='swapO'){smG.visible=true;place(smG,SMX,TOP,SMZ,-.15);smTag.visible=true;slideG.visible=true;onStage(slideG);MS.slide='onion';MS.sx=160;MS.sy=40;if(MS.obj!==400){MS.obj=400}drawEye()}
  else if(id==='check'){const a=+$('in-epu').value,b=+$('in-um').value;
   if(!$('in-epu').value){toast('Type how many eyepiece units long cell X is')}
-  else if(Math.abs(a-80)>3){toast(a>83?'Too long. Is the left end exactly on 0? Read where the right end is.':'Too short. Line the left end up with 0 and read the right end.')}
-  else{done('epu');if(!$('in-um').value){toast('Now times your units by 2.5 µm');st.busy=0;keepWhy=STEPS[8][2];return finish()}else if(Math.abs(b-a*2.5)>1.5){toast(`Not quite: ${a} units × 2.5 µm = ?`);st.busy=0;keepWhy=STEPS[8][2];return finish()}else{done('len');keepWhy=`Cell X is about ${Math.round(a*2.5)} µm long (${a} × 2.5 µm). Onion epidermis cells are long and narrow, like bricks in a wall, and the iodine has stained each nucleus brown.`;st.phase='done';openEye(false)}}}
+  else if(Math.abs(a-80)>6){toast(a>86?'Too long. Is the left end exactly on 0? Read where the right end is.':'Too short. Line the left end up with 0 and read the right end.')}
+  else{done('epu');if(!$('in-um').value){toast('Now times your units by 2.5 µm');st.busy=0;keepWhy=STEPS[8][2];return finish()}else if(Math.abs(b-a*2.5)>Math.max(3,a*2.5*.03)){toast(`Not quite: ${a} units × 2.5 µm = ?`);st.busy=0;keepWhy=STEPS[8][2];return finish()}else{done('len');keepWhy=`Cell X is about ${Math.round(a*2.5)} µm long (${a} × 2.5 µm). Onion epidermis cells are long and narrow, like bricks in a wall, and the iodine has stained each nucleus brown.`;st.phase='done';openEye(false)}}}
  else if(id==='micrometer'&&st.phase==='cal'&&MS.slide!=='micro'){openEye(true);st.busy=0;return act('swapM')}
  else if(['iodine','onion','cover','slide','micrometer'].includes(id)&&st.gog){toast('Not yet: follow the method card')}
  else if(id==='exam'){drawExam();$('ov-id').hidden=false}

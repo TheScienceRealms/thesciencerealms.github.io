@@ -31,7 +31,7 @@ const ui=()=>{['coat','gog','glo'].forEach(k=>$('c-'+k).classList.toggle('ok',!!
  acts.innerHTML=html;S1.innerHTML=word(S1.innerHTML)};
 // ---------- the paper close-up, with a ruler ----------
 const PVD=document.createElement('div');PVD.id='pview';PVD.hidden=true;PVD.innerHTML='<canvas id="pv-c" width="430" height="640"></canvas><p id="pv-cap">Your chromatogram · ruler in cm, 0 on the origin line</p>';document.body.appendChild(PVD);
-const PVS=document.createElement('style');PVS.textContent='#pview{position:fixed;left:max(12px,env(safe-area-inset-left));top:50%;transform:translateY(-50%);z-index:30;background:rgba(11,22,34,.92);border-radius:16px;padding:10px;box-shadow:0 14px 40px rgba(0,0,0,.5)}#pview canvas{display:block;height:min(72vh,640px);width:auto;border-radius:8px}#pview p{margin:6px 2px 0;color:#cbd5e1;font-size:12px}#calcw{position:fixed;right:max(12px,env(safe-area-inset-right));bottom:max(12px,env(safe-area-inset-bottom));z-index:31;background:#1f2937;border-radius:16px;padding:10px;width:220px;box-shadow:0 14px 40px rgba(0,0,0,.5)}#calcw .d{background:#c7d2b8;color:#111;font:700 22px ui-monospace,monospace;text-align:right;padding:8px 10px;border-radius:8px;min-height:30px;overflow:hidden}#calcw .k{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:8px}#calcw button{padding:10px 0;border-radius:8px;border:0;background:#374151;color:#fff;font:700 16px Inter,sans-serif;cursor:pointer}#calcw button.o{background:#f59e0b;color:#111}#calcw .x{position:absolute;top:-10px;right:-10px;width:28px;height:28px;padding:0;border-radius:50%;background:#ef4444}@media(max-width:700px){#pview{top:auto;bottom:max(10px,env(safe-area-inset-bottom));transform:none}#pview canvas{height:min(42vh,420px)}}';document.head.appendChild(PVS);
+const PVS=document.createElement('style');PVS.textContent='#pview{position:fixed;left:max(12px,env(safe-area-inset-left));top:50%;transform:translateY(-50%);z-index:20;background:rgba(11,22,34,.92);border-radius:16px;padding:10px;box-shadow:0 14px 40px rgba(0,0,0,.5)}#pview canvas{display:block;height:min(72vh,640px);width:auto;border-radius:8px}#pview p{margin:6px 2px 0;color:#cbd5e1;font-size:12px}@media(max-width:700px){#pview{top:auto;bottom:max(10px,env(safe-area-inset-bottom));transform:none}#pview canvas{height:min(42vh,420px)}}';document.head.appendChild(PVS);
 let PV=false;const pvc=$('pv-c').getContext('2d');
 const drawPV=()=>{const K=35,ox=70,oy=22,W=PW*K,H=PH*K;pvc.fillStyle='#0b1622';pvc.fillRect(0,0,430,640);pvc.drawImage(PC,ox,oy,W,H);
  // ruler: 0 at the origin line, going up
@@ -41,11 +41,6 @@ const drawPV=()=>{const K=35,ox=70,oy=22,W=PW*K,H=PH*K;pvc.fillStyle='#0b1622';p
  if(GUIDE!=null){pvc.strokeStyle='#22d3ee';pvc.lineWidth=2;pvc.beginPath();pvc.moveTo(rx,GUIDE);pvc.lineTo(ox+W,GUIDE);pvc.stroke();pvc.lineWidth=1}};
 let GUIDE=null;$('pv-c').addEventListener('click',e=>{const r=e.target.getBoundingClientRect();GUIDE=(e.clientY-r.top)*640/r.height;drawPV()});
 const openPV=v=>{PV=v;PVD.hidden=!v;if(v)drawPV();ui()};
-// ---------- calculator ----------
-const CW=document.createElement('div');CW.id='calcw';CW.hidden=true;CW.innerHTML='<button class="x" data-k="close">×</button><div class="d" id="cd">0</div><div class="k">'+['7','8','9','÷','4','5','6','×','1','2','3','−','0','.','=','+','C','(',')','⌫'].map(k=>`<button data-k="${k}" class="${'÷×−+='.includes(k)?'o':''}">${k}</button>`).join('')+'</div>';document.body.appendChild(CW);
-let cexp='';CW.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.k;if(k==='close'){CW.hidden=true;return}
- if(k==='C')cexp='';else if(k==='⌫')cexp=cexp.slice(0,-1);else if(k==='='){try{const v=Function('"use strict";return ('+cexp.replace(/÷/g,'/').replace(/×/g,'*').replace(/−/g,'-')+')')();cexp=String(Math.round(v*10000)/10000)}catch(_){cexp='Error'}}else{if(cexp==='Error')cexp='';cexp+=k}
- $('cd').textContent=cexp||'0'});
 // ---------- hands, carrying, leaning ----------
 const RHOFF=new THREE.Vector3(.035,-.015,.1);const handTo=(p,o=RHOFF)=>{if(RH.visible)RH.position.copy(C.worldToLocal(p.clone()).add(o))};
 const LHOFF=new THREE.Vector3(-.05,.004,.1);const lhTo=p=>{if(LH.visible)LH.position.copy(C.worldToLocal(p.clone()).add(LHOFF))};
@@ -76,7 +71,7 @@ const act=async(id)=>{if(st.busy)return;st.busy=1;keepWhy='';try{
  else if(id==='gloves'){if(!st.coat){toast('Lab coat first!')}else if(!st.glo){st.glo=1;[RH,LH].forEach(h=>{h.visible=true;const to=h.position.clone();h.position.y-=.3;moveTo(h,to,700,0)});toast('Gloves on')}}
  else if(id==='goggles'){if(!st.glo){toast('Gloves before goggles!')}else if(!st.gog){await moveTo(gogG,C.position.clone().add(new THREE.Vector3(0,-.05,-.1)),700,.05);gogG.visible=false;gogTag.visible=false;$('vig').classList.add('on');st.gog=1;toast('Goggles on. Let’s run a chromatogram!');goHome()}}
  else if(!st.gog&&!['exam','results','calc'].includes(id)){toast('Finish the safety steps first')}
- else if(id==='calc'){CW.hidden=!CW.hidden}
+ else if(id==='calc'){window.labCalc&&window.labCalc()}
  else if(id==='look'){openPV(!PV)}
  else if(st.phase==='A'&&st.a===0&&(id==='pencil'||id==='paper')){arrow.visible=false;paperTag.visible=false;leanTo(PAPERHOME,.6,600);const a=pw(16,cy(0)),b=pw(PC.width-16,cy(0));
   await penUpright();await carry(PEN,penUp(a),600,.04);await tween(1100,t=>{PEN.position.lerpVectors(penUp(a),penUp(b),t);handTo(PEN.position)});PS.line=1;drawPaper();
@@ -107,7 +102,7 @@ const act=async(id)=>{if(st.busy)return;st.busy=1;keepWhy='';try{
  else if(st.phase==='A'&&st.a===6&&(id==='oven'||id==='paper')){arrow.visible=false;
   await carry(paper,HOODP.clone().add(new THREE.Vector3(0,.05,0)),300,0);hold(paper,new THREE.Vector3(.1,-.2,-.38));paper.rotation.set(-1.15,0,0);RH.position.copy(HOME_R);
   await walk(R_OVEN,ST_OVEN,-Math.PI/2);
-  unhold(paper);const front=OVENP.clone().add(OVFRONT.clone().multiplyScalar(.26));leanTo(OVENP,.3,600);await ovenDoors(true);await carry(paper,front,600,.03);paper.rotation.set(-Math.PI/2,0,0);await carry(paper,OVENP.clone().add(new THREE.Vector3(0,-.01,0)),700,0);await handHome();await ovenDoors(false);
+  unhold(paper);const front=OVENP.clone().add(OVFRONT.clone().multiplyScalar(.34));leanTo(OVENP,.2,600);await ovenDoors(true);await carry(paper,front,600,.03);paper.rotation.set(-Math.PI/2,0,0);await carry(paper,OVENP.clone().add(new THREE.Vector3(0,-.01,0)),700,0);await handHome();await ovenDoors(false);
   await waitCard('⏱ 5 minutes at 100 °C…',1800);PS.dev=1;drawPaper();await ovenDoors(true);await carry(paper,front,600,0);ovenDoors(false);await leanTo(OVENP,0,400);done('heat');
   hold(paper,new THREE.Vector3(.1,-.2,-.38));paper.rotation.set(-1.15,0,0);RH.position.copy(HOME_R);toast('Purple spots! Back to your bench to circle them');
   await walk(R_BACK,ST_BENCH,0);unhold(paper);flatPaper(paper.position.clone());await carry(paper,PAPERHOME,700,.03);await handHome();goHome();st.a=7}
@@ -121,8 +116,8 @@ const act=async(id)=>{if(st.busy)return;st.busy=1;keepWhy='';try{
   if(isNaN(r1)||isNaN(r2))toast('Type both Rf values');else if(r1>1||r2>1)toast('Rf is always less than 1: divide the spot distance by the solvent front distance');else if(!ok(r1,a))toast(`Lower spot: ${a} ÷ ${f} = ?`);else if(!ok(r2,b))toast(`Upper spot: ${b} ÷ ${f} = ?`);else{done('rf');keepWhy=`Rf = ${a} ÷ ${f} = ${(a/f).toFixed(2)} and ${b} ÷ ${f} = ${(b/f).toFixed(2)}. `+STEPS[9][2];st.b=2}}
  else if(id==='ident'){const i1=$('in-i1').value,i2=$('in-i2').value;if(!i1||!i2)toast('Choose an amino acid for each spot');else if(i1!=='glycine')toast('Lower spot: which known amino acid travelled the same distance? Look at lanes A, B and C');else if(i2!=='leucine')toast('Upper spot: compare it with lanes A, B and C');else{done('ident');keepWhy='Lower spot Rf 0.25 matches A (glycine); upper spot Rf 0.75 matches B (leucine). '+STEPS[10][2];st.phase='done'}}
  else if(['pencil','cap','rack','tank','spray','oven','paper'].includes(id)){if(st.phase==='B'||st.phase==='done'){if(id==='paper')openPV(!PV);else toast('Your chromatogram is finished: use the paper close-up')}else toast('Not yet: follow the method card')}
- else if(id==='exam'){drawExam();$('ov-id').hidden=false}
- else if(id==='results'){drawRes();$('ov-res').hidden=false}
+ else if(id==='exam'){openPV(false);drawExam();$('ov-id').hidden=false}
+ else if(id==='results'){openPV(false);drawRes();$('ov-res').hidden=false}
  }finally{st.busy=0;const k=keepWhy;ui();if(k&&!$('why').textContent)$('why').textContent=k}};
 $('acts').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||st.busy)return;act(b.dataset.a)});
 $('acts').addEventListener('keydown',e=>{if(e.key!=='Enter')return;const m={'in-f':'measure','in-u1':'measure','in-u2':'measure','in-r1':'rf','in-r2':'rf'}[e.target.id];if(m)act(m)});
@@ -134,13 +129,13 @@ R.domElement.addEventListener('pointerup',e=>{const d=down;down=null;if(!d||d.dr
 // results + exam
 const drawRes=()=>{$('rt').innerHTML=(st.meas?`<p style="margin:0 0 10px"><b>Your results:</b> solvent front ${st.meas[0]} cm · U spots ${st.meas[1]} cm and ${st.meas[2]} cm · Rf ${(st.meas[1]/st.meas[0]).toFixed(2)} and ${(st.meas[2]/st.meas[0]).toFixed(2)}</p>`:'')+'<div class="scroll"><table><tr><th></th><th>Step</th><th>Why it matters</th></tr>'+STEPS.map(r=>{const f=st.done[r[0]];return `<tr><td>${f?'✅':'⬜'}</td><td>${r[1]}</td><td>${f?r[2]:'<span style="color:#64748b">Not done yet</span>'}</td></tr>`}).join('')+'</table></div>'};
 const drawExam=()=>{$('exam').innerHTML=QS.map(([q,o],i)=>`<div class="q" data-q="${i}"><p>${i+1}. ${q}</p>${o.map((x,j)=>`<button data-j="${j}">${x}</button>`).join('')}</div>`).join('')};
-$('b-res').onclick=()=>{drawRes();$('ov-res').hidden=false};$('b-id').onclick=()=>{drawExam();$('ov-id').hidden=false};
+$('b-res').onclick=()=>{openPV(false);drawRes();$('ov-res').hidden=false};$('b-id').onclick=()=>{openPV(false);drawExam();$('ov-id').hidden=false};
 document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>{b.closest('.ov').hidden=true;ui()});
 $('exam').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const q=b.closest('.q');const i=+q.dataset.q;q.querySelectorAll('button').forEach((x,j)=>{x.disabled=true;if(j===QS[i][2])x.classList.add('right')});if(+b.dataset.j!==QS[i][2])b.classList.add('wrong')});
 $('b-view').onclick=goHome;$('b-cam').textContent='View: '+view;$('b-cam').onclick=()=>{const ks=Object.keys(VIEWS);view=ks[(ks.indexOf(view)+1)%ks.length];$('b-cam').textContent='View: '+view;frame();goHome()};
 const setVis=()=>{HOLD.slice().forEach(unhold);Object.assign(PS,{line:0,spots:0,wet:0,front:0,dev:0,circ:0,ninh:0});paper.visible=true;flatPaper(PAPERHOME);drawPaper();lid.position.copy(LIDON);SPR.position.copy(SPRHOME);SPR.rotation.set(0,0,0);sprTag.visible=true;paperTag.visible=true;capT.visible=false;
  PEN.position.copy(PENHOME);PEN.quaternion.copy(PENQ0);OVD.forEach(d=>d.pv.rotation.y=d.shut);BASE.set(0,0,0);BYAW=0;WALKP=null;LEANK=0;yaw=0;frame()};
-const resetAll=()=>{openPV(false);CW.hidden=true;st={coat:0,gog:0,glo:0,phase:'safety',a:0,b:0,done:{},busy:0,meas:null};gogG.visible=true;gogTag.visible=true;coatG.visible=true;coatTag.visible=true;place(coatG,2.099,TOP-.34,-.55,0);place(gogG,.231,TOP,.226,-.4);$('vig').classList.remove('on');RH.visible=LH.visible=false;setVis();goHome();ui()};
+const resetAll=()=>{openPV(false);st={coat:0,gog:0,glo:0,phase:'safety',a:0,b:0,done:{},busy:0,meas:null};gogG.visible=true;gogTag.visible=true;coatG.visible=true;coatTag.visible=true;place(coatG,2.099,TOP-.34,-.55,0);place(gogG,.231,TOP,.226,-.4);$('vig').classList.remove('on');RH.visible=LH.visible=false;setVis();goHome();ui()};
 $('b-reset').onclick=resetAll;
 // restore saved progress (the run restarts from the first step, safety kept)
 if(st.coat){coatG.visible=false;coatTag.visible=false}if(st.gog){gogG.visible=false;gogTag.visible=false;$('vig').classList.add('on')}if(st.glo){RH.visible=LH.visible=true}
