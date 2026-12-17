@@ -44,10 +44,11 @@ input[type=color]{width:44px;height:32px;border:0;background:none;padding:0;curs
 @media(max-width:700px){#side{top:auto;left:12px;right:12px;width:auto;height:45%}#hint{max-width:calc(100vw - 28px)}#toast{left:50%}}
 </style>
 <div id="load"><div><b style="font-size:20px">Opening the studio…</b><p id="lp" style="color:var(--muted)">0%</p></div></div>
-<div id="hint">Drag empty space to orbit · scroll or pinch to zoom · tap equipment to pick it, then drag it along the bench</div>
+<div id="hint"><b>Move:</b> W A S D walk · R / F up and down · + / − zoom · Shift = faster · drag to look around · right-drag to slide · tap equipment to pick it, then drag it</div>
 <div id="toast"></div><div id="drop">Drop your .glb model to add it</div>
 <aside id="side">
 <h1>Lab Studio</h1><p class="s">Design the bench, then copy your layout code.</p>
+<h2>View</h2><div class="chips"><button data-view="bench">Bench</button><button data-view="top">Top-down</button><button data-view="room">Whole room</button><button data-view="hood">Fume cupboard</button></div>
 <h2>Practical</h2><select id="prac"><option value="food">1 · Biochemical tests</option><option value="chrom">2 · Chromatography</option><option value="micro">5 · Microscopy</option><option value="osmo">6 · Water potential</option><option value="mito">7 · Mitosis</option><option value="heart">10 · Heart dissection</option><option disabled>More practicals added as they’re built</option></select>
 <h2>Selected item</h2>
 <div id="sel"><p class="s" id="selname">Nothing picked. Tap a piece of equipment.</p>
@@ -179,7 +180,7 @@ const addItem=(kind,name,x,z,ry,id,extra)=>{const g=LIB[kind]?LIB[kind]():extra;
 const loadPrac=async p=>{items.splice(0).forEach(o=>S.remove(o));sel=null;showSel();const all=[...PRACS[p].map((r,i)=>[p+'-'+i,r]),...ROOMKIT.map((r,i)=>['room-'+i,r])];for(const [id,[k,n,x,z,ry,o]] of all){let g;try{g=k.startsWith('x:')?addItem(k,n,x,z,ry,id,await makeX(k)):addItem(k,n,x,z,ry,id)}catch(e){continue}
  if(o&&o.s){g.scale.setScalar(o.s);g.userData.home.s=o.s}if(o&&o.lift){g.userData.lift=o.lift;g.position.y=TOP+o.lift;g.userData.home.lift=o.lift}}};
 // ---------- camera ----------
-const OC=new OrbitControls(C,R.domElement);OC.target.set(0,TOP+.05,0);C.position.set(0,TOP+.85,1.15);OC.minDistance=.3;OC.maxDistance=4;OC.maxPolarAngle=Math.PI*.49;OC.enableDamping=true;OC.update();
+const OC=new OrbitControls(C,R.domElement);OC.target.set(0,TOP+.05,0);C.position.set(0,TOP+.85,1.15);OC.minDistance=.3;OC.maxDistance=10;OC.zoomSpeed=1.6;OC.screenSpacePanning=false;OC.panSpeed=1.2;OC.maxPolarAngle=Math.PI*.49;OC.enableDamping=true;OC.update();
 const size2=()=>{const narrow=innerWidth<700;const w=innerWidth,h=innerHeight;R.setSize(w,h);C.aspect=w/h;C.fov=narrow?70:50;C.updateProjectionMatrix();C.setViewOffset(w,h,narrow?0:160,narrow?h*.2:0,w,h)};size2();addEventListener('resize',size2);
 // ---------- selection + dragging ----------
 const outline=new THREE.BoxHelper(new THREE.Object3D(),0xffd60a);outline.visible=false;S.add(outline);
@@ -230,5 +231,13 @@ const openPrac=async p=>{$('lp').textContent='';await loadPrac(p);let s=null;try
 $('prac').onchange=async e=>{toast('Loading practical…');await openPrac(e.target.value);toast('Ready')};
 await openPrac('food');
 $('load').hidden=true;window.READY=1;window.STUDIO={layout,items,pick,C,OC,sel:()=>sel};
-(function f(){requestAnimationFrame(f);OC.update();R.render(S,C)})();
+const KEYS={};let lastT=performance.now();
+addEventListener('keydown',e=>{if(/INPUT|SELECT|TEXTAREA/.test(document.activeElement?.tagName||''))return;const k=e.key.toLowerCase();if('wasdrf'.includes(k)&&k.length===1&&!e.ctrlKey&&!e.metaKey){KEYS[k]=1;e.preventDefault()}if(e.key==='+'||e.key==='='){dolly(.8);e.preventDefault()}if(e.key==='-'||e.key==='_'){dolly(1.25);e.preventDefault()}KEYS.shift=e.shiftKey});
+addEventListener('keyup',e=>{KEYS[e.key.toLowerCase()]=0;KEYS.shift=e.shiftKey});addEventListener('blur',()=>{for(const k in KEYS)KEYS[k]=0});
+const dolly=f=>{const v=C.position.clone().sub(OC.target);const d=THREE.MathUtils.clamp(v.length()*f,OC.minDistance,OC.maxDistance);C.position.copy(OC.target).add(v.setLength(d))};
+const clampT=()=>{const t=OC.target,o=t.clone();t.x=THREE.MathUtils.clamp(t.x,-3.1,3.3);t.z=THREE.MathUtils.clamp(t.z,-.55,5);t.y=THREE.MathUtils.clamp(t.y,.05,2.6);C.position.add(t.clone().sub(o))};
+const VIEWS={bench:[[0,TOP+.85,1.15],[0,TOP+.05,0]],top:[[0,7.5,1.6],[0,0,1.5]],room:[[.2,2.4,5.6],[0,.8,1]],hood:[[-1.9,TOP+.75,1.2],[-2.35,TOP+.2,-.1]]};
+document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>{const [p,t]=VIEWS[b.dataset.view];C.position.set(...p);OC.target.set(...t);OC.update()});
+const walk=dt=>{const f=new THREE.Vector3();C.getWorldDirection(f);f.y=0;if(f.lengthSq()<1e-6)f.set(0,0,-1);f.normalize();const r=new THREE.Vector3(-f.z,0,f.x);const m=new THREE.Vector3();if(KEYS.w)m.add(f);if(KEYS.s)m.sub(f);if(KEYS.d)m.add(r);if(KEYS.a)m.sub(r);if(KEYS.r)m.y+=1;if(KEYS.f)m.y-=1;if(m.lengthSq()===0)return;const sp=(KEYS.shift?3.2:1.3)*dt;m.normalize().multiplyScalar(sp);C.position.add(m);OC.target.add(m);clampT()};
+(function f(){requestAnimationFrame(f);const now=performance.now();walk(Math.min(.05,(now-lastT)/1000));lastT=now;OC.update();R.render(S,C)})();
 </script>
