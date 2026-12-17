@@ -56,7 +56,7 @@ const act=async(id)=>{if(st.busy)return;st.busy=1;keepWhy='';try{
  else if(id==='gloves'){if(!st.coat){toast('Lab coat first!')}else if(!st.glo){st.glo=1;[RH,LH].forEach(h=>{h.visible=true;const to=h.position.clone();h.position.y-=.3;moveTo(h,to,700,0)});toast('Gloves on')}}
  else if(id==='goggles'){if(!st.glo){toast('Gloves before goggles!')}else if(!st.gog){await moveTo(gogG,C.position.clone().add(new THREE.Vector3(0,-.05,-.1)),700,.05);gogG.visible=false;gogTag.visible=false;$('vig').classList.add('on');st.gog=1;toast('Goggles on. Let’s find some dividing cells!');goHome()}}
  else if(!st.gog&&!['exam','results'].includes(id)){toast('Finish the safety steps first')}
- else if(st.phase==='A'&&st.a===0&&(id==='onion'||id==='scalpel')){arrow.visible=false;const rt=ROOTS[2];const rb=box(rt);const end=new THREE.Vector3((rb.min.x+rb.max.x)/2,rb.min.y+.004,(rb.min.z+rb.max.z)/2);
+ else if(st.phase==='A'&&st.a===0&&(id==='onion'||id==='scalpel')){arrow.visible=false;const rt=ROOTPICK;const rb=box(rt);const end=new THREE.Vector3((rb.min.x+rb.max.x)/2,rb.min.y+.004,(rb.min.z+rb.max.z)/2);
   tip.position.copy(end);tip.rotation.set(0,0,0);tip.visible=true;rt.scale.y=.85;rt.position.y+=.004;
   await carry(tip,new THREE.Vector3(TX,TOP+.0085,TZ),900,.05,'L');tip.rotation.set(0,.3,Math.PI/2);leanTo(new THREE.Vector3(TX,TOP,TZ),.55,600);
   const h0=scalG.position.clone();await carry(scalG,new THREE.Vector3(TX+.03,TOP+.03,TZ+.005),500,.03);const a=scalG.position.clone();for(let k=0;k<2;k++){await tween(220,t=>{scalG.position.y=a.y-.022*Math.sin(Math.PI*t);handTo(scalG.position)})}
@@ -114,7 +114,7 @@ const goHome=()=>{const fy=yaw,fp=pitch;const ty=0,tp=Math.atan2(P0.y-TOP,P0.z+.
 const setVis=()=>{const A=st.phase==='A'?st.a:st.phase==='safety'?0:7;tip.visible=A>=1&&A<4;tipM.color.set(A>=3?0x1e3a8a:0xf8f4e6);if(A>=1&&A<4){tip.rotation.set(0,.3,Math.PI/2);tip.position.copy(A===1?new THREE.Vector3(TX,TOP+.0085,TZ):slideTop())}
  smear.visible=A>=4;if(A>=5){if(cover.parent!==slideG){cover.position.copy(slideTop().add(new THREE.Vector3(0,.001,0)));slideG.attach(cover)}coverTag.visible=false}else{if(cover.parent!==S)S.attach(cover);cover.position.copy(CVP);coverTag.visible=true}
  if(A>=7){slideG.position.copy(STAGE);slideG.rotation.y=-.35;slideTag.visible=false}else{slideG.position.set(SLX,TOP,SLZ);slideG.rotation.y=0;slideTag.visible=true}fpaper.position.copy(FPP);paperTag.visible=A<6};
-const resetAll=()=>{openEye(false);ES.marks=[];ES.found={};ES.mode='i';st={coat:0,gog:0,glo:0,phase:'safety',a:0,b:0,s:0,done:{},busy:0};gogG.visible=true;gogTag.visible=true;coatG.visible=true;coatTag.visible=true;place(coatG,2.099,TOP-.34,-.55,0);place(gogG,.36,TOP,.2,-.4);$('vig').classList.remove('on');RH.visible=LH.visible=false;ROOTS[2].scale.y=1;setVis();ui()};
+const resetAll=()=>{openEye(false);ES.marks=[];ES.found={};ES.mode='i';st={coat:0,gog:0,glo:0,phase:'safety',a:0,b:0,s:0,done:{},busy:0};gogG.visible=true;gogTag.visible=true;coatG.visible=true;coatTag.visible=true;place(coatG,2.099,TOP-.34,-.55,0);place(gogG,.271,TOP,.262,-.4);$('vig').classList.remove('on');RH.visible=LH.visible=false;ROOTPICK.scale.y=1;ROOTPICK.position.y=0;setVis();ui()};
 $('b-reset').onclick=resetAll;
 // restore saved progress
 if(st.coat){coatG.visible=false;coatTag.visible=false}if(st.gog){gogG.visible=false;gogTag.visible=false;$('vig').classList.add('on')}if(st.glo){RH.visible=LH.visible=true}

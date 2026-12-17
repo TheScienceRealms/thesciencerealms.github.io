@@ -14,7 +14,7 @@ R("QUIZTOPLASM · 3D PRACTICAL 6 · CCEA 1.5.4</small><h1>Water potential: potat
 R("0 / 12 steps</span>","0 / 13 steps</span>")
 R("AS-style questions on water potential.","AS-style questions on mitosis.")
 a=s.index('<p class="credit">3D models:');b=s.index('</p>',a)
-s=s[:a]+'<p class="credit">3D models: microscope, lab bench, fume hood, fridge, eye wash, skeleton, anatomical heart, DNA and glucose by vinish.dev (CC BY 4.0); purple onion by mjkzz, beaker by itschemistry2, amber dropper bottle by 1catalogue, scalpel by Judith Solomon, mounted needle recoloured from an awl by mnardia1996mor (all Sketchfab, CC BY 4.0); gloves, goggles, water bath, lab coat and salt lattice from mint.gg (CC0). Photos: root tip squash taken by Adrianna Kelly at school; prepared slide “Onion root mitosis” by staticd (Wikimedia Commons, CC BY-SA 3.0). Tile, slide, coverslip, filter paper and roots drawn in code.'+s[b:]
+s=s[:a]+'<p class="credit">3D models: microscope, lab bench, fume hood, fridge, eye wash, skeleton, anatomical heart, DNA and glucose by vinish.dev (CC BY 4.0); onion by ScanWOW.com, beaker by itschemistry2, metal tray by silvershieldassets, amber dropper bottle by 1catalogue, scalpel by Judith Solomon, mounted needle recoloured from an awl by mnardia1996mor (all Sketchfab, CC BY 4.0); onion roots from Open 3D Models (CC BY 4.0); gloves, goggles, water bath, lab coat and salt lattice from mint.gg (CC0). Photos: root tip squash taken by Adrianna Kelly at school; prepared slide “Onion root mitosis” by staticd (Wikimedia Commons, CC BY-SA 3.0). Tile, slide, coverslip, filter paper and water drawn in code.'+s[b:]
 R("⏱ 24 hours later…","⏱ 5 minutes later…")
 cut('data=r"""','"""\nrender=seg','data=r"""'+open('mito-data.js').read())
 line('render=re.sub(r"let bench,glove',open('mito-render-line.txt').read().rstrip('\n'),1)
@@ -25,7 +25,7 @@ R("g.fillText('Water potential',40,80)","g.fillText('Mitosis',40,80)")
 R("assert 'Water potential' in render","assert 'Mitosis' in render")
 R("render.replace('const NMOD=16;','const NMOD=23;')","render.replace('const NMOD=16;','const NMOD=19;')")
 cut('bench=r"""','"""\nsafety=seg','bench=r"""'+open('mito-bench.js').read())
-R("place(gogG,.172,TOP,.127,-.4)","place(gogG,.36,TOP,.2,-.4)");R("tag('Goggles',.172,TOP+.07,.127,","tag('Goggles',.36,TOP+.07,.2,");R("assert '.172,TOP,.127' in safety","assert '.36,TOP,.2' in safety")
+R("place(gogG,.172,TOP,.127,-.4)","place(gogG,.271,TOP,.262,-.4)");R("tag('Goggles',.172,TOP+.07,.127,","tag('Goggles',.271,TOP+.07,.262,");R("assert '.172,TOP,.127' in safety","assert '.271,TOP,.262' in safety")
 cut('ui=r"""','"""\ntail=seg','ui=r"""'+open('mito-ui.js').read())
 line('tail=re.sub(r"window',open('mito-lab-line.txt').read().rstrip('\n'))
 line("assert 'gclick' in tail","assert 'stg:' in tail")
