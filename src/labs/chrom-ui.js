@@ -24,7 +24,7 @@ const ui=()=>{['coat','gog','glo'].forEach(k=>$('c-'+k).classList.toggle('ok',!!
  else if(st.phase==='safety'){st.phase='A';st.a=0;return ui()}
  else if(st.phase==='A'){const P=ASTEP[st.a];S1.innerHTML=`Step ${st.a+1} of 8 · `+P[1];html=`<button class="go" data-a="${P[0]}">${P[2]}</button>`;if(st.a!==6)pointAt(P[0])}
  else if(st.phase==='B'){html=`<div class="mrow"><button data-a="look">${PV?'Hide the paper':'Look at the paper'}</button><button data-a="calc">Calculator</button></div>`;
-  if(st.b===0){S1.innerHTML='Use the ruler to measure, in <b>cm</b>, from the <b>origin line</b> to the <b>solvent front</b>, and to the <b>centre</b> of each spot in lane <b>U</b>.';html=`<div class="mrow"><label>Solvent front <input id="in-f" type="number" step="0.1" inputmode="decimal" placeholder="cm"></label></div><div class="mrow"><label>U lower spot <input id="in-u1" type="number" step="0.1" inputmode="decimal" placeholder="cm"></label><label>U upper spot <input id="in-u2" type="number" step="0.1" inputmode="decimal" placeholder="cm"></label></div><div class="mrow"><button class="go" data-a="measure">Check</button></div>`+html}
+  if(st.b===0){S1.innerHTML='Use the ruler to measure, in <b>cm</b>, from the <b>origin line</b> to the <b>solvent front</b>, and to the <b>centre</b> of each spot in lane <b>U</b>. Measure to the nearest mm (0.1 cm). Tap the close-up to place a guide line.';html=`<div class="mrow"><label>Solvent front <input id="in-f" type="number" step="0.1" inputmode="decimal" placeholder="cm"></label></div><div class="mrow"><label>U lower spot <input id="in-u1" type="number" step="0.1" inputmode="decimal" placeholder="cm"></label><label>U upper spot <input id="in-u2" type="number" step="0.1" inputmode="decimal" placeholder="cm"></label></div><div class="mrow"><button class="go" data-a="measure">Check</button></div>`+html}
   else if(st.b===1){const [f,u1,u2]=st.meas;S1.innerHTML=`Solvent front = <b>${f} cm</b>, U spots = <b>${u1} cm</b> and <b>${u2} cm</b>. Work out the <b>Rf value</b> of each U spot, to 2 decimal places.`;html=`<div class="mrow"><label>Rf lower <input id="in-r1" type="number" step="0.01" inputmode="decimal" placeholder="0.00"></label><label>Rf upper <input id="in-r2" type="number" step="0.01" inputmode="decimal" placeholder="0.00"></label><button class="go" data-a="rf">Check</button></div>`+html}
   else if(st.b===2){S1.innerHTML='Compare your Rf values with the known amino acids A, B and C. Which amino acid is each spot in <b>U</b>?';const opt='<option value="">choose…</option>'+Object.keys(AA_RF).map(k=>`<option>${k}</option>`).join('');html=`<div class="mrow"><label>Lower spot <select id="in-i1">${opt}</select></label><label>Upper spot <select id="in-i2">${opt}</select></label><button class="go" data-a="ident">Check</button></div>`+html}}
  else if(st.phase==='done'){S1.innerHTML='Practical complete! The unknown mixture contained <b>glycine</b> and <b>leucine</b>. Put the spray back, wash your hands, then try the exam questions.';html=`<button class="go" data-a="exam">Exam questions</button><button data-a="results">My results</button><button data-a="look">${PV?'Hide the paper':'Look at the paper'}</button>`}
@@ -37,7 +37,9 @@ const drawPV=()=>{const K=35,ox=70,oy=22,W=PW*K,H=PH*K;pvc.fillStyle='#0b1622';p
  // ruler: 0 at the origin line, going up
  const rx=8,y0=oy+H-ORIG*K;pvc.fillStyle='#fef9c3';pvc.fillRect(rx,oy-6,52,H+12);pvc.strokeStyle='#111';pvc.fillStyle='#111';pvc.font='700 12px Inter,Arial';pvc.textAlign='right';
  for(let mm=-15;mm<=130;mm++){const y=y0-mm*K/10;if(y<oy-4||y>oy+H+4)continue;const L=mm%10===0?20:mm%5===0?13:7;pvc.lineWidth=mm%10===0?1.6:1;pvc.beginPath();pvc.moveTo(rx+52,y);pvc.lineTo(rx+52-L,y);pvc.stroke();if(mm%10===0&&mm>=0)pvc.fillText(String(mm/10),rx+30,y+4)}
- pvc.strokeStyle='rgba(250,204,21,.7)';pvc.setLineDash([4,4]);pvc.beginPath();pvc.moveTo(rx+52,y0);pvc.lineTo(ox+W,y0);pvc.stroke();pvc.setLineDash([])};
+ pvc.strokeStyle='rgba(250,204,21,.7)';pvc.setLineDash([4,4]);pvc.beginPath();pvc.moveTo(rx+52,y0);pvc.lineTo(ox+W,y0);pvc.stroke();pvc.setLineDash([]);
+ if(GUIDE!=null){pvc.strokeStyle='#22d3ee';pvc.lineWidth=2;pvc.beginPath();pvc.moveTo(rx,GUIDE);pvc.lineTo(ox+W,GUIDE);pvc.stroke();pvc.lineWidth=1}};
+let GUIDE=null;$('pv-c').addEventListener('click',e=>{const r=e.target.getBoundingClientRect();GUIDE=(e.clientY-r.top)*640/r.height;drawPV()});
 const openPV=v=>{PV=v;PVD.hidden=!v;if(v)drawPV();ui()};
 // ---------- calculator ----------
 const CW=document.createElement('div');CW.id='calcw';CW.hidden=true;CW.innerHTML='<button class="x" data-k="close">×</button><div class="d" id="cd">0</div><div class="k">'+['7','8','9','÷','4','5','6','×','1','2','3','−','0','.','=','+','C','(',')','⌫'].map(k=>`<button data-k="${k}" class="${'÷×−+='.includes(k)?'o':''}">${k}</button>`).join('')+'</div>';document.body.appendChild(CW);
@@ -65,8 +67,9 @@ const ST_BENCH=new THREE.Vector3(0,0,0),ST_HOOD=new THREE.Vector3(-2.35,0,-.15),
 const R_HOOD=[[0,.95],[-1.6,.95],[-2.35,.95]],R_OVEN=[[-2.35,1.1],[1.95,1.3],[1.95,2.64]],R_BACK=[[1.95,2.64],[1.95,1.3],[0,1.3],[0,.95]];
 // ---------- actions ----------
 const penTo=(p,ms=350)=>{const f=PEN.position.clone();return tween(ms,t=>{PEN.position.lerpVectors(f,p,ease(t));handTo(PEN.position)})};
-const penHome=async()=>{await carry(PEN,PENHOME,500,.03);PEN.rotation.copy(PENROT)};
-const penUp=p=>p.clone().add(new THREE.Vector3(.035,.006,-.01));// the pencil's centre sits a little up-right of its tip
+const penUpright=()=>{const q=PEN.quaternion.clone();return tween(220,t=>PEN.quaternion.slerpQuaternions(q,PENQUP,ease(t)))};
+const penHome=async()=>{await carry(PEN,PENHOME,500,.03);const q=PEN.quaternion.clone();await tween(200,t=>PEN.quaternion.slerpQuaternions(q,PENQ0,ease(t)))};
+const penUp=p=>p.clone().add(PENOFF).add(new THREE.Vector3(0,.0004,0));// group position that puts the pencil tip on p
 const waitCard=async(txt,ms,fn)=>{$('wait').firstElementChild.textContent=txt;$('wait').hidden=false;await tween(ms,t=>fn&&fn(t));$('wait').hidden=true};
 const act=async(id)=>{if(st.busy)return;st.busy=1;keepWhy='';try{
  if(id==='coat'){if(!st.coat){await moveTo(coatG,C.position.clone().add(new THREE.Vector3(0,-.6,0)),800,.05);coatG.visible=false;coatTag.visible=false;st.coat=1;toast('Lab coat on and buttoned up')}}
@@ -76,7 +79,7 @@ const act=async(id)=>{if(st.busy)return;st.busy=1;keepWhy='';try{
  else if(id==='calc'){CW.hidden=!CW.hidden}
  else if(id==='look'){openPV(!PV)}
  else if(st.phase==='A'&&st.a===0&&(id==='pencil'||id==='paper')){arrow.visible=false;paperTag.visible=false;leanTo(PAPERHOME,.6,600);const a=pw(16,cy(0)),b=pw(PC.width-16,cy(0));
-  await carry(PEN,penUp(a),600,.04);PEN.rotation.z+=.5;await tween(1100,t=>{PEN.position.lerpVectors(penUp(a),penUp(b),t);handTo(PEN.position)});PS.line=1;drawPaper();PEN.rotation.z-=.5;
+  await penUpright();await carry(PEN,penUp(a),600,.04);await tween(1100,t=>{PEN.position.lerpVectors(penUp(a),penUp(b),t);handTo(PEN.position)});PS.line=1;drawPaper();
   await penHome();await handHome();await leanTo(PAPERHOME,0,500);goHome();done('line');st.a=1}
  else if(st.phase==='A'&&st.a===1&&(id==='cap'||id==='rack')){arrow.visible=false;leanTo(PAPERHOME.clone().add(new THREE.Vector3(.04,0,-.12)),.35,600);capT.position.copy(capG.position).add(new THREE.Vector3(0,.04,0));capT.visible=true;
   for(let i=0;i<4;i++){const T=RACKT[i];await carry(capT,T.clone().add(new THREE.Vector3(0,.06,0)),i?450:650,.03);await tween(260,t=>{capT.position.y=T.y+.06-.05*Math.sin(Math.PI*t);handTo(capT.position)});
@@ -89,7 +92,7 @@ const act=async(id)=>{if(st.busy)return;st.busy=1;keepWhy='';try{
   await waitCard('⏱ About 40 minutes later…',3200,t=>{PS.wet=(FRONT+.2)*t;if(t-last>.03||t===1){last=t;drawPaper()}});await leanTo(new THREE.Vector3(TKX,TOP+.08,TKZ),0,500);goHome();done('run');st.a=4}
  else if(st.phase==='A'&&st.a===4&&(id==='pencil'||id==='tank'||id==='paper')){arrow.visible=false;await carry(lid,LIDOFF,600,.06,'L');await handHome();const IN=paper.position.clone();
   await carry(paper,IN.clone().add(new THREE.Vector3(0,.14,0)),600,0);await tween(350,t=>{paper.rotation.x=-Math.PI/2*ease(t);handTo(paper.position)});await carry(paper,PAPERHOME,700,.03);await handHome();
-  PS.wet=FRONT;drawPaper();leanTo(PAPERHOME,.6,600);const a=pw(16,cy(FRONT)),b=pw(PC.width-16,cy(FRONT));await carry(PEN,penUp(a),500,.04);await tween(900,t=>{PEN.position.lerpVectors(penUp(a),penUp(b),t);handTo(PEN.position)});PS.front=1;drawPaper();
+  PS.wet=FRONT;drawPaper();leanTo(PAPERHOME,.6,600);const a=pw(16,cy(FRONT)),b=pw(PC.width-16,cy(FRONT));await penUpright();await carry(PEN,penUp(a),500,.04);await tween(900,t=>{PEN.position.lerpVectors(penUp(a),penUp(b),t);handTo(PEN.position)});PS.front=1;drawPaper();
   await penHome();await handHome();await carry(lid,LIDON,500,.05,'L');await handHome();await leanTo(PAPERHOME,0,500);await tween(900,t=>{PS.wet=FRONT*(1-t);drawPaper()});PS.wet=0;drawPaper();goHome();done('front');st.a=5}
  else if(st.phase==='A'&&st.a===5&&(id==='spray'||id==='paper')){arrow.visible=false;sprTag.visible=false;
   await carry(paper,paper.position.clone().add(new THREE.Vector3(0,.05,0)),300,0);hold(paper,new THREE.Vector3(.1,-.2,-.38));paper.rotation.set(-1.15,0,0);RH.position.copy(HOME_R);
@@ -104,19 +107,19 @@ const act=async(id)=>{if(st.busy)return;st.busy=1;keepWhy='';try{
  else if(st.phase==='A'&&st.a===6&&(id==='oven'||id==='paper')){arrow.visible=false;
   await carry(paper,HOODP.clone().add(new THREE.Vector3(0,.05,0)),300,0);hold(paper,new THREE.Vector3(.1,-.2,-.38));paper.rotation.set(-1.15,0,0);RH.position.copy(HOME_R);
   await walk(R_OVEN,ST_OVEN,-Math.PI/2);
-  unhold(paper);const front=OVENP.clone().add(new THREE.Vector3(-.22,0,0));leanTo(OVENP,.3,600);await carry(paper,front,600,.03);await carry(paper,OVENP,600,0);paper.visible=false;await handHome();
-  await waitCard('⏱ 5 minutes at 100 °C…',1800);PS.dev=1;drawPaper();paper.visible=true;await carry(paper,front,600,0);await leanTo(OVENP,0,400);done('heat');
+  unhold(paper);const front=OVENP.clone().add(OVFRONT.clone().multiplyScalar(.26));leanTo(OVENP,.3,600);await ovenDoors(true);await carry(paper,front,600,.03);paper.rotation.set(-Math.PI/2,0,0);await carry(paper,OVENP.clone().add(new THREE.Vector3(0,-.01,0)),700,0);await handHome();await ovenDoors(false);
+  await waitCard('⏱ 5 minutes at 100 °C…',1800);PS.dev=1;drawPaper();await ovenDoors(true);await carry(paper,front,600,0);ovenDoors(false);await leanTo(OVENP,0,400);done('heat');
   hold(paper,new THREE.Vector3(.1,-.2,-.38));paper.rotation.set(-1.15,0,0);RH.position.copy(HOME_R);toast('Purple spots! Back to your bench to circle them');
   await walk(R_BACK,ST_BENCH,0);unhold(paper);flatPaper(paper.position.clone());await carry(paper,PAPERHOME,700,.03);await handHome();goHome();st.a=7}
  else if(st.phase==='A'&&st.a===7&&(id==='pencil'||id==='paper')){arrow.visible=false;leanTo(PAPERHOME,.6,600);
   const spots=[];LANES.forEach(([,,x,ds])=>ds.forEach(d=>spots.push(pw(x*PX,cy(d)))));
-  for(const c of spots){await carry(PEN,penUp(c.clone().add(new THREE.Vector3(.006,0,0))),350,.02);await tween(520,t=>{const a=t*Math.PI*2;PEN.position.copy(penUp(c.clone().add(new THREE.Vector3(Math.cos(a)*.006,0,Math.sin(a)*.005))));handTo(PEN.position)})}
+  await penUpright();for(const c of spots){await carry(PEN,penUp(c.clone().add(new THREE.Vector3(.006,0,0))),350,.02);await tween(520,t=>{const a=t*Math.PI*2;PEN.position.copy(penUp(c.clone().add(new THREE.Vector3(Math.cos(a)*.006,0,Math.sin(a)*.005))));handTo(PEN.position)})}
   PS.circ=1;drawPaper();await penHome();await handHome();await leanTo(PAPERHOME,0,500);goHome();done('circle');st.phase='B';st.b=0;openPV(true)}
  else if(id==='measure'){const f=parseFloat($('in-f').value),u1=parseFloat($('in-u1').value),u2=parseFloat($('in-u2').value);
-  if([f,u1,u2].some(isNaN))toast('Fill in all three distances in cm');else if(Math.abs(f-FRONT)>.15)toast('Check the solvent front: measure from the origin line (0) to the dashed pencil line');else{const [a,b]=[u1,u2].sort((x,y)=>x-y);if(Math.abs(a-2.1)>.15||Math.abs(b-5.84)>.15)toast('Check the U spots: measure to the centre of each spot');else{st.meas=[f,a,b];done('measure');st.b=1}}}
- else if(id==='rf'){const [f,a,b]=st.meas,r1=parseFloat($('in-r1').value),r2=parseFloat($('in-r2').value);const ok=(r,d)=>Math.abs(r-d/f)<=.015||Math.abs(r-d/FRONT)<=.015;
+  if([f,u1,u2].some(isNaN))toast('Fill in all three distances in cm');else if(Math.abs(f-FRONT)>.2)toast('Check the solvent front: measure from the origin line (0) to the dashed pencil line');else{const [a,b]=[u1,u2].sort((x,y)=>x-y);if(Math.abs(a-2.0)>.2||Math.abs(b-6.0)>.2)toast('Check the U spots: measure from the origin line (0) to the centre of each circled spot');else{st.meas=[f,a,b];done('measure');st.b=1}}}
+ else if(id==='rf'){const [f,a,b]=st.meas,r1=parseFloat($('in-r1').value),r2=parseFloat($('in-r2').value);const ok=(r,d)=>Math.abs(r-d/f)<=.015||Math.abs(r-d/FRONT)<=.02;
   if(isNaN(r1)||isNaN(r2))toast('Type both Rf values');else if(r1>1||r2>1)toast('Rf is always less than 1: divide the spot distance by the solvent front distance');else if(!ok(r1,a))toast(`Lower spot: ${a} ÷ ${f} = ?`);else if(!ok(r2,b))toast(`Upper spot: ${b} ÷ ${f} = ?`);else{done('rf');keepWhy=`Rf = ${a} ÷ ${f} = ${(a/f).toFixed(2)} and ${b} ÷ ${f} = ${(b/f).toFixed(2)}. `+STEPS[9][2];st.b=2}}
- else if(id==='ident'){const i1=$('in-i1').value,i2=$('in-i2').value;if(!i1||!i2)toast('Choose an amino acid for each spot');else if(i1!=='glycine')toast('Lower spot: which known amino acid travelled the same distance? Look at lanes A, B and C');else if(i2!=='leucine')toast('Upper spot: compare it with lanes A, B and C');else{done('ident');keepWhy='Lower spot Rf 0.26 matches A (glycine); upper spot Rf 0.73 matches B (leucine). '+STEPS[10][2];st.phase='done'}}
+ else if(id==='ident'){const i1=$('in-i1').value,i2=$('in-i2').value;if(!i1||!i2)toast('Choose an amino acid for each spot');else if(i1!=='glycine')toast('Lower spot: which known amino acid travelled the same distance? Look at lanes A, B and C');else if(i2!=='leucine')toast('Upper spot: compare it with lanes A, B and C');else{done('ident');keepWhy='Lower spot Rf 0.25 matches A (glycine); upper spot Rf 0.75 matches B (leucine). '+STEPS[10][2];st.phase='done'}}
  else if(['pencil','cap','rack','tank','spray','oven','paper'].includes(id)){if(st.phase==='B'||st.phase==='done'){if(id==='paper')openPV(!PV);else toast('Your chromatogram is finished: use the paper close-up')}else toast('Not yet: follow the method card')}
  else if(id==='exam'){drawExam();$('ov-id').hidden=false}
  else if(id==='results'){drawRes();$('ov-res').hidden=false}
@@ -136,7 +139,7 @@ document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>{b.closest('.
 $('exam').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const q=b.closest('.q');const i=+q.dataset.q;q.querySelectorAll('button').forEach((x,j)=>{x.disabled=true;if(j===QS[i][2])x.classList.add('right')});if(+b.dataset.j!==QS[i][2])b.classList.add('wrong')});
 $('b-view').onclick=goHome;$('b-cam').textContent='View: '+view;$('b-cam').onclick=()=>{const ks=Object.keys(VIEWS);view=ks[(ks.indexOf(view)+1)%ks.length];$('b-cam').textContent='View: '+view;frame();goHome()};
 const setVis=()=>{HOLD.slice().forEach(unhold);Object.assign(PS,{line:0,spots:0,wet:0,front:0,dev:0,circ:0,ninh:0});paper.visible=true;flatPaper(PAPERHOME);drawPaper();lid.position.copy(LIDON);SPR.position.copy(SPRHOME);SPR.rotation.set(0,0,0);sprTag.visible=true;paperTag.visible=true;capT.visible=false;
- PEN.position.copy(PENHOME);PEN.rotation.copy(PENROT);BASE.set(0,0,0);BYAW=0;WALKP=null;LEANK=0;yaw=0;frame()};
+ PEN.position.copy(PENHOME);PEN.quaternion.copy(PENQ0);OVD.forEach(d=>d.pv.rotation.y=d.shut);BASE.set(0,0,0);BYAW=0;WALKP=null;LEANK=0;yaw=0;frame()};
 const resetAll=()=>{openPV(false);CW.hidden=true;st={coat:0,gog:0,glo:0,phase:'safety',a:0,b:0,done:{},busy:0,meas:null};gogG.visible=true;gogTag.visible=true;coatG.visible=true;coatTag.visible=true;place(coatG,2.099,TOP-.34,-.55,0);place(gogG,.231,TOP,.226,-.4);$('vig').classList.remove('on');RH.visible=LH.visible=false;setVis();goHome();ui()};
 $('b-reset').onclick=resetAll;
 // restore saved progress (the run restarts from the first step, safety kept)

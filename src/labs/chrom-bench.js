@@ -8,7 +8,14 @@ const PXo=(m,len,x,z,ry,lift,s=1,flat)=>{const c=m.clone(true);if(flat){const q=
 const glassM=()=>new THREE.MeshStandardMaterial({color:0xeaf6ff,roughness:.05,transparent:true,opacity:.3,side:THREE.DoubleSide,depthWrite:false});
 // ---- the rest of the room (from the Studio layout) ----
 const bench2=PXo(bench,null,3.077,2.997,-1.571,-.89);
-const ovenG=PXo(oven,.3,3.029,2.64,-1.085,0);reg(ovenG,'oven');const ovB=box(ovenG);const OVENP=ovB.getCenter(new THREE.Vector3());tag('Drying oven',OVENP.x,ovB.max.y+.06,OVENP.z,'#fde68a',.8);
+// drying oven with two hinged doors (the model comes with them open, so close them first)
+const OVD=[];const ovenG=(()=>{const m=oven;m.updateMatrixWorld(true);const body=m.getObjectByName('body_low'),B=box(body),cx=(B.min.x+B.max.x)/2,w=B.max.x-B.min.x,dp=B.max.z-B.min.z;
+ ['door1_low','door2_low'].forEach(n=>{const d=m.getObjectByName(n);if(!d)return;const left=box(d).getCenter(new THREE.Vector3()).x<cx;const pv=new THREE.Group();pv.position.set(left?B.min.x:B.max.x,0,B.max.z);m.add(pv);pv.updateMatrixWorld(true);pv.attach(d);
+  let best=0,bs=1e9;for(let a=-Math.PI;a<=Math.PI;a+=.01){pv.rotation.y=a;pv.updateMatrixWorld(true);const b=box(d);let sc=b.max.z-b.min.z;if(b.min.x<B.min.x-w*.06||b.max.x>B.max.x+w*.06)sc+=10;if(b.min.z<B.max.z-dp*.25)sc+=10;if(sc<bs){bs=sc;best=a}}
+  OVD.push({pv,shut:best,open:best+(left?-1.75:1.75)});pv.rotation.y=best});
+ m.updateMatrixWorld(true);fitMax(m,.32);const g=centre(m);g.position.set(3.029,TOP,2.64);g.rotation.y=-1.085;g.traverse(o=>{if(o.isMesh){o.castShadow=true;o.receiveShadow=true}});S.add(g);return g})();
+reg(ovenG,'oven');ovenG.updateMatrixWorld(true);const ovB=box(ovenG);const OVENP=ovB.getCenter(new THREE.Vector3());const OVFRONT=new THREE.Vector3(Math.sin(-1.085),0,Math.cos(-1.085));tag('Drying oven',OVENP.x,ovB.max.y+.06,OVENP.z,'#fde68a',.8);
+const ovenDoors=(open,ms=700)=>Promise.all(OVD.map(d=>{const a=d.pv.rotation.y,b=open?d.open:d.shut;return tween(ms,t=>{d.pv.rotation.y=a+(b-a)*ease(t)})}));
 [[gcabM,1.9,-2.661,4.19,1.571,-.89],[cabM,.95,-2.994,2.595,1.571,-.89],[wcupM,.8,-2.991,2.602,1.571,.57],[wbWall,1.5,-3.148,1.147,1.309,.05],[stool,.72,2.364,3.797,-1.047,-.89],[stool,.72,2.319,2.287,-1.833,-.89],[bset,.18,-3.002,2.395,.785,-.16],[bun,.3,-2.966,2.718,1.571,-.16,1.21],
  [flam,1.1,-1.745,5.582,3.142,-.89,1.773],[wbMob,1.5,2.226,5.093,3.666,-.89,1.002],[bsc,1.6,-.166,5.546,3.142,-.89,1.1],[ext,.55,.72,5.741,3.142,-.89,1.21],[isl,1.8,.1,3,0,-.89],[micro,.32,.211,2.454,1.833,-.026,1.034],[bset,.18,-.113,2.706,3.142,-.026],[hps,.22,.04,3.049,4.713,-.026,1.21],[cent,.28,.206,3.396,1.833,-.026,1.001],[abal,.3,.094,3.707,4.713,-.026],
  [stool,.72,-.55,2.5,1.571,-.89],[stool,.72,-.55,3.35,1.709,-.89],[stool,.72,.732,2.457,-1.347,-.89],[stool,.72,.694,3.467,1.247,-.89]].forEach(([m,l,x,z,ry,lf,s])=>PXo(m,l,x,z,ry,lf,s||1));
@@ -39,7 +46,16 @@ const PAPERHOME=new THREE.Vector3(-.019,TOP+.0008,.226);const flatPaper=p=>{pape
 const paperTag=tag('Chromatography paper',-.019,TOP+.03,.31,'#f1f5f9',.7);
 const pw=(px,py,base=PAPERHOME)=>new THREE.Vector3(base.x+(px/PC.width-.5)*PW/100,base.y+.002,base.z+(py/PC.height-.5)*PH/100);// texture px to world (paper lying flat)
 // pencil, ruler, calculator
-const PEN=layFlat(pencil,.09,.09,.253,-.485);reg(PEN,'pencil');const PENHOME=PEN.position.clone(),PENROT=PEN.rotation.clone();tag('Pencil',.1,TOP+.03,.3,'#e0f2fe',.7);
+const PEN=layFlat(pencil,.09,.09,.253,-.485);reg(PEN,'pencil');const PENHOME=PEN.position.clone(),PENQ0=PEN.quaternion.clone();
+// find the sharpened end (the narrower end) so the pencil can stand on its tip when writing
+const {PENQUP,PENOFF}=(()=>{const pos0=PEN.position.clone(),q0=PEN.quaternion.clone();PEN.position.set(0,0,0);PEN.quaternion.identity();PEN.updateMatrixWorld(true);const pts=[],v=new THREE.Vector3();
+ PEN.traverse(o=>{if(!o.isMesh)return;const p=o.geometry.attributes.position;const st=Math.max(1,Math.floor(p.count/4000));for(let i=0;i<p.count;i+=st)pts.push(v.fromBufferAttribute(p,i).applyMatrix4(o.matrixWorld).clone())});
+ const bb=new THREE.Box3().setFromPoints(pts),sz=bb.getSize(new THREE.Vector3()),ax=sz.x>=sz.z?'x':'z',oth=ax==='x'?'z':'x',L=sz[ax],lo=bb.min[ax],hi=bb.max[ax],mid=(bb.min[oth]+bb.max[oth])/2,midY=(bb.min.y+bb.max.y)/2;
+ const end=f=>{const sel=pts.filter(p=>f(p[ax]));const r=sel.reduce((s,p)=>s+Math.hypot(p[oth]-mid,p.y-midY),0)/Math.max(1,sel.length);return r};
+ const rLo=end(c=>c<lo+L*.08),rHi=end(c=>c>hi-L*.08);const tipAtHi=rHi<rLo;
+ const tip=new THREE.Vector3(),tail=new THREE.Vector3();tip[ax]=tipAtHi?hi:lo;tail[ax]=tipAtHi?lo:hi;tip[oth]=tail[oth]=mid;tip.y=tail.y=midY;
+ const u=tail.clone().sub(tip).normalize(),w=new THREE.Vector3(.32,.92,.22).normalize();const q=new THREE.Quaternion().setFromUnitVectors(u,w);
+ const off=tip.clone().applyQuaternion(q).negate();PEN.position.copy(pos0);PEN.quaternion.copy(q0);PEN.updateMatrixWorld(true);return {PENQUP:q,PENOFF:off}})();tag('Pencil',.1,TOP+.03,.3,'#e0f2fe',.7);
 const rulerG=new THREE.Group();{const m=new THREE.Mesh(new THREE.BoxGeometry(.16,.002,.025),M(0xf8fafc,{roughness:.5}));rulerG.add(m);for(let i=0;i<=15;i++){const t=new THREE.Mesh(new THREE.BoxGeometry(.0008,.0005,i%5?.006:.011),M(0x111111));t.position.set(-.075+i*.01,.0012,-.0125+(i%5?.003:.0055));rulerG.add(t)}}rulerG.position.set(-.138,TOP+.001,.25);rulerG.rotation.y=-1.309;S.add(reg(rulerG,'ruler'));
 const CALC=layFlat(calc,.165,-.33,.2,.25);reg(CALC,'calc');tag('Calculator',-.33,TOP+.03,.2,'#e0f2fe',.7);
 // capillary tubes in a dish; one tube does the spotting

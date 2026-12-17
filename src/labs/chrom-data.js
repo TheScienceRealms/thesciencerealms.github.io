@@ -12,8 +12,8 @@ const STEPS=[['line','Pencil origin line drawn 2 cm from the bottom','Pencil is 
  ['ident','Amino acids identified','Match the Rf values of the unknown spots with the known amino acids, which were run on the same paper in the same solvent.']];
 // chromatogram (paper 11 × 15.4 cm, 40 px per cm on the texture)
 const PX=40,PW=11,PH=15.4,ORIG=2,FRONT=8.0;
-const LANES=[['A','glycine',2,[2.1]],['B','leucine',4.33,[5.84]],['C','lysine',6.67,[1.12]],['U','unknown mixture',9,[2.1,5.84]]];
-const AA_RF={glycine:.26,leucine:.73,lysine:.14};
+const LANES=[['A','glycine',2,[2.0]],['B','leucine',4.33,[6.0]],['C','lysine',6.67,[1.2]],['U','unknown mixture',9,[2.0,6.0]]];
+const AA_RF={glycine:.25,leucine:.75,lysine:.15};
 const QS=[["Why is the origin line drawn in pencil and not ink?",["Graphite does not dissolve in the solvent, but ink would dissolve and run up the paper","Pencil is easier to see after spraying","Ink reacts with ninhydrin"],0],
  ["Why must the solvent level be below the origin line?",["So the amino acids do not dissolve into the solvent in the tank","So the paper does not fall over","So the solvent front is easier to see"],0],
  ["Why is the paper only held by its top edge, wearing gloves?",["Amino acids from skin would contaminate the paper and give extra spots","To stop the paper tearing","To keep the paper warm"],0],
