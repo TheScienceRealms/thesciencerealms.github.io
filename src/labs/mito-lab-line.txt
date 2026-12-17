@@ -1,0 +1,1 @@
+tail=re.sub(r"window\.LAB=\{.*?\};","window.LAB={look:(y,p)=>{yaw=y;pitch=p;frame()},act,st:()=>st,ui,ES,drawEye,openEye,stg:k=>{const s=600/1000*SC;return [STG[k][0]*s,STG[k][1]*s]}};",tail,flags=re.S)
