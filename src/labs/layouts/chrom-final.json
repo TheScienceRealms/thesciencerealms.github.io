@@ -1,0 +1,276 @@
+{
+"v": 1,
+"prac": "chrom",
+"items": [
+[
+"glovebox",
+"Glove box",
+0.038,
+-0.161,
+0.12,
+0.43,
+1
+],
+[
+"goggles",
+"Safety goggles",
+0.231,
+0.226,
+-0.4,
+0,
+1
+],
+[
+"ctank",
+"Chromatography tank",
+-0.207,
+-0.063,
+0,
+0,
+1.21
+],
+[
+"cpaper",
+"Chromatography paper",
+-0.019,
+0.226,
+0,
+0,
+1.101
+],
+[
+"x:s-pencil",
+"Pencil",
+0.09,
+0.253,
+-0.485,
+0,
+1
+],
+[
+"ruler",
+"Ruler",
+-0.138,
+0.25,
+-1.309,
+0,
+1
+],
+[
+"captubes",
+"Capillary tubes",
+0.1,
+0.106,
+0,
+0,
+1
+],
+[
+"x:v-test-tube-rack",
+"Amino acid samples",
+0.08,
+-0.06,
+0,
+0,
+1
+],
+[
+"bottle",
+"Solvent",
+0.197,
+0.044,
+0,
+0,
+1
+],
+[
+"x:s-mist-sprayer",
+"Ninhydrin spray",
+-0.083,
+0.014,
+0,
+0,
+1.21
+],
+[
+"x:v-flammables-cabinet",
+"Flammables cabinet",
+-1.745,
+5.582,
+3.142,
+-0.89,
+1.773
+],
+[
+"x:s-whiteboard-mobile",
+"Mobile whiteboard",
+2.226,
+5.093,
+3.666,
+-0.89,
+1.002
+],
+[
+"x:m-biosafety-cabinet",
+"Biosafety cabinet",
+-0.166,
+5.546,
+3.142,
+-0.89,
+1.1
+],
+[
+"x:s-fire-extinguisher",
+"Fire extinguisher",
+0.72,
+5.741,
+3.142,
+-0.89,
+1.21
+],
+[
+"x:s-island-bench",
+"Island bench",
+0.1,
+3,
+0,
+-0.89,
+1
+],
+[
+"x:v-microscope",
+"Microscope (island)",
+0.211,
+2.454,
+1.833,
+-0.026,
+1.034
+],
+[
+"x:v-beaker-set",
+"Beaker set (island)",
+-0.113,
+2.706,
+3.142,
+-0.026,
+1
+],
+[
+"x:v-hot-plate-stirrer",
+"Hot plate stirrer",
+0.04,
+3.049,
+4.713,
+-0.026,
+1.21
+],
+[
+"x:m-benchtop-lab-centrifuge",
+"Centrifuge",
+0.206,
+3.396,
+1.833,
+-0.026,
+1.001
+],
+[
+"x:v-analytical-balance",
+"Analytical balance",
+0.094,
+3.707,
+4.713,
+-0.026,
+1
+],
+[
+"x:s-lab-stool",
+"Lab stool",
+-0.55,
+2.5,
+1.571,
+-0.89,
+1
+],
+[
+"x:s-lab-stool",
+"Lab stool",
+-0.55,
+3.35,
+1.709,
+-0.89,
+1
+],
+[
+"x:s-lab-stool",
+"Lab stool",
+0.732,
+2.457,
+-1.347,
+-0.89,
+1
+],
+[
+"x:s-lab-stool",
+"Lab stool",
+0.694,
+3.467,
+1.247,
+-0.89,
+1
+],
+[
+"pTable",
+"Poster: periodic table",
+3.396,
+3.002,
+-1.571,
+0.66,
+1.949
+],
+[
+"pRules",
+"Poster: lab rules",
+0.97,
+5.883,
+3.142,
+0.39,
+1.773
+],
+[
+"pHazard",
+"Poster: hazard symbols",
+2.417,
+5.804,
+3.142,
+0.425,
+1.611
+],
+[
+"pMitosis",
+"Poster: stages of mitosis",
+-3.168,
+4.154,
+1.571,
+1.125,
+1.101
+],
+[
+"pAmino",
+"Poster: amino acids & chromatography",
+-3.197,
+3.202,
+1.571,
+1.125,
+1.1
+],
+[
+"pCell",
+"Poster: animal cell",
+-3.184,
+5.16,
+1.571,
+1.12,
+1.21
+]
+]
+}
