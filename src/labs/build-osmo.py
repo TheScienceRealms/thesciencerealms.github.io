@@ -91,18 +91,22 @@ const balG=G(scaleM,.15,.356,.185,-.774);reg(balG,'balance');const balB=box(balG
 let massTag=null;const showMass=t=>{if(massTag)S.remove(massTag);massTag=tag(t,PAN.x+.03,PAN.y+.05,PAN.z,'#dcfce7',.9)};showMass('0.00 g');
 const watchG=G(watchM,.06,.147,-.03,-.3);reg(watchG,'watch');tag('Stopwatch',.147,TOP+.06,-.03,'#e0f2fe',.75);
 // boiling tubes in the rack (the rack's own tubes are hidden)
-fitMax(rackM,.21);rackM.traverse(o=>{if(o.isMesh&&o.material&&/Glass|Liquid|Cork/.test(o.material.name))o.visible=false});const rackG=new THREE.Group();rackG.add(rackM);place(rackG,-.011,TOP,-.094,0);reg(rackG,'rack');const rb=box(rackG);
+fitMax(rackM,.21);const RGL=[];rackM.traverse(o=>{if(o.isMesh&&o.material&&/Glass|Liquid|Cork/.test(o.material.name)){o.visible=false;if(/Glass/.test(o.material.name))RGL.push(o)}});const rackG=new THREE.Group();rackG.add(rackM);place(rackG,-.011,TOP,-.094,0);reg(rackG,'rack');const rb=box(rackG);
+const HOLES=(()=>{rackG.updateMatrixWorld(true);const pts=[];const v=new THREE.Vector3();RGL.forEach(m=>{const pa=m.geometry.attributes.position;for(let i=0;i<pa.count;i+=3){v.fromBufferAttribute(pa,i).applyMatrix4(m.matrixWorld);pts.push([v.x,v.y,v.z])}});
+ const cl=[];pts.forEach(([x,y,z])=>{let c=cl.find(c=>Math.hypot(c.x-x,c.z-z)<.009);if(!c){c={x,z,n:0,sx:0,sz:0,miny:1e9,maxy:-1e9};cl.push(c)}c.n++;c.sx+=x;c.sz+=z;c.miny=Math.min(c.miny,y);c.maxy=Math.max(c.maxy,y)});
+ return cl.filter(c=>c.n>20).map(c=>({x:c.sx/c.n,z:c.sz/c.n,y0:c.miny,y1:c.maxy}))})();window.HOLES=HOLES;
 const glassM=new THREE.MeshStandardMaterial({color:0xeaf6ff,roughness:.05,transparent:true,opacity:.3,side:THREE.DoubleSide,depthWrite:false});
-const TUBE=[];CONC.forEach((c,i)=>{const g=new THREE.Group();const t=new THREE.Mesh(new THREE.CylinderGeometry(.0095,.0095,.13,20,1,true),glassM);t.position.y=.065;g.add(t);const bt=new THREE.Mesh(new THREE.SphereGeometry(.0095,16,8,0,6.283,Math.PI/2,Math.PI/2),glassM);g.add(bt);
- const lq=new THREE.Mesh(new THREE.CylinderGeometry(.0088,.0088,.07,20),new THREE.MeshStandardMaterial({color:0xdbeafe,roughness:.1,transparent:true,opacity:.45,depthWrite:false}));lq.position.y=.035;g.add(lq);
- const x=rb.min.x+(rb.max.x-rb.min.x)*(.115+i*.154);g.position.set(x,TOP+.008,(rb.min.z+rb.max.z)/2+.012);S.add(g);TUBE.push(g);tag(c.toFixed(1),x,TOP+.16,g.position.z,'#fef9c3',.6)});
+const TH=HOLES.filter(h=>h.y1-h.y0>.1),HX=[...new Set(TH.map(h=>+h.x.toFixed(3)))].sort((a,b)=>a-b),HZ=TH.length?Math.max(...TH.map(h=>h.z)):null,HY=TH.length?Math.min(...TH.map(h=>h.y0)):TOP+.008;
+const TUBE=[];CONC.forEach((c,i)=>{const g=new THREE.Group();const t=new THREE.Mesh(new THREE.CylinderGeometry(.0085,.0085,.14,20,1,true),glassM);t.position.y=.07;g.add(t);const bt=new THREE.Mesh(new THREE.SphereGeometry(.0085,16,8,0,6.283,Math.PI/2,Math.PI/2),glassM);bt.position.y=.0085;g.add(bt);t.position.y=.0085+.07;
+ const lq=new THREE.Mesh(new THREE.CylinderGeometry(.0079,.0079,.065,20),new THREE.MeshStandardMaterial({color:0xdbeafe,roughness:.1,transparent:true,opacity:.45,depthWrite:false}));lq.position.y=.041;g.add(lq);
+ const x=HX.length===6?HX[i]:rb.min.x+(rb.max.x-rb.min.x)*(.115+i*.154);g.position.set(x,HY,HZ??(rb.min.z+rb.max.z)/2+.012);S.add(g);TUBE.push(g);tag(c.toFixed(1),x,TOP+.185,g.position.z,'#fef9c3',.6)});
 tag('Sucrose (mol dm⁻³)',-.011,TOP+.19,-.094,'#e0f2fe',.8);
-const inTube=i=>TUBE[i].position.clone().add(new THREE.Vector3(0,.022,0));
+const inTube=i=>TUBE[i].position.clone().add(new THREE.Vector3(0,.026,0));
 // red onion and six dishes for part B
 {const tg=G(trayM,.241,-.258,-.14,-3.142);tg.traverse(o=>{if(o.isMesh){o.material=o.material.clone();o.material.color.set(0xe7e2cf)}})}
 const twzG=layFlat(twz,.109,-.234,-.162,-.262);const twzHome=twzG.position.clone();layFlat(mneedle,.109,-.239,-.113,0);
 const onionG=G(onion,.075,-.323,-.157,2.1,TOP-.005);reg(onionG,'onion');tag('Red onion',-.323,TOP+.1,-.157,'#fef3c7',.8);
-const dishM=new THREE.MeshStandardMaterial({color:0xeaf6ff,roughness:.05,transparent:true,opacity:.45});const STRIP=[];
+const dishM=new THREE.MeshStandardMaterial({color:0xeaf6ff,roughness:.05,transparent:true,opacity:.45});const STRIP=[];const EDGE=EDGE0;
 CONC.forEach((c,i)=>{const d=new THREE.Mesh(new THREE.CylinderGeometry(.019,.019,.008,24,1,true),dishM);const [x,z]=[[-.296,-.024],[-.204,-.025],[-.25,-.025],[-.25,.021],[-.295,.019],[-.204,.02]][i];d.position.set(x,TOP+.004,z);S.add(d);const base=new THREE.Mesh(new THREE.CylinderGeometry(.019,.019,.001,24),dishM);base.position.set(x,TOP+.0005,z);S.add(base);
  const sp=new THREE.Mesh(new THREE.BoxGeometry(.012,.0006,.009),M(0xa21caf,{roughness:.5}));sp.position.set(x,TOP+.0015,z);sp.visible=false;S.add(sp);STRIP.push(sp);tag(c.toFixed(1),x,TOP+.03,z,'#fce7f3',.55)});
 tag('Onion dishes',-.25,TOP+.065,-.002,'#fce7f3',.75);
@@ -182,17 +186,18 @@ const ui=()=>{['coat','gog','glo'].forEach(k=>$('c-'+k).classList.toggle('ok',!!
  acts.innerHTML=html;S1.innerHTML=word(S1.innerHTML)};
 const plasTable=()=>'<table style="width:100%;font-size:12px;border-collapse:collapse"><tr><th style="text-align:left">Sucrose / mol dm⁻³</th>'+CONC.map(c=>`<td>${c.toFixed(1)}</td>`).join('')+'</tr><tr><th style="text-align:left">Class: % plasmolysed</th>'+CLASS.map(v=>`<td>${v}</td>`).join('')+'</tr>'+(st.cnt[2]!=null?'<tr><th style="text-align:left">Your count</th>'+CONC.map((c,i)=>`<td>${st.cnt[i]!=null?st.cnt[i]*5:'–'}</td>`).join('')+'</tr>':'')+'</table>';
 // ---------- actions ----------
-const RHOFF=new THREE.Vector3(.035,-.015,.1);const handTo=p=>{if(RH.visible)RH.position.copy(C.worldToLocal(p.clone()).add(RHOFF))};
+const RHOFF=new THREE.Vector3(.035,-.015,.1),TROFF=new THREE.Vector3(.03,-.004,.105);const handTo=(p,o=RHOFF)=>{if(RH.visible)RH.position.copy(C.worldToLocal(p.clone()).add(o))};
 const reach=async obj=>{if(!RH.visible)return;const p=box(obj).getCenter(new THREE.Vector3());const local=C.worldToLocal(p.clone());const tgt=local.add(new THREE.Vector3(.02,-.04,.12));const from=RH.position.clone();await tween(350,t=>RH.position.lerpVectors(from,tgt,ease(t)));tween(400,t=>RH.position.lerpVectors(tgt,HOME_R,ease(t)))};
-const carry=(o,to,ms=600,lift=.05)=>{const from=o.position.clone();return tween(ms,t=>{const e=ease(t);o.position.lerpVectors(from,to,e);o.position.y+=Math.sin(Math.PI*e)*lift;handTo(o.position)})};
+const carry=async(o,to,ms=600,lift=.05)=>{if(RH.visible){const h0=RH.position.clone(),h1=C.worldToLocal(o.position.clone()).add(RHOFF);if(h0.distanceTo(h1)>.01)await tween(Math.min(420,200+h0.distanceTo(h1)*900),t=>RH.position.lerpVectors(h0,h1,ease(t)))}const from=o.position.clone();return tween(ms,t=>{const e=ease(t);o.position.lerpVectors(from,to,e);o.position.y+=Math.sin(Math.PI*e)*lift;handTo(o.position)})};
 const LHOFF=new THREE.Vector3(-.05,.004,.1);const lhTo=p=>{if(LH.visible)LH.position.copy(C.worldToLocal(p.clone()).add(LHOFF))};const lhHome=()=>{const f=LH.position.clone();return tween(350,t=>LH.position.lerpVectors(f,HOME_L,ease(t)))};
 const BOARDC=()=>new THREE.Vector3(BX,BT,BZ+.02);
 const leanTo=(tg,k,ms)=>{const fy=yaw,fp=pitch,k0=LEANK;LEANT.copy(tg).add(new THREE.Vector3(.03,.13,.15));return tween(ms,t=>{const e=ease(t);LEANK=k0+(k-k0)*e;frame();if(k>0){const d2=tg.clone().sub(P0);yaw=fy+(Math.atan2(-d2.x,-d2.z)-fy)*e;pitch=fp+(Math.atan2(-d2.y,Math.hypot(d2.x,d2.z))-fp)*e;frame()}})};
 const handHome=()=>{const f=RH.position.clone();return tween(350,t=>RH.position.lerpVectors(f,HOME_R,ease(t)))};
 const upright=(c,v)=>{c.rotation.set(v?0:Math.PI/2,0,0)};
-const weighAll=async(fromTubes)=>{for(let i=0;i<6;i++){const c=CYL[i];if(fromTubes){await carry(c,inTube(i).add(new THREE.Vector3(0,.12,0)),400,.0);upright(c,false)}
-  await carry(c,towelSpot(i),fromTubes?450:350,.03);await tween(150,()=>{});await carry(c,PAN.clone().add(new THREE.Vector3(0,.0045,0)),450,.04);showMass((fromTubes?M1:M0)[i].toFixed(2)+' g');await tween(260,()=>{});
-  await carry(c,fromTubes?towelSpot(i):new THREE.Vector3(TUBE[i].position.x,TOP+.0055,TUBE[i].position.z+.07),400,.03)}await handHome();showMass('0.00 g')};
+const blot=async c=>{const p=c.position.clone();await tween(420,t=>{const q=Math.sin(Math.PI*t);c.position.y=p.y-.002*q;c.position.x=p.x+Math.sin(t*Math.PI*2)*.003;handTo(c.position)});c.position.copy(p)};
+const weighAll=async(fromTubes)=>{for(let i=0;i<6;i++){const c=CYL[i];if(fromTubes){await carry(c,inTube(i).add(new THREE.Vector3(0,.15,0)),650,.0);upright(c,false)}
+  await carry(c,towelSpot(i),fromTubes?650:600,.02);await blot(c);await tween(150,()=>{});await carry(c,PAN.clone().add(new THREE.Vector3(0,.0055,0)),700,.03);showMass('…');await tween(350,()=>{});showMass((fromTubes?M1:M0)[i].toFixed(2)+' g');await tween(650,()=>{});
+  await carry(c,fromTubes?towelSpot(i):new THREE.Vector3(TUBE[i].position.x,TOP+.0055,TUBE[i].position.z+.07),600,.025)}await handHome();showMass('0.00 g')};
 const act=async(id)=>{if(st.busy)return;st.busy=1;keepWhy='';try{
  if(id==='coat'){if(!st.coat){await moveTo(coatG,C.position.clone().add(new THREE.Vector3(0,-.6,0)),800,.05);coatG.visible=false;coatTag.visible=false;st.coat=1;toast('Lab coat on and buttoned up')}}
  else if(id==='gloves'){if(!st.coat){toast('Lab coat first!')}else if(!st.glo){st.glo=1;[RH,LH].forEach(h=>{h.visible=true;const to=h.position.clone();h.position.y-=.3;moveTo(h,to,700,0)});toast('Gloves on')}}
@@ -203,16 +208,25 @@ const act=async(id)=>{if(st.busy)return;st.busy=1;keepWhy='';try{
    const down=top.clone().add(new THREE.Vector3(0,-.04,0));await tween(260,t=>{borer.position.lerpVectors(top,down,ease(t));lhTo(borer.position)});await tween(200,t=>{borer.position.lerpVectors(down,top,ease(t));lhTo(borer.position)});
    const c=CYL[i];c.visible=true;c.scale.setScalar(.2);c.position.copy(top);await tween(260,t=>{c.position.lerpVectors(top,boardSpot(i),ease(t));c.scale.setScalar(.2+.8*t)})}
   const p1=borer.position.clone();await tween(450,t=>{const e=ease(t);borer.position.lerpVectors(p1,BORH,e);borer.rotation.z=r0*e;lhTo(borer.position)});await lhHome();await leanTo(BOARDC(),0,600);goHome();done('bore');st.a=1}
- else if(st.phase==='A'&&st.a===1&&id==='scalpel'){arrow.visible=false;leanTo(BOARDC(),.55,700);{const f=LH.position.clone(),t0=C.worldToLocal(scalG.position.clone()).add(LHOFF);await tween(500,t=>LH.position.lerpVectors(f,t0,ease(t)))}const h0=scalG.position.clone();const a=boardSpot(0).add(new THREE.Vector3(-.012,.008,-.017)),b2=boardSpot(5).add(new THREE.Vector3(.012,.008,-.017));LHOFF.set(-.07,.03,.1);
-  await tween(450,(f=>t=>{const e=ease(t);scalG.position.lerpVectors(f,a,e);scalG.position.y+=Math.sin(Math.PI*e)*.03;lhTo(scalG.position)})(scalG.position.clone()));for(let k=0;k<2;k++){await tween(500,t=>{scalG.position.lerpVectors(a,b2,ease(t));lhTo(scalG.position)});await tween(300,t=>{scalG.position.lerpVectors(b2,a,ease(t));lhTo(scalG.position)})}
-  await tween(450,(f=>t=>{const e=ease(t);scalG.position.lerpVectors(f,h0,e);scalG.position.y+=Math.sin(Math.PI*e)*.03;lhTo(scalG.position)})(scalG.position.clone()));LHOFF.set(-.05,.004,.1);await lhHome();await leanTo(BOARDC(),0,600);goHome();done('trim');st.a=2}
+ else if(st.phase==='A'&&st.a===1&&id==='scalpel'){arrow.visible=false;let bl=null,hd=null;scalG.traverse(o=>{if(o.isMesh){if(/blade/i.test(o.name))bl=o;else hd=o}});const HP=()=>box(hd||scalG).getCenter(new THREE.Vector3());leanTo(BOARDC(),.55,700);{const f=RH.position.clone(),t0=C.worldToLocal(HP()).add(TROFF);await tween(500,t=>RH.position.lerpVectors(f,t0,ease(t)))}
+  const h0=scalG.position.clone(),q0=scalG.quaternion.clone();
+  scalG.quaternion.identity();scalG.updateMatrixWorld(true);const sz0=size(scalG);scalG.quaternion.copy(q0);const ax=sz0.x>=sz0.z?new THREE.Vector3(1,0,0):new THREE.Vector3(0,0,1);
+  const qE=new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0,1,0),.15).multiply(new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0,0,1),.35)).multiply(new THREE.Quaternion().setFromAxisAngle(ax,EDGE));
+  const bladeAt=p=>{scalG.updateMatrixWorld(true);const b=box(bl||scalG);scalG.position.add(new THREE.Vector3(p.x-(b.min.x+b.max.x)/2,p.y-b.min.y,p.z-(b.min.z+b.max.z)/2))};
+  const cutZ=boardSpot(0).z-.016,cutY=BT+.0008;
+  {const f=scalG.position.clone();await tween(550,t=>{const e=ease(t);scalG.quaternion.slerpQuaternions(q0,qE,e);scalG.position.copy(f);scalG.position.y+=.04*e;handTo(HP(),TROFF)})}
+  for(let i=0;i<6;i++){const x=boardSpot(i).x;const up=new THREE.Vector3(x,cutY+.02,cutZ),dn=new THREE.Vector3(x,cutY,cutZ);
+   const f=scalG.position.clone();bladeAt(up);const tu=scalG.position.clone();scalG.position.copy(f);await tween(i?260:420,t=>{scalG.position.lerpVectors(f,tu,ease(t));handTo(HP(),TROFF)});
+   bladeAt(dn);const td=scalG.position.clone();scalG.position.copy(tu);await tween(260,t=>{scalG.position.lerpVectors(tu,td,ease(t));handTo(HP(),TROFF)});await tween(120,()=>{});await tween(220,t=>{scalG.position.lerpVectors(td,tu,ease(t));handTo(HP(),TROFF)})}
+  {const f=scalG.position.clone();await tween(600,t=>{const e=ease(t);scalG.quaternion.slerpQuaternions(qE,q0,e);scalG.position.lerpVectors(f,h0,e);scalG.position.y+=Math.sin(Math.PI*e)*.03;handTo(HP(),TROFF)})}scalG.quaternion.copy(q0);scalG.position.copy(h0);
+  await handHome();await leanTo(BOARDC(),0,600);goHome();done('trim');st.a=2}
  else if(st.phase==='A'&&st.a===2&&id==='balance'){await weighAll(false);done('weigh');st.a=3}
- else if(st.phase==='A'&&st.a===3&&id==='rack'){for(let i=0;i<6;i++){const c=CYL[i];await carry(c,inTube(i).add(new THREE.Vector3(0,.12,0)),450,.03);upright(c,true);const a=c.position.clone();await tween(350,t=>{c.position.lerpVectors(a,inTube(i),ease(t));handTo(c.position)})}await handHome();done('tubes');st.a=4}
+ else if(st.phase==='A'&&st.a===3&&id==='rack'){for(let i=0;i<6;i++){const c=CYL[i];await carry(c,inTube(i).add(new THREE.Vector3(0,.15,0)),450,.03);upright(c,true);const a=c.position.clone();await tween(350,t=>{c.position.lerpVectors(a,inTube(i),ease(t));handTo(c.position)})}await handHome();done('tubes');st.a=4}
  else if(st.phase==='A'&&st.a===4&&id==='watch'){await reach(watchG);$('wait').hidden=false;await tween(1300,t=>{CYL.forEach((c,i)=>{const k=1+PCT[i]/100*.9*t;c.scale.set(Math.cbrt(k),k,Math.cbrt(k))})});$('wait').hidden=true;
   CYL.forEach((c,i)=>{c.material.color.set(PCT[i]>0?0xf6e7bb:0xe2cf98)});done('wait');st.a=5;keepWhy='The cylinders in water are firm and swollen. The ones in strong sucrose are soft and bendy: they have lost water by osmosis.'}
  else if(st.phase==='A'&&st.a===5&&id==='balance'){await weighAll(true);done('reweigh');st.a=6;drawRes();$('ov-res').hidden=false}
  else if(id==='graph'){graphUI();$('ov-g').hidden=false}
- else if(st.phase==='B'&&st.b===0&&id==='onion'){const op=onionG.position.clone().add(new THREE.Vector3(.02,.06,0));for(let i=0;i<6;i++){await carry(twzG,op,i?300:450,.02);const dp=STRIP[i].position.clone().add(new THREE.Vector3(0,.012,0));await carry(twzG,dp,380,.04);STRIP[i].visible=true;STRIP[i].scale.setScalar(.3);await tween(120,t=>STRIP[i].scale.setScalar(.3+.7*t))}await carry(twzG,twzHome,400,.03);await handHome();done('peel');st.b=1;keepWhy=STEPS[8][2]}
+ else if(st.phase==='B'&&st.b===0&&id==='onion'){const op=onionG.position.clone().add(new THREE.Vector3(.02,.06,0));const ORD=[0,1,2,3,4,5].sort((a,b)=>(Math.round(STRIP[a].position.z*40)-Math.round(STRIP[b].position.z*40))||(STRIP[a].position.x-STRIP[b].position.x));for(const i of ORD){await carry(twzG,op,i?300:450,.02);const dp=STRIP[i].position.clone().add(new THREE.Vector3(0,.012,0));await carry(twzG,dp,380,.04);STRIP[i].visible=true;STRIP[i].scale.setScalar(.3);await tween(120,t=>STRIP[i].scale.setScalar(.3+.7*t))}await carry(twzG,twzHome,400,.03);await handHome();done('peel');st.b=1;keepWhy=STEPS[8][2]}
  else if(st.phase==='B'&&st.b===1&&id==='micro'){await reach(microG);ES.slide=2;openEye(true);toast('Tap a cell to mark it as plasmolysed')}
  else if(id==='lookup'){openEye(false)}
  else if(id==='clear'){ES.marks[ES.slide]=[];drawEye()}
@@ -261,5 +275,7 @@ tail=re.sub(r"window\.LAB=\{.*?\};","window.LAB={look:(y,p)=>{yaw=y;pitch=p;fram
 assert 'gclick' in tail
 rest='\n'.join(L[next(k for k,l in enumerate(L) if l.startswith('</script>')):])
 out='\n'.join([head,data,render,bench,safety,camera,tweens,ui,tail,rest])
+import os
+out=out.replace('EDGE0',os.environ.get('EDGE','Math.PI/2'))
 open(S+'/lab-osmo/index.html','w').write(out)
 print(len(out))
