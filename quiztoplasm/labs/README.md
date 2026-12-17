@@ -27,3 +27,4 @@ Lab sources and scripts are in `src/labs/`: `lab-food-source.html` (Practical 1,
 - More room fillers: biosafety cabinet from mint.gg (CC0); lab safety poster by jazz-the-giraffe, fire extinguisher by loichuet1, first aid kit by Doctor_Fastoss87, island bench ("Bench Table Kit") by its_amdk (Sketchfab, CC BY 4.0); hot plate stirrer and analytical balance by vinish.dev (CC BY 4.0).
 - Chromatography lab oven: "Laboratory drying oven" by GokouFG (Sketchfab, CC BY 4.0), doors animated in code; calculator by niilo.poutanen (Sketchfab, CC BY 4.0).
 - `chrom/` Practical 2, Paper chromatography of amino acids (CCEA 1.1.9), playable. Walks between bench, fume cupboard and drying oven. Room layout from the Studio (src/labs/layouts/chrom-final.json).
+- Enzymes kit (Studio): spectrophotometer used as the colorimeter, plastic syringe, pipette and dropper bottle from mint.gg (CC0).
