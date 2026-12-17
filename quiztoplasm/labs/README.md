@@ -5,6 +5,7 @@ Not linked from the site yet. Pages carry `noindex`.
 - Live at https://thesciencerealms.github.io/quiztoplasm/labs/ and linked from the Quiztoplasm home page.
 - `food/` Practical 1, Biochemical tests (CCEA 1.1.8), playable.
 - `micro/` Practical 5, Microscopy (CCEA 1.4.7), playable.
+- `osmo/` Practical 6, Water potential: potato and onion (CCEA 1.5.4), playable. Red onion photos: Gabe Classon (Wikimedia Commons, CC0).
 - `heart/` Practical 10, Heart dissection (CCEA 2.1.19), playable.
 - Lab Studio (layout editor, unlisted): `labs-dev/studio/`.
 - `models/` 3D models as glTF JSON with embedded data (one copy, shared by both pages).
