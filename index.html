@@ -75,6 +75,13 @@ h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.14
 .sh span{font:700 12px var(--mono);letter-spacing:.14em;color:var(--sage-d);text-transform:uppercase}
 
 /* realm cards */
+.labs3d{display:grid;gap:14px}.labs3d p{margin:0;color:var(--muted);max-width:70ch}
+.lab3d-row{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.lab3d-row a{display:block;border-radius:14px;overflow:hidden;border:2px solid var(--line);background:var(--paper2);color:var(--ink);text-decoration:none;transition:transform .15s,border-color .15s}
+.lab3d-row a:hover{transform:translateY(-3px);border-color:var(--gold)}
+.lab3d-row img{display:block;width:100%;height:auto;aspect-ratio:8/5;object-fit:cover}
+.lab3d-row b{display:block;padding:9px 11px 11px;font-size:14px;line-height:1.3}
+@media (max-width:980px){.lab3d-row{grid-template-columns:repeat(3,1fr)}}@media (max-width:620px){.lab3d-row{grid-template-columns:repeat(2,1fr)}}
 .realms{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
 .realm{--c-bg:#fff;--c-ink:#000;--c-acc:#000;--c-acc2:#000;--c-soft:#000;
   display:grid;gap:12px;align-content:start;text-decoration:none;color:var(--c-ink);background:var(--c-bg);border-radius:20px;padding:22px;position:relative;overflow:hidden;box-shadow:0 18px 34px -22px rgba(36,50,31,.6);transition:transform .2s}
@@ -209,6 +216,18 @@ footer .credit{font-weight:700;color:var(--sage-dd)}
     <p class="games">Approach Arena, Case Files, Answer Builder, debate essays, Scenario Lab and Mind Notes.</p>
     <span class="enter">Enter the Psycheverse →</span>
    </a>
+  </div>
+ </section>
+
+ <section id="labs" class="labs3d">
+  <div class="sh"><h2>New: 3D practical labs</h2><span>Quiztoplasm · CCEA AS Biology</span></div>
+  <p>Do the required practicals on a virtual lab bench: put on your lab coat, gloves and goggles, then carry out each step yourself and answer exam-style questions at the end.</p>
+  <div class="lab3d-row">
+   <a href="/quiztoplasm/labs/food/"><img src="/quiztoplasm/labs/img/food.jpg" alt="Gloved hand dripping iodine into a test tube" width="320" height="200" loading="lazy"><b>🧪 Biochemical tests</b></a>
+   <a href="/quiztoplasm/labs/micro/"><img src="/quiztoplasm/labs/img/micro.jpg" alt="Onion cells under the microscope with a graticule" width="320" height="200" loading="lazy"><b>🔬 Microscopy</b></a>
+   <a href="/quiztoplasm/labs/osmo/"><img src="/quiztoplasm/labs/img/osmo.jpg" alt="Gloved hand pushing a cork borer into a potato" width="320" height="200" loading="lazy"><b>🥔 Water potential</b></a>
+   <a href="/quiztoplasm/labs/mito/"><img src="/quiztoplasm/labs/img/mito.jpg" alt="Onion root tip cells in mitosis under the microscope" width="320" height="200" loading="lazy"><b>🧅 Mitosis</b></a>
+   <a href="/quiztoplasm/labs/heart/"><img src="/quiztoplasm/labs/img/heart.jpg" alt="Gloved hand holding a scalpel over a sheep heart" width="320" height="200" loading="lazy"><b>🫀 Heart dissection</b></a>
   </div>
  </section>
 

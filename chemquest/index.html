@@ -3175,7 +3175,7 @@ function draw(){const q=inp.value;cur=find(q);sel=0;
  foot.textContent=cur.length?`${cur.length} result${cur.length>1?"s":""} · ↑↓ to move · Enter to open`:"";
  if(cur.length)inp.setAttribute("aria-activedescendant","sx-o0");else inp.removeAttribute("aria-activedescendant")}
 function mark(){list.querySelectorAll(".sx-row").forEach((r,i)=>{r.classList.toggle("on",i===sel);r.setAttribute("aria-selected",i===sel)});inp.setAttribute("aria-activedescendant","sx-o"+sel);const r=list.children[sel];if(r&&r.scrollIntoView)r.scrollIntoView({block:"nearest"})}
-function go(h){inp.value="";draw();location.hash=h}
+function go(h){inp.value="";draw();if(h.indexOf("/")>=0)location.href=h;else location.hash=h}
 inp.addEventListener("input",draw);
 inp.addEventListener("keydown",e=>{if(e.key==="ArrowDown"&&cur.length){e.preventDefault();sel=(sel+1)%cur.length;mark()}
  else if(e.key==="ArrowUp"&&cur.length){e.preventDefault();sel=(sel-1+cur.length)%cur.length;mark()}
