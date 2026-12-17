@@ -6,6 +6,7 @@ Not linked from the site yet. Pages carry `noindex`.
 - `food/` Practical 1, Biochemical tests (CCEA 1.1.8), playable.
 - `micro/` Practical 5, Microscopy (CCEA 1.4.7), playable.
 - `osmo/` Practical 6, Water potential: potato and onion (CCEA 1.5.4), playable. Red onion photos: Gabe Classon (Wikimedia Commons, CC0).
+- `mito/` Practical 7, Mitosis: root tip squash (CCEA 1.6.8), playable. Squash photo by Adrianna Kelly; prepared slide "Onion root mitosis" by staticd (Wikimedia Commons, CC BY-SA 3.0). Onion by ScanWOW.com (Sketchfab, CC BY 4.0) with roots from Open 3D Models (CC BY 4.0), baked into `s-onion-roots.json` by `src/labs/bake-onion-roots.html`.
 - `heart/` Practical 10, Heart dissection (CCEA 2.1.19), playable.
 - Lab Studio (layout editor, unlisted): `labs-dev/studio/`.
 - `models/` 3D models as glTF JSON with embedded data (one copy, shared by both pages).
