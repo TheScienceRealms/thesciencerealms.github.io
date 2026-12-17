@@ -218,7 +218,7 @@ input#ans{font:500 17px var(--mono);background:var(--surface);color:var(--fg);bo
 .act:hover{border-color:var(--gold)}
 .act span:first-child{display:grid;min-width:0}
 .act small{font:500 11px var(--mono);text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
-.act .sc{color:var(--gold);font:700 13px var(--mono);flex:none}.lab3d-act{padding:6px 12px 6px 6px;border-color:#60a5fa}.lab3d-act img{width:104px;height:65px;object-fit:cover;border-radius:7px;flex:none}.lab3d-act>span:nth-of-type(1){flex:1;display:flex;flex-direction:column;gap:2px}
+.act .sc{color:var(--gold);font:700 13px var(--mono);flex:none}.lab3d-act{padding:6px 12px 6px 6px;border-color:#60a5fa}.lab3d-act img{width:104px;height:65px;object-fit:cover;border-radius:7px;flex:none}.lab3d-act>span:nth-of-type(1){flex:1;min-width:0;display:flex;flex-direction:column;gap:2px;overflow-wrap:anywhere}
 .tlist{list-style:none;padding:0;margin:0;display:grid;gap:4px;font-size:14px}
 /* brand */
 .realms{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0}
@@ -2283,7 +2283,7 @@ const starsOf=f=>{const n=f>=1?3:f>=.67?2:f>=.34?1:0;return "★".repeat(n)+"☆
 const worldById=id=>WORLDS.find(w=>w.id===id);
 function topicPlayed(t){return Run.best(t.id)>0||t.lab.some(id=>Lab.best(id)>0)||t.games.some(id=>Games.best(id)>0)}
 
-const LAB3D={m:[["food","Biochemical tests"],["chrom","Paper chromatography of amino acids"]],p:[["osmo","Water potential: potato and onion"]],c:[["micro","Microscopy and calibration"]],h:[["heart","Heart dissection"]]};
+const LAB3D={m:[["food","Biochemical tests"],["chrom","Chromatography"]],p:[["osmo","Water potential"]],c:[["micro","Microscopy"]],d:[["mito","Mitosis"]],h:[["heart","Heart dissection"]]};
 function topicCard(t){
   const qb=Run.best(t.id);
   return `<article class="tcard"><div class="thead"><span class="tcode">${t.code}</span><h3>${escH(t.name)}</h3></div>
@@ -2291,7 +2291,7 @@ function topicCard(t){
   <div class="acts"><a class="act ff-act" href="#notes-${t.id}"><span>Slide Notes<small>Key points and exam tips</small></span><span class="sc">Read</span></a><a class="act" href="#run-${t.id}"><span>Slide Run quiz<small>${Run.count(t.id)} questions · 20 s each</small></span><span class="sc">${qb?qb+"%":"Play"}</span></a>
   ${t.lab.map(id=>{const p=Lab.P.find(x=>x.id===id),b=Lab.best(id);return `<a class="act" href="#lab-${id}"><span>${escH(p.title)}<small>Slide Lab · ${p.kind}</small></span><span class="sc">${b?starsOf(b/100):"Play"}</span></a>`}).join("")}
   ${Object.entries(Sims.SIMS).filter(([,x])=>x.topic===t.id).map(([id,x])=>{const b=Sims.best(id);return `<a class="act" href="#sim-${id}"><span>${escH(x.title)}<small>Lab · hands-on</small></span><span class="sc">${b?starsOf(b/100):"Play"}</span></a>`}).join("")}
-  ${(LAB3D[t.id]||[]).map(([k,n])=>`<a class="act lab3d-act" href="labs/${k}/"><img src="labs/img/${k}.jpg" alt="" width="104" height="65" loading="lazy"><span>${n}<small>3D lab · new</small></span><span class="sc">Play</span></a>`).join("")}
+  ${(LAB3D[t.id]||[]).map(([k,n])=>`<a class="act lab3d-act" href="labs/${k}/"><img src="labs/img/${k}.jpg" alt="" width="104" height="65" loading="lazy"><span>${n}<small>3D lab · best on PC or tablet</small></span><span class="sc">Play</span></a>`).join("")}
   ${t.games.map(id=>{const gm=Games.GAMES[id],b=Games.best(id);return `<a class="act" href="#game-${id}"><span>${escH(gm.title)}<small>Game · ${gm.make().length} rounds</small></span><span class="sc">${b?starsOf(b/100):"Play"}</span></a>`}).join("")}</div></article>`;
 }
 function worldHTML(w){
