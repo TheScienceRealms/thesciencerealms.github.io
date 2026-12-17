@@ -24,9 +24,9 @@ console.log('m0',await p.evaluate(()=>LAB.MS.m0));await shot('8');
 await p.click('[data-k="0.4 µm"]');await p.click('[data-k="2.5 µm"]');await W();
 await p.click('[data-a=swapO]');await W();
 // align cell X left (-40) to GX0: sx = -40 + (300-GX0)/k ; k=600/450
-const k=600/450;const want=-40+(300-133.333)/k;const sx=await p.evaluate(()=>LAB.MS.sx);const sy=await p.evaluate(()=>LAB.MS.sy);
-await p.mouse.move(cx,cy);await p.mouse.down();await p.mouse.move(cx-(want-sx)*k*s,cy-(27-sy)*k*s,{steps:8});await p.mouse.up();await p.waitForTimeout(300);await shot('9');
-await p.fill('#in-epu','64');await p.fill('#in-um','150');await p.click('[data-a=check]');await W();await p.fill('#in-um','160');await p.click('[data-a=check]');await W();await shot('10');
+const k=600/450;const want=0+(300-133.333)/k;const sx=await p.evaluate(()=>LAB.MS.sx);const sy=await p.evaluate(()=>LAB.MS.sy);
+await p.mouse.move(cx,cy);await p.mouse.down();await p.mouse.move(cx-(want-sx)*k*s,cy-(0-sy)*k*s,{steps:8});await p.mouse.up();await p.waitForTimeout(300);await shot('9');
+await p.fill('#in-epu','80');await p.fill('#in-um','150');await p.click('[data-a=check]');await W();await p.fill('#in-um','200');await p.click('[data-a=check]');await W();await shot('10');
 console.log('end',JSON.stringify(await p.evaluate(()=>[LAB.st().phase,Object.keys(LAB.st().done)])));
 await p.click('[data-a=exam]');await p.waitForTimeout(300);await shot('11');
 console.log('errs',errs);await b.close();srv.kill()})();
