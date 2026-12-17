@@ -1,7 +1,44 @@
 [
-{"h":"labs/food/","t":"3D lab: Biochemical tests","k":"3D lab","s":"Biological molecules · Practical 1","w":"3d practical lab biochemical tests food tests iodine starch benedicts reducing sugar biuret protein emulsion lipid sudan iii pipette test tube"},
-{"h":"labs/micro/","t":"3D lab: Microscopy and calibration","k":"3D lab","s":"Cells · Practical 5","w":"3d practical lab microscopy microscope calibration eyepiece graticule stage micrometer onion epidermis iodine magnification cell size"},
-{"h":"labs/osmo/","t":"3D lab: Water potential","k":"3D lab","s":"Cell physiology · Practical 6","w":"3d practical lab water potential osmosis potato cylinders sucrose solutions percentage change in mass plasmolysis red onion incipient plasmolysis cork borer"},
-{"h":"labs/mito/","t":"3D lab: Mitosis root tip squash","k":"3D lab","s":"Continuity of cells · Practical 7","w":"3d practical lab mitosis root tip squash onion garlic hydrochloric acid toluidine blue stain mitotic index prophase metaphase anaphase telophase interphase meristem"},
-{"h":"labs/heart/","t":"3D lab: Heart dissection","k":"3D lab","s":"Circulatory system · Practical 10","w":"3d practical lab heart dissection sheep heart scalpel atria ventricles valves aorta pulmonary artery coronary arteries septum"}
+{
+"h": "labs/food/",
+"t": "3D lab: Biochemical tests",
+"k": "3D lab",
+"s": "Biological molecules · Practical 1",
+"w": "3d practical lab biochemical tests food tests iodine starch benedicts reducing sugar biuret protein emulsion lipid sudan iii pipette test tube"
+},
+{
+"h": "labs/chrom/",
+"t": "3D lab: Paper chromatography",
+"k": "3D lab",
+"s": "Biological molecules · Practical 2",
+"w": "3d practical lab paper chromatography amino acids origin line pencil capillary tube spot solvent front ninhydrin fume cupboard drying oven rf value calculate identify glycine leucine lysine"
+},
+{
+"h": "labs/micro/",
+"t": "3D lab: Microscopy and calibration",
+"k": "3D lab",
+"s": "Cells · Practical 5",
+"w": "3d practical lab microscopy microscope calibration eyepiece graticule stage micrometer onion epidermis iodine magnification cell size"
+},
+{
+"h": "labs/osmo/",
+"t": "3D lab: Water potential",
+"k": "3D lab",
+"s": "Cell physiology · Practical 6",
+"w": "3d practical lab water potential osmosis potato cylinders sucrose solutions percentage change in mass plasmolysis red onion incipient plasmolysis cork borer"
+},
+{
+"h": "labs/mito/",
+"t": "3D lab: Mitosis root tip squash",
+"k": "3D lab",
+"s": "Continuity of cells · Practical 7",
+"w": "3d practical lab mitosis root tip squash onion garlic hydrochloric acid toluidine blue stain mitotic index prophase metaphase anaphase telophase interphase meristem"
+},
+{
+"h": "labs/heart/",
+"t": "3D lab: Heart dissection",
+"k": "3D lab",
+"s": "Circulatory system · Practical 10",
+"w": "3d practical lab heart dissection sheep heart scalpel atria ventricles valves aorta pulmonary artery coronary arteries septum"
+}
 ]
